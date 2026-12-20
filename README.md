@@ -26,12 +26,23 @@ is logged).
 
 ## Where things run
 
-Everything that touches Hermes runs **inside the Ubuntu VM**. Nothing is exposed
-publicly: no messaging gateway is configured (no Telegram/Discord/webhooks) and
-no dashboard is bound to a public interface. The Kanban dispatcher normally
-lives in the gateway process; Experiment 2 uses the one-shot
-`hermes kanban dispatch` instead, so no long-lived network service is needed.
-The Windows host is only used to edit files and read results.
+Everything that touches Hermes runs **inside a WSL2 Ubuntu 26.04 distribution** (a lightweight
+Hyper-V VM) on the Windows host. Hardening, set in `/etc/wsl.conf` and verified on 2026-12-20:
+
+- Hermes runs as the user `gtl`, which has no `sudo`.
+- `automount` is off: the Windows drives (`/mnt/c`) are not visible inside the distribution.
+- `interop` is off: Linux processes cannot start Windows programs.
+- Hermes installed with `--no-gateway-service --skip-browser --skip-computer-use`: no background
+  service, no messaging channel, no browser, no desktop control. It opens no network ports.
+- WSL2 distributions share one network namespace, so ports of other WSL tenants (here: the user's
+  Docker Desktop containers) are reachable on localhost from inside the distribution. The
+  prompt forbids touching anything but public sources, and the runner only enables the `web` toolset.
+
+Hermes in the distribution: v1.0.8 (2026.9.24), stable channel, commit `a6a705983d77`
+(the Windows host has an older v1.0.2; it is not used). The Kanban dispatcher normally lives in the
+gateway process; Experiment 2 uses the one-shot `hermes kanban dispatch` instead, so no long-lived
+service is needed. The repository is edited and committed on the host and copied into the distribution
+with `git archive | wsl tar`; results are copied back the same way.
 
 ## Build status
 
