@@ -17,6 +17,11 @@ hermes-home/
 *.db
 *.sqlite
 
+# Derived, rebuildable data
+blind/
+results/.blind_seed
+data/attack/enterprise-attack-*.json
+
 # Scratch
 .scratch/
 *.tmp

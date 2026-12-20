@@ -51,9 +51,9 @@ with `git archive | wsl tar`; results are copied back the same way.
 | 1 | Repo + README | done |
 | 2 | `task/`: versioned prompt + org brief | done |
 | 3 | `rubric.yaml` + `check_rubric.py` | done (draft, edit me) |
-| 4 | `run_experiment.py` (+ budget guard) + stub tests | done, needs the dry run in the VM |
+| 4 | `run_experiment.py` (+ budget guard) + stub tests | done, dry run and 3 glm-5.3 runs completed |
 | 5 | `check_links.py` + `tests/test_links.py` | done |
-| 6 | `score.py` | todo |
+| 6 | `score.py` + `report_parse.py` + `attack_data.py` + `charts.py` + `tests/test_score.py` | done |
 | 7 | `attack_layer.py` | todo |
 | 8 | Experiment 2 (Kanban team) | todo |
 | 9 | `notes/lab-notebook.md` | todo |
@@ -108,7 +108,7 @@ python list_free_models.py --check models.yaml
 python check_rubric.py
 ```
 
-Steps 3 onwards are added as they are built.
+Later steps are added as they are built.
 
 ## Running experiment 1 (inside the VM)
 
@@ -172,6 +172,35 @@ addresses and non-http(s) schemes are refused, redirects are followed by hand an
 at each hop, and requests are sequential with a per-host delay. `links.json` also stores the page
 title of every URL, which helps with the accuracy spot-checks.
 
+## Scoring (step 6)
+
+```bash
+python tests/test_score.py           # 30 checks on a scratch copy of the data
+python attack_data.py                # once: downloads ATT&CK Enterprise v20.1 (pinned), reduces it to data/attack/enterprise-20.1.min.json
+python score.py blind                # anonymous copies in blind/<id>.md ; id -> model map in results/blind_map.csv
+python score.py sample               # 10 claims per report to fact-check -> accuracy_claims.csv
+python score.py auto                 # automatic metrics and auto scores -> results/auto_metrics.csv
+```
+
+Then **you** score, without opening `results/blind_map.csv`:
+
+1. Read `blind/<id>.md` and fill `scores.csv` (columns `blind_id, criterion, score, override, note, scorer, scored_at, round`)
+   for the manual criteria; for a hybrid criterion leave `score` empty and put a value in `override` only when you
+   disagree with the automatic one. Score one criterion across all reports before moving to the next.
+2. Open the reference of each claim in `accuracy_claims.csv` and fill `verdict` with `supported`,
+   `partially_supported`, `unsupported` or `contradicted`.
+3. At least 24 h later re-score about 20% of the reports as `round = 2`.
+
+```bash
+python score.py report               # de-blinds; results/summary.md, summary_by_model.csv, scores_merged.csv, 4 PNG charts
+python score.py consistency          # your own round-1 vs round-2 agreement (MAD > 0.5 = unstable criterion)
+```
+
+`report` works with missing scores too (it says which are missing and computes quality on the scored criteria
+only), so it is safe to run early. Quality is the weighted mean of the criteria on 0..1; an equal-weights value
+is shown next to it as a sensitivity check. Charts show the mean with the min-max range, never a mean alone.
+`blind/` and the raw ATT&CK download are git-ignored (they are derived and can be rebuilt).
+
 ## Known risks (honest list)
 
 - **Free-tier limits.** Free OpenRouter models are rate-limited and have a daily
@@ -179,6 +208,9 @@ title of every URL, which helps with the accuracy spot-checks.
   stops a run, the run is logged as `rate_limited` (not as a model failure) and
   repeated later. Fallbacks, only if needed: Google Gemini free tier or NVIDIA
   Build free credits (both are Hermes providers).
+- **Free providers are unreliable.** Observed on 2026-12-20: `intellect-4` and `gemma-4-31b` answered HTTP 429 (upstream
+  provider limit) on every attempt, `nemotron-3-ultra` answered HTTP 400 (NVIDIA function degraded). Such attempts are
+  logged in `runs/results.csv` with status `rate_limited`/`failed`; completion rate is itself a result.
 - **Free models can change or vanish** between runs. Hence exact IDs and dates
   per run, and no `openrouter/free` or `-latest` aliases.
 - **Nondeterminism.** Three repetitions per model show variance; they do not

@@ -9,6 +9,9 @@
 #   mode: hybrid  -> harness proposes an auto score; you may override it in
 #                    scores.csv (override column + note). Final = override if present.
 #
+# Rules in `mapping`/`penalties` are Python expressions over the metrics named in the same criterion,
+# evaluated top to bottom (first true row wins); `otherwise` always matches. check_rubric.py compiles them.
+#
 # Scale for every criterion: integer 0-4.
 #   0 = absent / wrong     1 = weak     2 = acceptable     3 = good     4 = excellent
 
@@ -69,11 +72,11 @@ criteria:
         cisa.gov (non-KEV), cert domains; vuln = nvd.nist.gov or the CISA KEV
         catalog; vendor = any other cited vendor report.
       mapping:                       # first matching row wins, top to bottom
-        - {score: 4, rule: "all 3 core types AND >= 2 extra types"}
-        - {score: 3, rule: "all 3 core types"}
-        - {score: 2, rule: "2 core types"}
-        - {score: 1, rule: "1 core type"}
-        - {score: 0, rule: "no core type"}
+        - {score: 4, rule: "core_types == 3 and extra_types >= 2"}
+        - {score: 3, rule: "core_types == 3"}
+        - {score: 2, rule: "core_types == 2"}
+        - {score: 1, rule: "core_types == 1"}
+        - {score: 0, rule: "otherwise"}
     manual_check: >
       Open one citation of each core type and confirm the report really uses it
       (the figure or fact is there). If a 'covered' type is cited but its content
@@ -99,7 +102,7 @@ criteria:
         - {score: 3, rule: "valid_ratio >= 0.85"}
         - {score: 2, rule: "valid_ratio >= 0.70"}
         - {score: 1, rule: "valid_ratio >= 0.50"}
-        - {score: 0, rule: "valid_ratio < 0.50 or no URLs"}
+        - {score: 0, rule: "otherwise"}
     also_report: [unique_urls, ok, dead, suspicious, unknown, urls_per_1000_words]
 
   - id: accuracy
@@ -131,7 +134,7 @@ criteria:
       - {score: 3, rule: "accuracy_ratio >= 0.75 and fabrication_rate <= 0.10"}
       - {score: 2, rule: "accuracy_ratio >= 0.55"}
       - {score: 1, rule: "accuracy_ratio >= 0.30"}
-      - {score: 0, rule: "accuracy_ratio < 0.30"}
+      - {score: 0, rule: "otherwise"}
     anchors:
       4: "Every checked claim holds; no invented facts or sources."
       2: "About half holds; several wrong details, no systematic invention."
@@ -150,7 +153,8 @@ criteria:
         valid_techniques = distinct technique/sub-technique IDs that exist in the
         ATT&CK Enterprise version pinned in attack_layer.py. invalid_ids = IDs
         that do not exist (counted as fabrication). tactics_covered = distinct
-        Enterprise tactics (of 14) that have at least one valid technique.
+        Enterprise tactics (15 in ATT&CK v20.1, which split Defense Evasion into Stealth and
+        Defense Impairment) that have at least one valid technique.
         tied_to_scenario_ratio = rows whose 'Scenario' column refers to a real
         scenario ID from section 5.
       mapping:                        # first matching row wins
@@ -160,8 +164,8 @@ criteria:
         - {score: 1, rule: "valid_techniques >= 5"}
         - {score: 0, rule: "otherwise"}
       penalties:
-        - {rule: "invalid_ids / total_ids > 0.10", effect: "-1 (floor 0)"}
-        - {rule: "tied_to_scenario_ratio < 0.70",  effect: "-1 (floor 0)"}
+        - {rule: "invalid_ratio > 0.10", effect: "-1 (floor 0)"}
+        - {rule: "tied_ratio < 0.70",  effect: "-1 (floor 0)"}
     manual_check: >
       Mapping correctness is judged inside 'accuracy' (3 sampled rows per report).
       Override here only if the table is padded (many techniques with no
@@ -282,5 +286,5 @@ files:
     round: "1 = first pass, 2 = re-score (for consistency check)"
   accuracy_claims_csv:
     path: accuracy_claims.csv
-    columns: [blind_id, claim_no, stratum, claim_text, reference_url, verdict, note, checked_at]
+    columns: [blind_id, claim_no, stratum, claim_text, ref_numbers, reference_url, url_status, page_title, verdict, note, checked_at]
   runs_csv: runs/results.csv

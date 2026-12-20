@@ -55,8 +55,14 @@ def main() -> int:
             s = r.get("score")
             if not isinstance(s, int) or not lo <= s <= hi:
                 problems.append(f"{cid}: mapping score {s!r} is outside {lo}..{hi}")
-        rules = [r.get("rule") for r in rows]
-        if len(rules) != len(set(rules)):
+        rules = [r.get("rule") for r in rows] + [r.get("rule") for r in (auto.get("penalties") or [])]
+        for rule in rules:
+            if rule and rule.strip() != "otherwise":
+                try:
+                    compile(rule, "<rule>", "eval")
+                except SyntaxError as exc:
+                    problems.append(f"{cid}: rule {rule!r} is not a valid expression ({exc.msg})")
+        if len([r.get("rule") for r in rows]) != len({r.get("rule") for r in rows}):
             problems.append(f"{cid}: duplicate rule rows in mapping")
 
         if c.get("mode") in {"auto", "hybrid"} and not (rows or c.get("checks") or c.get("mapping")):
