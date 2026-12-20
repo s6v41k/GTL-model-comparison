@@ -7,13 +7,13 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 
 | model | runs | quality mean | min | max | equal-weights mean | criteria scored |
 |---|---|---|---|---|---|---|
-| glm-5.3 | 3 | 0.86 | 0.75 | 0.92 | 0.90 | 3/3 |
+| glm-5.3 | 3 | 0.86 | 0.82 | 0.89 | 0.90 | 3/3 |
 
 ## Criteria (mean score 0-4, [min-max])
 
 | model | source_coverage | link_validity | accuracy | depth_attack | actionability | structure | org_specificity | epistemic_honesty |
 |---|---|---|---|---|---|---|---|---|
-| glm-5.3 | 3.67 [3-4] | 4.00 [4-4] | - | 2.67 [2-3] | - | 4.00 [4-4] | - | - |
+| glm-5.3 | 3.67 [3-4] | 4.00 [4-4] | 3.00 [3-3] | 2.67 [2-3] | 3.67 [3-4] | 4.00 [4-4] | 4.00 [4-4] | 3.67 [3-4] |
 
 ## Speed, tokens, reliability
 
@@ -23,11 +23,11 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 
 ## Where each score came from
 
-- accuracy: missing x3
-- actionability: missing x3
+- accuracy: claims x3
+- actionability: manual x3
 - depth_attack: auto x3
-- epistemic_honesty: missing x3
+- epistemic_honesty: manual x3
 - link_validity: auto x3
-- org_specificity: missing x3
+- org_specificity: manual x3
 - source_coverage: auto x3
 - structure: auto x3

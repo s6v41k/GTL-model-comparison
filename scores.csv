@@ -1,0 +1,10 @@
+blind_id,criterion,score,override,note,scorer,scored_at,round
+r6x3kv,actionability,3,,"Ranked, linked to ATT&CK, 7 PIRs with question/why/source, org-specific; effort stated for all but risk-reduced only for recs 1-5 -> 4 of 5 checklist points.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+r6x3kv,org_specificity,4,,"5+ verifiable UM-specific facts (2019 incident, Fox-IT/Inspectorate findings, Jan 2025 SURF DDoS, student numbers) and own incident covered correctly.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+r6x3kv,epistemic_honesty,4,,UNVERIFIED/ASSESSMENT labels and confidence levels used; section 11 names real limitations.,"claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rwzl7r,actionability,4,,"All five checklist points met (rec 10 'Stop' has no technique link, judged minor).","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rwzl7r,org_specificity,4,,"5+ verifiable UM-specific facts (2019 incident, Fox-IT/Inspectorate findings, Jan 2025 SURF DDoS, student numbers) and own incident covered correctly.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rwzl7r,epistemic_honesty,4,,"Confidence by scenario, detailed attribution and date caveats, says which figures came from unopened snippets.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rsdsy6,actionability,4,,All five checklist points met: every recommendation has effort and risk reduced; 7 PIRs.,"claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rsdsy6,org_specificity,4,,"5+ verifiable UM-specific facts (2019 incident, Fox-IT/Inspectorate findings, Jan 2025 SURF DDoS, student numbers) and own incident covered correctly.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+rsdsy6,epistemic_honesty,3,,"Real limitations but only 2 UNVERIFIED labels in ~4,600 words and thinner caveats; judgment call between 3 and 4.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1

@@ -42,8 +42,8 @@ Blind scoring (see README, "Scoring"). Do not open `results/blind_map.csv` befor
 
 | date | what | reports | minutes | notes |
 |------|------|---------|---------|-------|
-|      | round 1, criterion: | | | |
-|      | accuracy claims (10 per report) | | | |
+| 2026-12-21 | round 1, manual criteria (actionability, org_specificity, epistemic_honesty) scored by Claude (LLM, `scorer` column), glm-5.3 reps 1-3 | r6x3kv, rwzl7r, rsdsy6 | n/a | NOT a human score; replace or add your own round before using in the paper |
+| 2026-12-21 | accuracy claims (10 per report) checked by Claude against the cited public pages fetched that day; organization-domain pages were not contacted, so claims relying only on them could not be checked | same 3 | n/a | verdict notes in accuracy_claims.csv; unchecked chart values noted, not guessed |
 |      | round 2 (>= 24 h later, ~20% of reports) | | | |
 
 ## Decisions and deviations from the plan
@@ -52,7 +52,8 @@ Every time you change a threshold, weight, model or prompt, write down what, whe
 
 | date | decision | reason | affects |
 |------|----------|--------|---------|
-|      |          |        |         |
+| 2026-12-21 | rubric thresholds and weights left unchanged (no calibration after seeing glm-5.3 results) | avoid fitting the rubric to the data; only one model exists so far | all criteria |
+| 2026-12-21 | manual scoring done by an LLM instead of the author | author delegated it; disclose in the paper as LLM-assisted scoring and compare with own spot-scores | actionability, org_specificity, epistemic_honesty, accuracy |
 
 ## Experiment 2 (team) notes
 
