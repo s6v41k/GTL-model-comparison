@@ -41,7 +41,7 @@ The Windows host is only used to edit files and read results.
 | 2 | `task/`: versioned prompt + org brief | done |
 | 3 | `rubric.yaml` + `check_rubric.py` | done (draft, edit me) |
 | 4 | `run_experiment.py` (+ budget guard) + stub tests | done, needs the dry run in the VM |
-| 5 | `check_links.py` | todo |
+| 5 | `check_links.py` + `tests/test_links.py` | done |
 | 6 | `score.py` | todo |
 | 7 | `attack_layer.py` | todo |
 | 8 | Experiment 2 (Kanban team) | todo |
@@ -141,6 +141,25 @@ Still unconfirmed until the dry run in the VM (flags exist, but not that they wo
 harness logic, not Hermes itself): that the combination of flags runs without error, that the `web`
 toolset name is right; and that `--max-turns 100` is neither too tight (truncated report) nor
 too loose. The dry run output tells us; if a flag is rejected, the error is in `stderr.txt`.
+
+## Checking links
+
+```bash
+python tests/test_links.py          # 16 checks against a local server, no internet needed
+python check_links.py               # all reports under runs/ -> runs/*/*/links.json + runs/links_summary.csv
+python check_links.py --only glm-5.3
+python check_links.py --file some/report.md     # one file, nothing is written next to it
+```
+
+Run it for all reports in one go (results are cached for 24 h so every report is judged against the
+same web snapshot, as the rubric requires). Classes: `ok`, `dead`, `suspicious` (domain alive but
+page missing / "not found" page / redirect to home: typical of invented URLs; confirm by hand),
+`unknown` (403/429/5xx/timeouts: counted neither way) and `skipped`. Links to the studied
+organization's own domains are **never contacted** (`--org-domains`), because the project rule is
+not to touch the organization's systems; they are excluded from `valid_ratio`. Private/loopback
+addresses and non-http(s) schemes are refused, redirects are followed by hand and re-validated
+at each hop, and requests are sequential with a per-host delay. `links.json` also stores the page
+title of every URL, which helps with the accuracy spot-checks.
 
 ## Known risks (honest list)
 
