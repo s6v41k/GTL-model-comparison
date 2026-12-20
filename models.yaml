@@ -1,0 +1,46 @@
+# Models under comparison. All are OpenRouter ":free" variants, so the study
+# costs 0 EUR. IDs were taken from the public OpenRouter catalogue on 2026-12-20
+# (free + tool-calling). Free variants come and go: re-validate right before a
+# run with:  python list_free_models.py --check models.yaml
+#
+# Selection logic: different vendors, different sizes, all with tool calling
+# (Hermes needs it for web search and for Kanban).
+#
+# `pricing: free` makes the budget guard treat the cost as 0 EUR but still count
+# requests/tokens, because free tiers are limited by rate and by requests/day,
+# not by money.
+
+dry_run_model: gemma-4-31b      # cheapest/smallest; used for the first dry run
+
+models:
+  - key: gemma-4-31b
+    provider: openrouter
+    model_id: google/gemma-4-31b-it:free
+    vendor: Google
+    class: small open-weights (~31B dense)
+    pricing: free
+
+  - key: nemotron-3-ultra
+    provider: openrouter
+    model_id: nvidia/nemotron-3-ultra-550b-a55b:free
+    vendor: NVIDIA
+    class: very large MoE (550B total / 55B active); documented in the Hermes docs
+    pricing: free
+
+  - key: glm-5.3
+    provider: openrouter
+    model_id: z-ai/glm-5.3:free
+    vendor: Z.ai
+    class: large frontier-class open-weights
+    pricing: free
+
+  - key: intellect-4
+    provider: openrouter
+    model_id: prime-intellect/intellect-4:free
+    vendor: Prime Intellect
+    class: open-weights, different training lineage
+    pricing: free
+
+# Not used on purpose: "openrouter/free" and "~...-latest" aliases. They route to
+# whatever model is available at the moment, which would make the exact model ID
+# of a run unknowable and break reproducibility.

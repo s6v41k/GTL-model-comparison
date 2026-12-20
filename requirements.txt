@@ -1,0 +1,6 @@
+# Harness dependencies (Python 3.10+). Exact versions are frozen into
+# runs/environment.txt by the runner at the start of every experiment.
+pyyaml>=6
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.7

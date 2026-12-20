@@ -1,0 +1,27 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Hermes state copied out of the VM (may contain keys, sessions, memory)
+.hermes/
+hermes-home/
+*.db
+*.sqlite
+
+# Scratch
+.scratch/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# runs/ and results/ are intentionally NOT ignored: they are the evidence.
+# If the repository becomes public, review runs/*/report.md first.
