@@ -1,0 +1,210 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-20T21:19:48+00:00",
+ "stats": {
+  "unique_urls": 24,
+  "ok": 19,
+  "dead": 0,
+  "suspicious": 0,
+  "unknown": 4,
+  "skipped": 1,
+  "valid_ratio": 1.0,
+  "suspicious_ratio": 0.0,
+  "urls_per_1000_words": 4.19,
+  "distinct_domains": 19
+ },
+ "urls": [
+  {
+   "url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://connect.geant.org/2020/10/20/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/2020/10/20/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://www.verizon.com/business/resources/Tddd/reports/2025-dbir-data-breach-investigations-report.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/Tddd/reports/2025-dbir-data-breach-investigations-report.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.surf.nl/en/news/lessons-and-actions-after-ten-year-cyber-threats-in-education-and-research",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.surf.nl/en/news/lessons-and-actions-after-ten-year-cyber-threats-in-education-and-research",
+   "title": "Page not (yet) available | SURF.nl"
+  },
+  {
+   "url": "https://www.surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://english.aivd.nl/site/binaries/site-content/collections/documents/2025/09/26/threat-assessment-of-state-actors-2025/DBSA-2025-ENG.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.aivd.nl/site/binaries/site-content/collections/documents/2025/09/26/threat-assessment-of-state-actors-2025/DBSA-2025-ENG.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2022/11/28/threat-assessment-state-sponsored-actors---2/Threat+Assessment+State-sponsored+Actors+-+2.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2022/11/28/threat-assessment-state-sponsored-actors---2/Threat+Assessment+State-sponsored+Actors+-+2.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://attack.mitre.org/software/S0611",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/software/S0611/",
+   "title": "Clop, Software S0611 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://ic3.gov/CSA/2023/230607.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ic3.gov/CSA/2023/230607.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/v2026.10/dist/v6/ATLAS-2026.10.yaml",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/v2026.10/dist/v6/ATLAS-2026.10.yaml",
+   "title": ""
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Maastricht_University",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Maastricht_University",
+   "title": "Maastricht University - Wikipedia"
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "title": ""
+  },
+  {
+   "url": "https://nltimes.nl/2025/01/16/dutch-universities-hit-new-ddos-attack-causing-major-disruptions",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nltimes.nl/2025/01/16/dutch-universities-hit-new-ddos-attack-causing-major-disruptions",
+   "title": "Dutch universities hit by new DDoS attack, causing major disruptions | NL Times"
+  },
+  {
+   "url": "https://nltimes.nl/2025/01/17/another-ddos-attack-leaves-dutch-universities-little-internet",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nltimes.nl/2025/01/17/another-ddos-attack-leaves-dutch-universities-little-internet",
+   "title": "Another DDoS attack leaves Dutch universities with little to no internet | NL Times"
+  },
+  {
+   "url": "https://fortune.com/2022/07/06/university-of-maastricht-recovered-bitcoin-paid-in-ransomware-attackand-worth-510000-twice-value-at-time/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://fortune.com/2022/07/06/university-of-maastricht-recovered-bitcoin-paid-in-ransomware-attackand-worth-510000-twice-value-at-time/",
+   "title": "University of Maastricht recovers Bitcoin it paid in a ransomware attack\u2014and now it&#x27;s worth twice as much | Fortune"
+  },
+  {
+   "url": "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs",
+   "title": "Dutch NIS2 for universities: draft and dates | GenCompl.ai"
+  },
+  {
+   "url": "https://www.observantonline.nl/english/Home/Articles/id/63123/um-victim-of-cybercriminals-again-this-time-as-an-exercise",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.observantonline.nl/english/Home/Articles/id/63123/um-victim-of-cybercriminals-again-this-time-as-an-exercise",
+   "title": "UM victim of cybercriminals again, this time as an exercise"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ransomware-hits-maastricht-university-all-systems-taken-down/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ransomware-hits-maastricht-university-all-systems-taken-down/",
+   "title": "Ransomware Hits Maastricht University, All Systems Taken Down"
+  },
+  {
+   "url": "http://www.kroll.com/en/reports/cyber/threat-intelligence-reports/q2-2024-threat-landscape-report-threat-actors-ransomware-cloud-risks-accelerate",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.kroll.com/en/reports/cyber/threat-intelligence-reports/q2-2024-threat-landscape-report-threat-actors-ransomware-cloud-risks-accelerate",
+   "title": "Q2 2024 Threat Landscape Report | Kroll"
+  }
+ ]
+}

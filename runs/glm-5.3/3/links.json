@@ -1,0 +1,266 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-20T21:19:48+00:00",
+ "stats": {
+  "unique_urls": 31,
+  "ok": 26,
+  "dead": 0,
+  "suspicious": 0,
+  "unknown": 3,
+  "skipped": 2,
+  "valid_ratio": 1.0,
+  "suspicious_ratio": 0.0,
+  "urls_per_1000_words": 6.67,
+  "distinct_domains": 27
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastrichtnl10-02pdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastrichtnl10-02pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+   "title": "TA505 Hackers Behind Maastricht University Ransomware Attack"
+  },
+  {
+   "url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "title": ""
+  },
+  {
+   "url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2026/11/06/information-brochure-on-the-cybersecurity-law/information-brochure-cybersecurity-law.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2026/11/06/information-brochure-on-the-cybersecurity-law/information-brochure-cybersecurity-law.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://nis2.group/en/kennisbank/valt-uw-organisatie-onder-de-cyberbeveiligingswet",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nis2.group/en/kennisbank/valt-uw-organisatie-onder-de-cyberbeveiligingswet/",
+   "title": "Does the Cyberbeveiligingswet apply? | IHS Audit"
+  },
+  {
+   "url": "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs",
+   "title": "Dutch NIS2 for universities: draft and dates | GenCompl.ai"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202025_v1.3_September2026_0.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202025_v1.3_September2026_0.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.verizon.com/business/resources/T7a6/reports/2026-dbir-data-breach-investigations-report.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/T7a6/reports/2026-dbir-data-breach-investigations-report.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://ws02.static-verizon.com/business/en-en/resources/reports/2026-dbir-public-sector-snapshot.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://ws02.static-verizon.com/business/en-en/resources/reports/2026-dbir-public-sector-snapshot.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://insight.scmagazineuk.com/top-ten-takeaways-from-the-2025-verizon-dbir",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://insight.scmagazineuk.com/top-ten-takeaways-from-the-2025-verizon-dbir",
+   "title": "Top Ten Takeaways From the 2025 Verizon #DBIR | SC Media UK"
+  },
+  {
+   "url": "https://www.fortra.com/blog/verizon-2025-dbir-highlights-third-party-threats-double-and-system-intrusion-81-blame",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.fortra.com/blog/verizon-2025-dbir-highlights-third-party-threats-double-and-system-intrusion-81-blame",
+   "title": "Verizon 2025 DBIR: Third-Party Breach Involvement Doubles"
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://english.aivd.nl/site/binaries/site-content/collections/documents/2025/07/04/annual-report-2024/AIVD+Annual+Report+2024.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.aivd.nl/site/binaries/site-content/collections/documents/2025/07/04/annual-report-2024/AIVD+Annual+Report+2024.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://cursor.tue.nl/en/news/2026/april/week-4/aivd-continues-to-warn-against-knowledge-theft",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cursor.tue.nl/en/news/2026/april/week-4/aivd-continues-to-warn-against-knowledge-theft",
+   "title": "AIVD continues to warn against knowledge theft"
+  },
+  {
+   "url": "https://reuters.com/world/europe/china-greatest-threat-dutch-economic-security-dutch-intelligence-says-2023-04-17",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/world/europe/china-greatest-threat-dutch-economic-security-dutch-intelligence-says-2023-04-17",
+   "title": "reuters.com"
+  },
+  {
+   "url": "https://tudelft.nl/en/2026/tu-delft/cybersecurity-incident-at-tu-delft",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.tudelft.nl/en/2026/tu-delft/cybersecurity-incident-at-tu-delft",
+   "title": "Cybersecurity incident at TU Delft"
+  },
+  {
+   "url": "https://tue.nl/en/news-and-events/news-overview/19-05-2025-tue-acted-well-in-cyber-attack-but-there-are-also-learning-points",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.tue.nl/en/news-and-events/news-overview/19-05-2025-tue-acted-well-in-cyber-attack-but-there-are-also-learning-points",
+   "title": "\u2018TU/e acted well in cyber attack, but there are also learning points\u2019"
+  },
+  {
+   "url": "https://cursor.tue.nl/en/news/2026/januari/week-3/tu-e-hacker-turns-out-to-be-one-of-the-worlds-largest",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cursor.tue.nl/en/news/2026/januari/week-3/tu-e-hacker-turns-out-to-be-one-of-the-worlds-largest",
+   "title": "TU/e hacker turns out to be one of the world&#039;s largest"
+  },
+  {
+   "url": "https://www.wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203",
+   "title": "wsj.com"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2022-07-06/dutch-university-recovers-550-000-in-ransom-from-2019-hack",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.bloomberg.com/news/articles/2022-07-06/dutch-university-recovers-550-000-in-ransom-from-2019-hack",
+   "title": "Bloomberg - Are you a robot?"
+  },
+  {
+   "url": "https://security.geant.org/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://security.geant.org/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1/",
+   "title": "Case study: What Maastricht University (UM) learned from the ransomware attack (part 1) - G\u00c9ANT Security"
+  },
+  {
+   "url": "https://www.scworld.com/brief/education-targeted-ransomware-attacks-increase",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.scworld.com/brief/education-targeted-ransomware-attacks-increase",
+   "title": "Education-targeted ransomware attacks increase | SC Media"
+  },
+  {
+   "url": "https://cursor.tue.nl/en/news/2026/december/week-3/data-of-116-tue-community-members-exposed-in-turnitin-hack",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cursor.tue.nl/en/news/2026/december/week-3/data-of-116-tue-community-members-exposed-in-turnitin-hack",
+   "title": "Data of 116 TU/e community members exposed in Turnitin hack"
+  },
+  {
+   "url": "https://www.cyber.gc.ca/en/guidance/profile-ta505-cl0p-ransomware",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cyber.gc.ca/en/guidance/profile-ta505-cl0p-ransomware",
+   "title": "Profile: TA505 / CL0P ransomware - Canadian Centre for Cyber Security"
+  },
+  {
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/fin11-email-campaigns-precursor-for-ransomware-data-theft",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://cloud.google.com/blog/topics/threat-intelligence/fin11-email-campaigns-precursor-for-ransomware-data-theft",
+   "title": "FIN11: Widespread Email Campaigns as Precursor for Ransomware and Data Theft | Mandiant | Google Cloud Blog"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/document/11551573",
+   "cls": "ok",
+   "reason": "",
+   "status": 202,
+   "final_url": "https://ieeexplore.ieee.org/document/11551573",
+   "title": ""
+  },
+  {
+   "url": "https://arxiv.org/abs/2302.12173",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://arxiv.org/abs/2302.12173",
+   "title": "[2302.12173] Not what you&#39;ve signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection"
+  },
+  {
+   "url": "https://www.xspectre.io/ru/who-we-help/education",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.xspectre.io/ru/who-we-help/education",
+   "title": "Education Cyber Security: What the Data Shows | xSPECTRE"
+  }
+ ]
+}
