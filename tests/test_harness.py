@@ -59,6 +59,7 @@ def main() -> int:
         check("dry-run goes to _dryrun", (t / "runs" / "_dryrun" / "gemma-4-31b" / "1" / "report.md").exists())
         check("stream mode records tokens + tool calls", rs and rs[0]["total_tokens"] == "1500" and rs[0]["tool_calls_web"] == "2")
         check("prompt hash recorded", rs and len(rs[0]["prompt_sha256"]) == 64)
+        check("completed run has an empty error field", rs and rs[0]["error"] == "")
         check("environment.txt written", (t / "runs" / "environment.txt").exists())
 
         # 2. real run needs --yes

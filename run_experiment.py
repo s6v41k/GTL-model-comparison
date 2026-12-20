@@ -382,7 +382,9 @@ def execute_run(a, model: dict, rep: int, attempt: int, phase: str, prompt: str,
 
     m = parse_stream(out) if a.mode == "stream" else parse_usage(out, usage_path)
     status = classify(timed_out, rc, m, err)
-    err_msg = scrub((m["error"] or (err.strip().splitlines()[-1] if err.strip() else ""))[:300])
+    # stderr only explains a failure; on success Hermes writes harmless diagnostics there (e.g. session_id)
+    stderr_hint = err.strip().splitlines()[-1] if (err.strip() and status != "completed") else ""
+    err_msg = scrub((m["error"] or stderr_hint)[:300])
     if timed_out:
         err_msg = f"timeout after {a.timeout}s"
 

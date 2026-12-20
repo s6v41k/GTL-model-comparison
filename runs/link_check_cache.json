@@ -1,0 +1,300 @@
+{
+ "http://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025-education-institutions-findings": {
+  "checked_at_utc": "2026-12-20T21:05:08+00:00",
+  "cls": "ok",
+  "final_url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025-education-institutions-findings",
+  "hops": [
+   "http://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025-education-institutions-findings"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Cyber security breaches survey 2025: education institutions findings - GOV.UK"
+ },
+ "http://www.surf.nl/en/case-study/maastricht-university-ransomware-behind-the-scenes": {
+  "checked_at_utc": "2026-12-20T21:04:59+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/en/case-study/maastricht-university-ransomware-behind-the-scenes",
+  "hops": [
+   "http://www.surf.nl/en/case-study/maastricht-university-ransomware-behind-the-scenes"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Maastricht University ransomware: behind the scenes | SURF.nl"
+ },
+ "https://atlas.mitre.org/": {
+  "checked_at_utc": "2026-12-20T21:05:05+00:00",
+  "cls": "ok",
+  "final_url": "https://atlas.mitre.org/",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "MITRE ATLAS\u2122"
+ },
+ "https://attack.mitre.org/groups/G0119/": {
+  "checked_at_utc": "2026-12-20T21:05:04+00:00",
+  "cls": "ok",
+  "final_url": "https://attack.mitre.org/groups/G0119/",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Indrik Spider, Evil Corp, Manatee Tempest, DEV-0243, UNC2165, Group G0119 | MITRE ATT&CK&reg;"
+ },
+ "https://comparitech.com/news/education-ransomware-roundup-q1-q3-2025-stats-on-attacks-ransoms-and-data-breaches": {
+  "checked_at_utc": "2026-12-20T21:05:07+00:00",
+  "cls": "ok",
+  "final_url": "https://www.comparitech.com/news/education-ransomware-roundup-q1-q3-2025-stats-on-attacks-ransoms-and-data-breaches/",
+  "hops": [
+   "https://comparitech.com/news/education-ransomware-roundup-q1-q3-2025-stats-on-attacks-ransoms-and-data-breaches",
+   "https://www.comparitech.com/news/education-ransomware-roundup-q1-q3-2025-stats-on-attacks-ransoms-and-data-breaches"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Education Ransomware Roundup: Q1-Q3 2025 stats on attacks, ransoms, and data breaches - Comparitech"
+ },
+ "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf": {
+  "checked_at_utc": "2026-12-20T21:04:57+00:00",
+  "cls": "unknown",
+  "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf",
+  "hops": [],
+  "reason": "HTTP 403 (blocked or temporary)",
+  "status": 403,
+  "title": "Just a moment..."
+ },
+ "https://dub.uu.nl/en/news/lack-cybersecurity-screening-business-sector-could-affect-universities": {
+  "checked_at_utc": "2026-12-20T21:05:09+00:00",
+  "cls": "ok",
+  "final_url": "https://dub.uu.nl/en/news/lack-cybersecurity-screening-business-sector-could-affect-universities",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Lack of cybersecurity screening for the business sector could affect universities | DUB"
+ },
+ "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs": {
+  "checked_at_utc": "2026-12-20T21:05:13+00:00",
+  "cls": "ok",
+  "final_url": "https://gencompl.ai/regulations/cyberbeveiligingsregeling-hoger-onderwijs",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Dutch NIS2 for universities: draft and dates | GenCompl.ai"
+ },
+ "https://github.com/mitre-atlas/atlas-data/blob/main/dist/v6/ATLAS-2026.01.yaml": {
+  "checked_at_utc": "2026-12-20T21:05:06+00:00",
+  "cls": "ok",
+  "final_url": "https://github.com/mitre-atlas/atlas-data/blob/main/dist/v6/ATLAS-2026.01.yaml",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "atlas-data/dist/v6/ATLAS-2026.01.yaml at main \u00b7 mitre-atlas/atlas-data \u00b7 GitHub"
+ },
+ "https://grip-contracts.com/en/insights/nis2-supply-chain-higher-education": {
+  "checked_at_utc": "2026-12-20T21:05:20+00:00",
+  "cls": "ok",
+  "final_url": "https://grip-contracts.com/en/insights/nis2-supply-chain-higher-education/",
+  "hops": [
+   "https://grip-contracts.com/en/insights/nis2-supply-chain-higher-education"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "NIS2 supply chain in education | GRIP"
+ },
+ "https://sec.surf.nl/kennis-over-cybersecurity-groeit-maar-praktijk-bleef-achter/": {
+  "checked_at_utc": "2026-12-20T21:05:27+00:00",
+  "cls": "suspicious",
+  "final_url": "https://sec.surf.nl/kennis-over-cybersecurity-groeit-maar-praktijk-bleef-achter/",
+  "hops": [],
+  "reason": "HTTP 404: domain alive, page missing",
+  "status": 404,
+  "title": "Pagina niet gevonden - Security Expertise Centrum - by SURF"
+ },
+ "https://sec.surf.nl/wp-content/uploads/2024/03/Weerstand-bieden-tegen-ransomware.pdf": {
+  "checked_at_utc": "2026-12-20T21:05:12+00:00",
+  "cls": "ok",
+  "final_url": "https://sec.surf.nl/wp-content/uploads/2024/03/Weerstand-bieden-tegen-ransomware.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
+ "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf": {
+  "checked_at_utc": "2026-12-20T21:04:58+00:00",
+  "cls": "ok",
+  "final_url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
+ "https://securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack": {
+  "checked_at_utc": "2026-12-20T21:05:11+00:00",
+  "cls": "ok",
+  "final_url": "https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/",
+  "hops": [
+   "https://securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Netherlands University Pays $240,000 After Targeted Ransomware Attack - SecurityWeek"
+ },
+ "https://stratnewsglobal.com/europe/dutch-minister-says-china-intensifying-espionage-focused-on-semiconductors/": {
+  "checked_at_utc": "2026-12-20T21:05:15+00:00",
+  "cls": "ok",
+  "final_url": "https://stratnewsglobal.com/europe/dutch-minister-says-china-intensifying-espionage-focused-on-semiconductors/",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Chinese Espionage Targets Dutch Semiconductor Sector: Minister"
+ },
+ "https://surf.nl/en/news/cybersecurity-act-current-status-timetable-and-implications-for-higher-education": {
+  "checked_at_utc": "2026-12-20T21:05:03+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/en/news/cybersecurity-act-current-status-timetable-and-implications-for-higher-education",
+  "hops": [
+   "https://surf.nl/en/news/cybersecurity-act-current-status-timetable-and-implications-for-higher-education"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Cybersecurity Act: current status, timetable and implications for higher education | SURF.nl"
+ },
+ "https://wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203": {
+  "checked_at_utc": "2026-12-20T21:05:10+00:00",
+  "cls": "unknown",
+  "final_url": "https://www.wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203",
+  "hops": [
+   "https://wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203"
+  ],
+  "reason": "HTTP 401 (blocked or temporary)",
+  "status": 401,
+  "title": "wsj.com"
+ },
+ "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack": {
+  "checked_at_utc": "2026-12-20T21:04:57+00:00",
+  "cls": "ok",
+  "final_url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+  "hops": [
+   "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "TA505 Hackers Behind Maastricht University Ransomware Attack"
+ },
+ "https://www.cursor.tue.nl/nieuws/2025/mei/week-3/cyberaanval-hacker-wilde-waarschijnlijk-ransomware-plaatsen": {
+  "checked_at_utc": "2026-12-20T21:05:09+00:00",
+  "cls": "ok",
+  "final_url": "https://www.cursor.tue.nl/nieuws/2025/mei/week-3/cyberaanval-hacker-wilde-waarschijnlijk-ransomware-plaatsen",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Cyberaanval: hacker wilde waarschijnlijk ransomware plaatsen"
+ },
+ "https://www.dutchitchannel.nl/news/713312/onderwijs-sector-steeds-beter-gewapend-tegen-ransomware": {
+  "checked_at_utc": "2026-12-20T21:05:22+00:00",
+  "cls": "suspicious",
+  "final_url": "https://www.dutchitchannel.nl/news/713312/onderwijs-sector-steeds-beter-gewapend-tegen-ransomware",
+  "hops": [],
+  "reason": "HTTP 404: domain alive, page missing",
+  "status": 404,
+  "title": "Dutch IT Channel"
+ },
+ "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf": {
+  "checked_at_utc": "2026-12-20T21:05:04+00:00",
+  "cls": "ok",
+  "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
+ "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures": {
+  "checked_at_utc": "2026-12-20T21:04:55+00:00",
+  "cls": "skipped",
+  "final_url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
+ "https://www.maastrichtuniversity.nl/cyberaanval-een-overzicht": {
+  "checked_at_utc": "2026-12-20T21:04:55+00:00",
+  "cls": "skipped",
+  "final_url": "https://www.maastrichtuniversity.nl/cyberaanval-een-overzicht",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
+ "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf": {
+  "checked_at_utc": "2026-12-20T21:04:55+00:00",
+  "cls": "skipped",
+  "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
+ "https://www.ncsc.nl/ransomware/jaarbeeld-ransomware-2025": {
+  "checked_at_utc": "2026-12-20T21:05:08+00:00",
+  "cls": "ok",
+  "final_url": "https://www.ncsc.nl/ransomware/jaarbeeld-ransomware-2025",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Jaarbeeld Ransomware 2025 | NCSC"
+ },
+ "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/08/18/cyberbeveiligingswet-brengt-nieuwe-verplichtingen-met-zich-mee-voor-het-hoger-onderwijs": {
+  "checked_at_utc": "2026-12-20T21:05:14+00:00",
+  "cls": "ok",
+  "final_url": "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/08/18/cyberbeveiligingswet-brengt-nieuwe-verplichtingen-met-zich-mee-voor-het-hoger-onderwijs",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Cyberbeveiligingswet brengt nieuwe verplichtingen met zich mee voor het hoger onderwijs | Inspectie van het onderwijs"
+ },
+ "https://www.surf.nl/en/case-study/what-maastricht-university-learned-from-the-ransomware-attack-part-2": {
+  "checked_at_utc": "2026-12-20T21:05:22+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/en/case-study/what-maastricht-university-learned-from-the-ransomware-attack-part-2",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "What Maastricht University learned from the ransomware attack (part 2) | SURF.nl"
+ },
+ "https://www.surf.nl/files/2024-10/surf-cyberdreigingsbeeld-2014-2024-def.pdf": {
+  "checked_at_utc": "2026-12-20T21:05:27+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/files/2024-10/surf-cyberdreigingsbeeld-2014-2024-def.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
+ "https://www.university.im/netherlands/maastricht-university": {
+  "checked_at_utc": "2026-12-20T21:05:14+00:00",
+  "cls": "ok",
+  "final_url": "https://www.university.im/netherlands/maastricht-university/",
+  "hops": [
+   "https://www.university.im/netherlands/maastricht-university"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "Maastricht University: Fees &amp; Ranking | University.im"
+ },
+ "https://www.verizon.com/about/news/2025-data-breach-investigations-report-emea": {
+  "checked_at_utc": "2026-12-20T21:05:24+00:00",
+  "cls": "ok",
+  "final_url": "https://www.verizon.com/about/news/2025-data-breach-investigations-report-emea",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Verizon\u00e2\u0080\u0099s 2025 Data Breach Investigations Report: System intrusion breaches double in EMEA | About Verizon"
+ },
+ "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf": {
+  "checked_at_utc": "2026-12-20T21:05:01+00:00",
+  "cls": "ok",
+  "final_url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ }
+}

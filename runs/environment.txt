@@ -1,0 +1,26 @@
+recorded_utc: 2026-12-20T20:59:31+00:00
+platform: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+python: 3.14.4
+hermes: Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77
+models_yaml_sha256: c381e04e8aa30245192a71b377abf7d1e1fbae48a8148b7165695ef40f98e1cc
+rubric_yaml_sha256: a002250e0063ce5b3ef7fee7a7a68cb2124039e77e651c0b20eee18c27569c6a
+
+pip freeze:
+certifi==2026.11.20
+charset-normalizer==3.5.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+idna==3.22
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+PyYAML==6.0.5
+requests==2.34.2
+tzdata==2026.6
+urllib3==2.8.1
