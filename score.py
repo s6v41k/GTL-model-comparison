@@ -9,7 +9,7 @@ Workflow (see README):
   python score.py report       # merge everything -> results/*.csv, summary.md, charts   (de-blinds)
   python score.py consistency  # your own agreement between round 1 and round 2 of scoring
 
-Only completed runs of phase 'main' are scored (latest completed attempt per model and repetition).
+Only completed runs of phase 'main' (experiment 1) and 'team' (experiment 2) are scored (latest completed attempt per model and repetition).
 All thresholds and weights come from rubric.yaml.
 """
 from __future__ import annotations
@@ -43,6 +43,7 @@ SEED_FILE = RESULTS / ".blind_seed"
 CLAIM_FIELDS = ["blind_id", "claim_no", "stratum", "claim_text", "ref_numbers", "reference_url",
                 "url_status", "page_title", "verdict", "note", "checked_at"]
 SCORE_FIELDS = ["blind_id", "criterion", "score", "override", "note", "scorer", "scored_at", "round"]
+SCORED_PHASES = ("main", "team")  # experiment 1 and experiment 2 (model_key "team-<model>")
 VERDICT_VALUE = {"supported": 1.0, "partially_supported": 0.5, "unsupported": 0.0, "contradicted": 0.0}
 
 
@@ -78,7 +79,7 @@ def completed_runs(runs_dir: Path = RUNS) -> list[dict]:
     """Latest completed attempt per (model_key, rep) of phase 'main', with the report text attached."""
     best: dict[tuple, dict] = {}
     for r in read_csv(runs_dir / "results.csv"):
-        if r["phase"] != "main" or r["status"] != "completed":
+        if r["phase"] not in SCORED_PHASES or r["status"] != "completed":
             continue
         k = (r["model_key"], int(r["rep"]))
         if k not in best or int(r["attempt"]) > int(best[k]["attempt"]):
@@ -454,7 +455,7 @@ def cmd_report(a) -> int:
         sq, se = stats(qs), stats(qe)
         row.update(quality_mean=sq["mean"], quality_min=sq["min"], quality_max=sq["max"], quality_n=sq["n"],
                    quality_equal_weights_mean=se["mean"])
-        mine = [r for r in all_rows if r["phase"] == "main" and r["model_key"] == model]
+        mine = [r for r in all_rows if r["phase"] in SCORED_PHASES and r["model_key"] == model]
         done = [r for r in mine if r["status"] == "completed"]
         row.update(attempts=len(mine), completed=len(done),
                    completion_rate=round(len(done) / len(mine), 3) if mine else None,

@@ -1,0 +1,18 @@
+# Experiment 2: the same GTL task done by a team of four Hermes profiles on a Kanban board.
+# The only difference from experiment 1 is the ARCHITECTURE: the model, the frozen prompt and the
+# reasoning level are the same as in the single-agent runs, so differences can be attributed to the team setup.
+model_key: glm-5.3              # key from models.yaml: the model that every profile uses
+reasoning: medium               # same as experiment 1 (--reasoning medium)
+max_turns: 100                  # per worker, same cap as one single-agent run (so the team has up to 4x the turns)
+task_max_runtime: 45m           # per task; the dispatcher stops a worker that runs longer
+task_max_retries: 2             # a task is blocked after this many consecutive failures
+# Everything else is switched off so that only the workflow differs: no memory, no skills, no browser, no delegation.
+enabled_toolsets_note: "web, file, terminal, todo stay on; kanban lifecycle tools are injected by the dispatcher"
+disabled_toolsets: [browser, vision, image_gen, tts, code_execution, delegation, cronjob, memory, session_search, computer_use, skills]
+# Pipeline: each task is a child of the previous one (the later roles read the earlier roles' files).
+roles:
+  - {key: collector, profile: gtl-collector, soul: team/roles/collector.md, task: team/tasks/01_collect.md, title: "Collect public evidence"}
+  - {key: analyst,   profile: gtl-analyst,   soul: team/roles/analyst.md,   task: team/tasks/02_analyse.md, title: "Write the threat analysis"}
+  - {key: mapper,    profile: gtl-mapper,    soul: team/roles/mapper.md,    task: team/tasks/03_map.md,     title: "Map scenarios to ATT&CK"}
+  - {key: critic,    profile: gtl-critic,    soul: team/roles/critic.md,    task: team/tasks/04_review.md,  title: "Review and assemble the final report"}
+final_file: report.md           # written by the critic into the shared workspace

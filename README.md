@@ -55,8 +55,8 @@ with `git archive | wsl tar`; results are copied back the same way.
 | 5 | `check_links.py` + `tests/test_links.py` | done |
 | 6 | `score.py` + `report_parse.py` + `attack_data.py` + `charts.py` + `tests/test_score.py` | done |
 | 7 | `attack_layer.py` + `tests/test_attack_layer.py` | done |
-| 8 | Experiment 2 (Kanban team) | todo |
-| 9 | `notes/lab-notebook.md` | todo |
+| 8 | Experiment 2 (Kanban team): `run_team.py`, `team/`, `tests/test_team.py` | built; dry run reached the analyst task and was stopped by the free-tier daily cap, resume pending |
+| 9 | `notes/lab-notebook.md` | done (template) |
 
 ## What the Hermes docs say can and cannot be scripted
 
@@ -218,6 +218,32 @@ says otherwise). It is a prioritisation index, not a probability: the full logic
 Open a layer in the [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) with *Open Existing Layer -> Upload from local*.
 The layer files follow the published layer format 4.5; opening them in the Navigator is a manual check I cannot run from here.
 
+## Experiment 2: single agent vs a Kanban team (step 8)
+
+Same model, same frozen prompt, same reasoning level as experiment 1; only the architecture differs. Four Hermes profiles
+(`gtl-collector`, `gtl-analyst`, `gtl-mapper`, `gtl-critic`, memory off, same toolsets off as listed in `team/team.yaml`) work through
+one Kanban board as a chain of tasks that hand files to each other in a shared workspace; the critic writes the final `report.md`.
+Role texts are in `team/roles/`, task texts in `team/tasks/`; the frozen prompt is copied byte-for-byte to `00_task_prompt.md` in the workspace.
+
+```bash
+python tests/test_team.py                       # 17 checks, no Hermes needed
+python run_team.py plan                         # what would happen
+python run_team.py setup                        # creates/configures the 4 profiles (no API calls), verifies them
+python run_team.py run --yes --dry-run          # one repetition -> runs/_dryrun/team-<model>/1/
+python run_team.py run --yes --reps 3           # real runs -> runs/team-<model>/<rep>/ and rows (phase 'team') in runs/results.csv
+python run_team.py run --yes --dry-run --resume <board>   # continue a board that stopped on a rate limit (slug is printed)
+```
+
+`score.py` and `attack_layer.py` treat `team-<model>` like any other model (blind copies, auto metrics, charts, layers). Per run you get
+`meta.json` with a per-role breakdown (active time, tokens, tool calls, attempts), `logs/<role>.log`, the whole `work/` directory with the
+intermediate files, and `board.json`.
+
+Scripted: profile setup, board and task creation with dependencies, dispatching, polling, metrics from the Hermes databases, report extraction,
+stopping on the daily cap and resuming. **Manual**: screenshots of the Kanban dashboard (`hermes dashboard` inside the VM) and the quality judgement.
+`wall_time_s` of a team run is the sum of the worker runs without rate-limited runs, dispatcher gaps and waits for the quota; the real elapsed
+time of an invocation is in `meta.json`. `hermes profile create` starts a loopback-only background gateway process in the VM (it hosts the dispatcher);
+no messaging channel is configured and nothing listens on a non-loopback address.
+
 ## Known risks (honest list)
 
 - **Free-tier limits.** Free OpenRouter models are rate-limited and have a daily
@@ -225,9 +251,17 @@ The layer files follow the published layer format 4.5; opening them in the Navig
   stops a run, the run is logged as `rate_limited` (not as a model failure) and
   repeated later. Fallbacks, only if needed: Google Gemini free tier or NVIDIA
   Build free credits (both are Hermes providers).
-- **Free providers are unreliable.** Observed on 2026-12-20: `intellect-4` and `gemma-4-31b` answered HTTP 429 (upstream
-  provider limit) on every attempt, `nemotron-3-ultra` answered HTTP 400 (NVIDIA function degraded). Such attempts are
-  logged in `runs/results.csv` with status `rate_limited`/`failed`; completion rate is itself a result.
+- **OpenRouter free tier: 50 requests per day, shared by all `:free` models** (account without credits). Measured on 2026-12-20: after
+  the dry run, three glm-5.3 runs and the team collector (about 50 API calls in total) every request answered
+  `HTTP 429 ... free-models-per-day`, "Limit resets at 01:00" (VM time). One agentic GTL report needs roughly 8-15 API calls, one team
+  repetition roughly 30-40, so the whole study needs several days of quota. `run_experiment.py` stops after two rate-limited runs in a row
+  (exit code 4, completed runs are skipped on rerun); `run_team.py` stops on the daily-cap message and `--resume` continues the same board.
+  Adding 10 USD of credits would lift the cap to 1000/day, but the project budget is zero. Other free providers (Google Gemini free tier,
+  NVIDIA Build) are Hermes providers too but need their own keys.
+- **Free providers are otherwise unreliable.** Earlier the same day `intellect-4` and `gemma-4-31b` answered HTTP 429 `Provider returned error`
+  (not the daily-cap text; the cause is unconfirmed and may have been the same cap) and `nemotron-3-ultra` answered HTTP 400 "DEGRADED function
+  cannot be invoked" (provider side). Such attempts are logged in `runs/results.csv` with status `rate_limited`/`failed`; completion rate is
+  itself a result.
 - **Free models can change or vanish** between runs. Hence exact IDs and dates
   per run, and no `openrouter/free` or `-latest` aliases.
 - **Nondeterminism.** Three repetitions per model show variance; they do not
