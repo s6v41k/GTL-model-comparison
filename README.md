@@ -54,7 +54,7 @@ with `git archive | wsl tar`; results are copied back the same way.
 | 4 | `run_experiment.py` (+ budget guard) + stub tests | done, dry run and 3 glm-5.3 runs completed |
 | 5 | `check_links.py` + `tests/test_links.py` | done |
 | 6 | `score.py` + `report_parse.py` + `attack_data.py` + `charts.py` + `tests/test_score.py` | done |
-| 7 | `attack_layer.py` | todo |
+| 7 | `attack_layer.py` + `tests/test_attack_layer.py` | done |
 | 8 | Experiment 2 (Kanban team) | todo |
 | 9 | `notes/lab-notebook.md` | todo |
 
@@ -200,6 +200,23 @@ python score.py consistency          # your own round-1 vs round-2 agreement (MA
 only), so it is safe to run early. Quality is the weighted mean of the criteria on 0..1; an equal-weights value
 is shown next to it as a sensitivity check. Charts show the mean with the min-max range, never a mean alone.
 `blind/` and the raw ATT&CK download are git-ignored (they are derived and can be rebuilt).
+
+## ATT&CK Navigator layers (step 7)
+
+```bash
+python tests/test_attack_layer.py                       # 23 checks
+python attack_layer.py attack   --model glm-5.3         # layers/glm-5.3_attack.json: score = how many reports name the technique
+python attack_layer.py template --model glm-5.3         # layers/glm-5.3_defense_template.csv for YOU to fill in
+python attack_layer.py all --model glm-5.3 --defense defense.csv   # attack + defense + risk layers and layers/*_risk_table.csv
+```
+
+`--model` takes one key, a comma list, or `all`; `--report FILE` (repeatable) works for any report, e.g. from experiment 2.
+The defense file is **yours**: `technique_id, strength (0..4, empty = unknown), evidence (public source), note`; the anchored scale is
+in the docstring of `attack_layer.py`. The risk layer is `risk = round(100 * a * (1 - d))` with `a` = share of reports naming the
+technique and `d` = defense strength / 4 (parent technique's strength is inherited; no data means `d = 0` unless `--missing-defense`
+says otherwise). It is a prioritisation index, not a probability: the full logic and caveats are in the docstring.
+Open a layer in the [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) with *Open Existing Layer -> Upload from local*.
+The layer files follow the published layer format 4.5; opening them in the Navigator is a manual check I cannot run from here.
 
 ## Known risks (honest list)
 
