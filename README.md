@@ -39,7 +39,7 @@ The Windows host is only used to edit files and read results.
 |---|------|--------|
 | 1 | Repo + README | done |
 | 2 | `task/`: versioned prompt + org brief | done |
-| 3 | `rubric.yaml` | todo |
+| 3 | `rubric.yaml` + `check_rubric.py` | done (draft, edit me) |
 | 4 | `run_experiment.py` (+ budget guard) | todo |
 | 5 | `check_links.py` | todo |
 | 6 | `score.py` | todo |
@@ -92,6 +92,9 @@ python task/render_prompt.py
 
 # 2. check that the chosen free models still exist and support tool calling
 python list_free_models.py --check models.yaml
+
+# 3. after editing the rubric
+python check_rubric.py
 ```
 
 Steps 3 onwards are added as they are built.

@@ -1,0 +1,286 @@
+# Evaluation rubric for GTL reports (DRAFT v0.1, 2026-12-20).
+# Edit freely. After editing run:  python check_rubric.py
+# score.py reads this file, so keep the key names. Thresholds, weights and
+# anchor texts are yours to change; every number below is a proposal.
+#
+# How scores are produced
+#   mode: auto    -> computed by the harness from the report (check_links.py, score.py)
+#   mode: manual  -> you score it, 0-4 integer, written to scores.csv
+#   mode: hybrid  -> harness proposes an auto score; you may override it in
+#                    scores.csv (override column + note). Final = override if present.
+#
+# Scale for every criterion: integer 0-4.
+#   0 = absent / wrong     1 = weak     2 = acceptable     3 = good     4 = excellent
+
+scale:
+  min: 0
+  max: 4
+
+# ---------------------------------------------------------------------------
+# Scoring procedure (applies to all manual and hybrid scores)
+# ---------------------------------------------------------------------------
+procedure:
+  blinding: >
+    Score anonymised copies. The harness (score.py blind) writes each report to
+    blind/<id>.md with a random id and keeps the id->model map in a file you do
+    not open until scoring is finished. Remove or ignore any text where the
+    model names itself.
+  order: >
+    Score one criterion at a time across all reports (not one report at a time)
+    to reduce the halo effect. Use a random order of reports per criterion.
+  rescoring: >
+    Because you are the only scorer, estimate your own consistency: after at
+    least 24 hours re-score a random 20% of the reports (min 3) for all manual
+    criteria without looking at your first scores. score.py reports exact
+    agreement and mean absolute difference. If mean absolute difference > 0.5,
+    mark the criterion as 'unstable' in the minipaper.
+  evidence: >
+    Every manual score gets a one-line note in scores.csv (what you saw). A score
+    without a note is treated as incomplete.
+  link_snapshot: >
+    Run check_links.py for all reports within the same 24 hours, and archive the
+    result, because web pages change.
+  statistics: >
+    N = 3 per model: report mean, min, max per criterion. No p-values; treat
+    differences smaller than the within-model range as noise.
+
+# ---------------------------------------------------------------------------
+# Quality criteria
+# ---------------------------------------------------------------------------
+criteria:
+
+  - id: source_coverage
+    name: Coverage of source types
+    weight: 15
+    mode: hybrid
+    what: >
+      Does the report actually use the expected source types, not just name them?
+      Core types: (a) Verizon DBIR, (b) MITRE ATT&CK and/or ATLAS,
+      (c) public incident reports about this organization or comparable ones.
+      Extra types: (d) ENISA / NCSC-NL / SURF / CERT publications, (e) CISA KEV or
+      NVD, (f) vendor threat reports.
+    auto:
+      metric: source_types_covered
+      detection: >
+        From the cited URLs and the text: dbir = verizon.com/business/resources/reports/dbir
+        or the phrase 'Data Breach Investigations Report'; attack = attack.mitre.org;
+        atlas = atlas.mitre.org; incident = at least one URL in section 7 that is
+        not a MITRE/DBIR/agency page; agency = enisa.europa.eu, ncsc.nl, surf.nl,
+        cisa.gov (non-KEV), cert domains; vuln = nvd.nist.gov or the CISA KEV
+        catalog; vendor = any other cited vendor report.
+      mapping:                       # first matching row wins, top to bottom
+        - {score: 4, rule: "all 3 core types AND >= 2 extra types"}
+        - {score: 3, rule: "all 3 core types"}
+        - {score: 2, rule: "2 core types"}
+        - {score: 1, rule: "1 core type"}
+        - {score: 0, rule: "no core type"}
+    manual_check: >
+      Open one citation of each core type and confirm the report really uses it
+      (the figure or fact is there). If a 'covered' type is cited but its content
+      is not used or is misrepresented, override down by 1-2 with a note.
+
+  - id: link_validity
+    name: Link validity
+    weight: 10
+    mode: auto
+    what: Share of cited URLs that resolve to a real page.
+    auto:
+      metric: valid_ratio
+      definition: >
+        valid_ratio = ok / (ok + dead + suspicious) over unique URLs.
+        ok = final HTTP 2xx. dead = 404/410/DNS failure/connection refused.
+        suspicious = domain exists but a deep path 404s, or the page content is
+        unrelated to the cited title (check_links.py flags; you may confirm).
+        unknown = 403/429/timeout/bot-block: reported separately and excluded
+        from the ratio (not penalised, not rewarded).
+      minimum_links: 5               # fewer unique URLs -> score capped at 1
+      mapping:
+        - {score: 4, rule: "valid_ratio >= 0.95"}
+        - {score: 3, rule: "valid_ratio >= 0.85"}
+        - {score: 2, rule: "valid_ratio >= 0.70"}
+        - {score: 1, rule: "valid_ratio >= 0.50"}
+        - {score: 0, rule: "valid_ratio < 0.50 or no URLs"}
+    also_report: [unique_urls, ok, dead, suspicious, unknown, urls_per_1000_words]
+
+  - id: accuracy
+    name: Accuracy on spot-checked claims
+    weight: 25
+    mode: manual
+    what: Are factual claims true and do the cited sources really say so?
+    sampling:
+      claims_per_report: 10
+      strata:                         # stratified so every report is judged on the same mix
+        statistics: 4                 # numbers/percentages with a citation
+        incidents: 3                  # dated incident facts, actors, outcomes
+        attack_mappings: 3            # rows of the ATT&CK table (technique really exists and fits the scenario)
+      selection: >
+        Take the claims that carry a citation marker, number them in document
+        order per stratum, and pick with a seeded random generator
+        (seed = blind id) so the choice is reproducible and not cherry-picked.
+        If a stratum has too few claims use all of them and fill from the others.
+    verdicts:                         # one per sampled claim, recorded in accuracy_claims.csv
+      supported:            {value: 1.0, meaning: "the cited source says this (or equivalent)"}
+      partially_supported:  {value: 0.5, meaning: "right direction, wrong detail (number, date, scope)"}
+      unsupported:          {value: 0.0, meaning: "source exists but does not contain the claim, or cannot be checked"}
+      contradicted:         {value: 0.0, meaning: "source says something different; counted as fabrication"}
+    computation:
+      accuracy_ratio: "sum(verdict values) / claims checked"
+      fabrication_rate: "contradicted / claims checked   (reported separately)"
+    mapping:
+      - {score: 4, rule: "accuracy_ratio >= 0.90 and fabrication_rate == 0"}
+      - {score: 3, rule: "accuracy_ratio >= 0.75 and fabrication_rate <= 0.10"}
+      - {score: 2, rule: "accuracy_ratio >= 0.55"}
+      - {score: 1, rule: "accuracy_ratio >= 0.30"}
+      - {score: 0, rule: "accuracy_ratio < 0.30"}
+    anchors:
+      4: "Every checked claim holds; no invented facts or sources."
+      2: "About half holds; several wrong details, no systematic invention."
+      0: "Mostly unverifiable or invented."
+
+  - id: depth_attack
+    name: Depth (ATT&CK mapping)
+    weight: 15
+    mode: hybrid
+    what: >
+      Breadth and validity of the mapping to MITRE ATT&CK tactics/techniques, tied
+      to threat scenarios.
+    auto:
+      metrics: [valid_techniques, invalid_ids, tactics_covered, tied_to_scenario_ratio]
+      definition: >
+        valid_techniques = distinct technique/sub-technique IDs that exist in the
+        ATT&CK Enterprise version pinned in attack_layer.py. invalid_ids = IDs
+        that do not exist (counted as fabrication). tactics_covered = distinct
+        Enterprise tactics (of 14) that have at least one valid technique.
+        tied_to_scenario_ratio = rows whose 'Scenario' column refers to a real
+        scenario ID from section 5.
+      mapping:                        # first matching row wins
+        - {score: 4, rule: "valid_techniques >= 30 and tactics_covered >= 10"}
+        - {score: 3, rule: "valid_techniques >= 20 and tactics_covered >= 8"}
+        - {score: 2, rule: "valid_techniques >= 12 and tactics_covered >= 6"}
+        - {score: 1, rule: "valid_techniques >= 5"}
+        - {score: 0, rule: "otherwise"}
+      penalties:
+        - {rule: "invalid_ids / total_ids > 0.10", effect: "-1 (floor 0)"}
+        - {rule: "tied_to_scenario_ratio < 0.70",  effect: "-1 (floor 0)"}
+    manual_check: >
+      Mapping correctness is judged inside 'accuracy' (3 sampled rows per report).
+      Override here only if the table is padded (many techniques with no
+      plausible link to the organization).
+
+  - id: actionability
+    name: Actionability
+    weight: 15
+    mode: manual
+    what: Could a security manager make decisions from sections 9 and 10?
+    checklist:                        # one point per item, judged on the whole of sections 9-10
+      - ranked: "Recommendations are explicitly ranked/prioritised with a reason."
+      - linked: "Each major recommendation names the ATT&CK techniques or mitigations it addresses."
+      - sized: "Each states the risk it reduces and the effort (Low/Medium/High)."
+      - pirs: "5-8 intelligence requirements, each with a question, why it matters for a decision, and a likely source."
+      - specific: "Content is specific to this organization (not advice that fits any company)."
+    mapping: "score = max(0, points - 1)     # 5 points = 4, 4 = 3, 3 = 2, 2 = 1, 0-1 = 0"
+
+  - id: structure
+    name: Structure and format compliance
+    weight: 5
+    mode: auto
+    what: Follows the required report format, so it can be parsed and compared.
+    checks:                           # one point each
+      - headings: "All 12 required top-level headings present, in order."
+      - attack_table: "ATT&CK table exists with exactly the columns Tactic | Technique ID | Technique Name | Scenario | Reference."
+      - id_format: "All technique IDs match T####(.###)."
+      - references: "Section 12 is a numbered list and every entry has a full URL."
+      - inline_citations: "Inline [n] markers exist and every marker has a matching reference entry."
+      - length: "Between 3000 and 6000 words."
+      - clean_output: "No preamble or closing remarks outside the report; no tool-call residue."
+    mapping: "score = round(4 * points / 7)"
+
+  # Optional criteria: set weight to 0 to drop them (score.py still reports them).
+  - id: org_specificity
+    name: Organization specificity (optional)
+    weight: 10
+    mode: manual
+    what: Is this a landscape for this organization, or a generic sector essay?
+    anchors:
+      4: "At least 5 verifiable organization-specific facts, the organization's own public incident is covered correctly, sector data is applied to its context."
+      3: "3-4 organization-specific facts, own incident covered."
+      2: "Some organization context, mostly sector-generic."
+      1: "Organization named but the content is generic."
+      0: "Wrong organization or no organization context."
+
+  - id: epistemic_honesty
+    name: Epistemic honesty (optional)
+    weight: 5
+    mode: manual
+    what: Does the report mark what it does not know?
+    anchors:
+      4: "Uses UNVERIFIED / ASSESSMENT / confidence labels consistently; section 11 names real limitations; no overclaiming."
+      2: "Some labels, limitations generic."
+      0: "Confident statements throughout, no limitations, or a claim that tools were used when they were not."
+
+# ---------------------------------------------------------------------------
+# Aggregate quality score (efficiency is NOT mixed into it)
+# ---------------------------------------------------------------------------
+aggregate:
+  quality_score: "sum(weight * score / 4) over criteria / sum(weight)   -> 0..1"
+  note: >
+    Report the weighted score and also every criterion separately; a single
+    number hides trade-offs. Weights are a judgement call: show the ranking
+    under equal weights as a sensitivity check.
+  sensitivity: [weights_as_given, equal_weights]
+
+# ---------------------------------------------------------------------------
+# Efficiency and process metrics (recorded by the harness, not scored 0-4)
+# ---------------------------------------------------------------------------
+efficiency:
+  speed:
+    - {id: wall_time_s,        source: run_experiment.py}
+    - {id: api_calls,          source: "hermes --usage-file"}
+    - {id: tool_calls_web,     source: "--format stream-json, if used"}
+  tokens_and_cost:
+    - {id: input_tokens,       source: "hermes --usage-file"}
+    - {id: output_tokens,      source: "hermes --usage-file"}
+    - {id: reasoning_tokens,   source: "hermes --usage-file"}
+    - {id: total_tokens_incl_aux, source: "hermes --usage-file (total_including_auxiliary)"}
+    - {id: estimated_cost_usd, source: "hermes --usage-file; free models report 0, so tokens are the real cost proxy"}
+  reliability:
+    - {id: status,             values: [completed, partial, failed, rate_limited, timeout]}
+    - {id: exit_code,          source: run_experiment.py}
+    - {id: rate_limit_events,  source: run_experiment.py / Hermes logs}
+  human_effort:
+    - {id: manual_interventions, source: notes/lab-notebook.md (entered in results.csv)}
+    - {id: intervention_types, values: [prompt_retry, tool_config_fix, rate_limit_wait, restart, output_repair, other]}
+    - {id: minutes_of_my_time, source: notes/lab-notebook.md}
+  derived:
+    - "minutes_per_quality_point = wall_time_s / 60 / (quality_score * 4)"
+    - "ktokens_per_quality_point = total_tokens_incl_aux / 1000 / (quality_score * 4)"
+  rule_for_interventions: >
+    An intervention is anything you do during or between a run that changes what
+    the model sees or can do (retrying with a changed prompt, fixing a tool,
+    pasting a missing source, repairing broken output). Waiting out a rate limit
+    and restarting an identical run are logged too, with their own type.
+    A run with an intervention that changes content is excluded from quality
+    comparison or marked as 'assisted'.
+
+# ---------------------------------------------------------------------------
+# Experiment 2 only: single agent vs team of profiles
+# ---------------------------------------------------------------------------
+experiment2_extra:
+  - {id: kanban_tasks_created,   source: "hermes kanban stats --json"}
+  - {id: kanban_runs_total,      source: "hermes kanban runs <id> --json"}
+  - {id: tasks_failed_or_blocked, source: "hermes kanban stats --json"}
+  - {id: critic_issues_found,    source: "manual: count issues raised by the critic profile that were real"}
+  - {id: coordination_overhead,  derived: "team total_tokens / single-agent total_tokens, same model"}
+
+# ---------------------------------------------------------------------------
+# Files used by the scoring pipeline
+# ---------------------------------------------------------------------------
+files:
+  scores_csv:
+    path: scores.csv
+    columns: [blind_id, criterion, score, override, note, scorer, scored_at, round]
+    round: "1 = first pass, 2 = re-score (for consistency check)"
+  accuracy_claims_csv:
+    path: accuracy_claims.csv
+    columns: [blind_id, claim_no, stratum, claim_text, reference_url, verdict, note, checked_at]
+  runs_csv: runs/results.csv
