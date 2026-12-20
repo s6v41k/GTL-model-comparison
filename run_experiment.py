@@ -57,7 +57,7 @@ from render_prompt import render, sha256  # noqa: E402
 
 FIELDS = [
     "run_id", "phase", "started_utc", "model_key", "model_id", "model_reported", "provider",
-    "rep", "attempt", "mode", "profile", "toolsets", "max_turns", "prompt_file", "prompt_sha256",
+    "rep", "attempt", "mode", "profile", "toolsets", "max_turns", "reasoning", "run_budget_s", "prompt_file", "prompt_sha256",
     "hermes_version", "status", "exit_code", "wall_time_s", "api_calls", "input_tokens",
     "output_tokens", "reasoning_tokens", "cache_read_tokens", "cache_write_tokens",
     "total_tokens", "total_tokens_incl_aux", "estimated_cost_usd", "tool_calls_total",
@@ -196,6 +196,10 @@ def build_cmd(a, model: dict, prompt: str, usage_path: Path, prompt_path: Path):
                   "-t", a.toolsets, "--ignore-rules"]
     if a.max_turns:
         cmd += ["--max-turns", str(a.max_turns)]
+    if a.reasoning:
+        cmd += ["--reasoning", a.reasoning]
+    if a.run_budget:
+        cmd += ["--run-budget", str(a.run_budget)]
     if a.isolate_config:
         cmd += ["--ignore-user-config"]
     return cmd
@@ -399,6 +403,7 @@ def execute_run(a, model: dict, rep: int, attempt: int, phase: str, prompt: str,
         "model_reported": m["model_reported"], "provider": model["provider"], "rep": rep,
         "attempt": attempt, "mode": a.mode, "profile": a.profile or "", "toolsets": a.toolsets
         if a.mode == "stream" else "(profile)", "max_turns": a.max_turns if a.mode == "stream" else "",
+        "reasoning": a.reasoning if a.mode == "stream" else "", "run_budget_s": a.run_budget if a.mode == "stream" else "",
         "prompt_file": prompt_file, "prompt_sha256": prompt_sha, "hermes_version": hermes_ver,
         "status": status, "exit_code": "" if rc is None else rc, "wall_time_s": round(wall, 1),
         "api_calls": m["api_calls"], "input_tokens": m["input_tokens"],
@@ -430,6 +435,10 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--profile", default="", help="Hermes profile (agent) to use, e.g. gtl-bench")
     ap.add_argument("--toolsets", default="web", help="stream mode: Hermes toolsets (default: web only)")
     ap.add_argument("--max-turns", type=int, default=100, help="stream mode: cap on tool-calling iterations")
+    ap.add_argument("--reasoning", default="", help="stream mode: Hermes reasoning effort (none..ultra). "
+                    "Unset = whatever the config says, which can differ per model: pin it for fairness")
+    ap.add_argument("--run-budget", type=int, default=0,
+                    help="stream mode: Hermes wall-clock budget in s (wrap-up notice at 80%%); 0 = off")
     ap.add_argument("--isolate-config", action="store_true",
                     help="stream mode: also pass --ignore-user-config (decide after the dry run)")
     ap.add_argument("--timeout", type=int, default=3600, help="seconds per run")

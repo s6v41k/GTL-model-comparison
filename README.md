@@ -130,9 +130,15 @@ What the runner does and decides for you:
 - **Not enforced by the harness:** Hermes' own provider default. We always pass `--provider` and
   `-m` explicitly, so a paid default provider in `~/.hermes` is never used by the runner.
 
-Things that are guesses until the dry run in the VM confirms them (the stub only proves the
-harness logic, not Hermes itself): that `--oneshot`, `--query-file`, `--format stream-json`,
-`--ignore-rules` and `-t web` combine without error in your Hermes version; that the `web`
+Checked against the real CLI help of Hermes v1.0.2 (2026-12-20, `hermes chat --help`, no model call):
+`--oneshot`, `--query-file`, `--format stream-json`, `--ignore-rules`, `--ignore-user-config`,
+`-t`, `-m`, `--provider`, `--max-turns`, `--reasoning`, `--run-budget`, and for `hermes -z`:
+`--usage-file`. All exist. Two comparability knobs: `--reasoning LEVEL` (pin it, otherwise each
+model may run with a different effort from the config) and `--run-budget SECONDS` (Hermes gives
+the agent a wrap-up notice at 80% of the time). Both are recorded per run in `results.csv`.
+
+Still unconfirmed until the dry run in the VM (flags exist, but not that they work together) (the stub only proves the
+harness logic, not Hermes itself): that the combination of flags runs without error, that the `web`
 toolset name is right; and that `--max-turns 100` is neither too tight (truncated report) nor
 too loose. The dry run output tells us; if a flag is rejected, the error is in `stderr.txt`.
 
