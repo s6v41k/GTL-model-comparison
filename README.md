@@ -40,7 +40,7 @@ The Windows host is only used to edit files and read results.
 | 1 | Repo + README | done |
 | 2 | `task/`: versioned prompt + org brief | done |
 | 3 | `rubric.yaml` + `check_rubric.py` | done (draft, edit me) |
-| 4 | `run_experiment.py` (+ budget guard) | todo |
+| 4 | `run_experiment.py` (+ budget guard) + stub tests | done, needs the dry run in the VM |
 | 5 | `check_links.py` | todo |
 | 6 | `score.py` | todo |
 | 7 | `attack_layer.py` | todo |
@@ -98,6 +98,43 @@ python check_rubric.py
 ```
 
 Steps 3 onwards are added as they are built.
+
+## Running experiment 1 (inside the VM)
+
+```bash
+python tests/test_harness.py        # 17 checks of the runner against a stub Hermes; no model is called
+python run_experiment.py --plan     # shows the 12 runs and the exact Hermes command, runs nothing
+python run_experiment.py --dry-run  # ONE run: cheapest model, 1 repetition -> runs/_dryrun/
+python run_experiment.py --yes      # the real experiment: 4 models x 3 reps (only after the dry run is checked)
+```
+
+What the runner does and decides for you:
+
+- **Order:** repetition 1 of every model first, then repetition 2, and so on, so that
+  time-of-day effects and rate limits hit all models equally.
+- **Output per run:** `runs/<model>/<rep>/` with `report.md`, `meta.json` (exact command,
+  model ID, Hermes version, prompt hash), `stderr.txt`, and `events.jsonl` (stream mode)
+  or `usage.json` (z mode). One row per attempt is appended to `runs/results.csv`.
+- **Resume:** completed runs are skipped on rerun; failed ones are moved to
+  `runs/_attempts/` and retried. Nothing is overwritten silently.
+- **Rate limit:** classified as `rate_limited`, not as a model failure; one automatic retry
+  after a wait; two in a row stops the experiment (exit 4) because the daily cap is probably gone.
+- **Budget guard:** `BUDGET_LIMIT_USD` (default 0) or `--budget-usd`. Checked before each run
+  (spent + largest earlier run of that model) and after it. Limit 0 means any non-zero cost aborts
+  (exit 3). `--max-total-tokens` is an extra cap, useful for free tiers.
+- **Modes:** `stream` (default) uses `hermes chat --oneshot --query-file ... --format stream-json
+  --ignore-rules -t web --max-turns 100`: memory and preloaded skills are off, so run 1 cannot teach
+  run 2. It gives tokens and tool-call counts but no dollar cost, so it only accepts free models.
+  `--mode z` uses `hermes -z ... --usage-file` (tokens and cost) but needs a Hermes profile with
+  memory and unwanted tools switched off (`--profile gtl-bench`).
+- **Not enforced by the harness:** Hermes' own provider default. We always pass `--provider` and
+  `-m` explicitly, so a paid default provider in `~/.hermes` is never used by the runner.
+
+Things that are guesses until the dry run in the VM confirms them (the stub only proves the
+harness logic, not Hermes itself): that `--oneshot`, `--query-file`, `--format stream-json`,
+`--ignore-rules` and `-t web` combine without error in your Hermes version; that the `web`
+toolset name is right; and that `--max-turns 100` is neither too tight (truncated report) nor
+too loose. The dry run output tells us; if a flag is rejected, the error is in `stderr.txt`.
 
 ## Known risks (honest list)
 
