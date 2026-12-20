@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Runs the remaining experiments inside the VM, one OpenRouter free-tier day at a time.
+# The free tier allows 50 requests per day (all :free models together) and resets at 01:00 VM time, so the
+# script works until the cap is hit (the runners stop themselves), sleeps until 01:02 the next day and repeats.
+# Finished work is skipped on every pass. Stops when everything below is completed or after MAX_DAYS passes.
+#
+#   nohup bash scripts/run_queue.sh > ~/queue.log 2>&1 &
+#
+# Edit MODELS / REPS here. nemotron-3-ultra is left out on purpose (provider answered HTTP 400 "degraded");
+# add it to MODELS when `hermes chat -q ...` works with it again.
+set -u
+export PATH="$HOME/.local/bin:$PATH"
+cd "$(dirname "$0")/.." && . .venv/bin/activate
+MODELS="${MODELS:-gemma-4-31b,intellect-4}"
+REPS="${REPS:-3}"
+MAX_DAYS="${MAX_DAYS:-7}"
+TEAM_BOARD_REP1="${TEAM_BOARD_REP1:-}"   # slug of an interrupted board for team repetition 1, if any
+
+done_count() {  # completed main/team runs for a model key
+  python - "$1" <<'PY'
+import csv, sys
+k = sys.argv[1]
+rows = list(csv.DictReader(open("runs/results.csv", encoding="utf-8")))
+print(len({r["rep"] for r in rows if r["model_key"] == k and r["phase"] in ("main", "team") and r["status"] == "completed"}))
+PY
+}
+all_done() {
+  for m in ${MODELS//,/ }; do [ "$(done_count "$m")" -ge "$REPS" ] || return 1; done
+  [ "$(done_count team-glm-5.3)" -ge "$REPS" ]
+}
+
+for pass in $(seq 1 "$MAX_DAYS"); do
+  echo "=== pass $pass  $(date '+%F %T')"
+  if [ -n "$TEAM_BOARD_REP1" ] && [ "$(python -c "import json;print(json.load(open('runs/team-glm-5.3/1/meta.json')).get('status'))" 2>/dev/null)" != "completed" ]; then
+    echo "--- resume team board $TEAM_BOARD_REP1"
+    python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1"
+  fi
+  echo "--- single agents: $MODELS"
+  python -u run_experiment.py --yes --models "$MODELS" --reps "$REPS" --reasoning medium
+  echo "--- team"
+  python -u run_team.py run --yes --reps "$REPS"
+  if all_done; then echo "QUEUE DONE $(date '+%F %T')"; exit 0; fi
+  now=$(date +%s); t=$(date -d "today 01:02" +%s); [ "$now" -ge "$t" ] && t=$(date -d "tomorrow 01:02" +%s)
+  echo "cap reached or work left; sleeping until $(date -d @"$t" '+%F %T')"
+  sleep $((t - now))
+done
+echo "QUEUE STOPPED after $MAX_DAYS passes $(date '+%F %T')"

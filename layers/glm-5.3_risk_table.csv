@@ -1,0 +1,41 @@
+technique_id,technique_name,named_in_reports,n_reports,attack_a,defense_strength,defense_source,defense_d,risk
+T1068,Exploitation for Privilege Escalation,3,3,1.0,,none,0.0,100
+T1083,File and Directory Discovery,3,3,1.0,,none,0.0,100
+T1566.002,Spearphishing Link,3,3,1.0,,none,0.0,100
+T1190,Exploit Public-Facing Application,3,3,1.0,1,direct,0.25,75
+T1021.002,SMB/Windows Admin Shares,2,3,0.667,,none,0.0,67
+T1059.003,Windows Command Shell,2,3,0.667,,none,0.0,67
+T1489,Service Stop,2,3,0.667,,none,0.0,67
+T1498,Network Denial of Service,2,3,0.667,,none,0.0,67
+T1562.001,Disable or Modify Tools,2,3,0.667,,none,0.0,67
+T1486,Data Encrypted for Impact,3,3,1.0,2,direct,0.5,50
+T1490,Inhibit System Recovery,3,3,1.0,2,direct,0.5,50
+T1005,Data from Local System,1,3,0.333,,none,0.0,33
+T1016,System Network Configuration Discovery,1,3,0.333,,none,0.0,33
+T1021,Remote Services,1,3,0.333,,none,0.0,33
+T1041,Exfiltration Over C2 Channel,1,3,0.333,,none,0.0,33
+T1046,Network Service Discovery,1,3,0.333,,none,0.0,33
+T1070.004,File Deletion,1,3,0.333,,none,0.0,33
+T1071.001,Web Protocols,1,3,0.333,,none,0.0,33
+T1078,Valid Accounts,1,3,0.333,,none,0.0,33
+T1087.002,Domain Account,1,3,0.333,,none,0.0,33
+T1098,Account Manipulation,1,3,0.333,,none,0.0,33
+T1105,Ingress Tool Transfer,1,3,0.333,,none,0.0,33
+T1110,Brute Force,1,3,0.333,,none,0.0,33
+T1114,Email Collection,1,3,0.333,,none,0.0,33
+T1135,Network Share Discovery,1,3,0.333,,none,0.0,33
+T1136,Create Account,1,3,0.333,,none,0.0,33
+T1195,Supply Chain Compromise,1,3,0.333,,none,0.0,33
+T1204.001,Malicious Link,1,3,0.333,,none,0.0,33
+T1204.002,Malicious File,1,3,0.333,,none,0.0,33
+T1210,Exploitation of Remote Services,1,3,0.333,,none,0.0,33
+T1213,Data from Information Repositories,1,3,0.333,,none,0.0,33
+T1505.003,Web Shell,1,3,0.333,,none,0.0,33
+T1543.003,Windows Service,1,3,0.333,,none,0.0,33
+T1555.003,Credentials from Web Browsers,1,3,0.333,,none,0.0,33
+T1567,Exfiltration Over Web Service,1,3,0.333,,none,0.0,33
+T1586.002,Email Accounts,1,3,0.333,,none,0.0,33
+T1595,Active Scanning,1,3,0.333,,none,0.0,33
+T1003,OS Credential Dumping,1,3,0.333,1,direct,0.25,25
+T1003.001,LSASS Memory,1,3,0.333,1,inherited,0.25,25
+T1003.004,LSA Secrets,1,3,0.333,1,inherited,0.25,25
