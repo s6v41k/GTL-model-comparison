@@ -27,6 +27,7 @@ Safety:
 Examples:
   python run_experiment.py --plan
   python run_experiment.py --dry-run                      # 1 cheap model, 1 repetition
+  python run_experiment.py --dry-run --models glm-5.3     # dry run on a model that answers today
   python run_experiment.py --yes --reps 3                 # the real experiment
   python run_experiment.py --yes --models nemotron-3-ultra,glm-5.3 --reps 1
 """
@@ -470,7 +471,8 @@ def main() -> int:
     cfg = yaml.safe_load(a.models_file.read_text(encoding="utf-8"))
     catalog = {m["key"]: m for m in cfg["models"]}
     if a.dry_run:
-        keys, reps, phase = [cfg["dry_run_model"]], 1, "dryrun"
+        first = a.models.split(",")[0].strip() if a.models else cfg["dry_run_model"]
+        keys, reps, phase = [first], 1, "dryrun"
     else:
         keys = [k.strip() for k in a.models.split(",")] if a.models else list(catalog)
         reps, phase = a.reps, "main"
