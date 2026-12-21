@@ -1,0 +1,86 @@
+{
+  "name": "all: defense strength",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Believed defense strength per technique, from a user-provided file (0..4).",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "showName": true,
+    "showID": true,
+    "showAggregateScores": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1003",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://cms.law/en/gbr/legal-updates/lessons-learnt-from-the-maastricht-university-cyber-attack. Author judgement from a public statement. UM committed (2020) to closer monitoring/restriction of domain-admin account use; implementation not publicly evidenced.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://cms.law/en/gbr/legal-updates/lessons-learnt-from-the-maastricht-university-cyber-attack. Author judgement from a public statement. UM committed (2020) to more accurate software updates; UM says it receives ~100,000 updates/year. Current patch SLA unknown.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 2,
+      "comment": "Defense strength 2/4. Evidence: https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/. Author judgement from a public statement. UM stated (2020) that all critical systems now have online and offline backups; coverage and restore testing not public.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 2,
+      "comment": "Defense strength 2/4. Evidence: https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/. Author judgement from a public statement. Same statement as T1486 (offline backups); 2020-era, not verified.",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ec4647",
+      "#f2a600",
+      "#00b894"
+    ],
+    "minValue": 0,
+    "maxValue": 4
+  },
+  "legendItems": [
+    {
+      "label": "0 no control known",
+      "color": "#ec4647"
+    },
+    {
+      "label": "2 partial",
+      "color": "#f2a600"
+    },
+    {
+      "label": "4 strong",
+      "color": "#00b894"
+    }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false,
+  "metadata": [
+    {
+      "name": "layer",
+      "value": "defense strength (user-provided file)"
+    },
+    {
+      "name": "score meaning",
+      "value": "0 no control known ... 4 strong, layered, evidence it works; techniques with unknown strength are left out"
+    },
+    {
+      "name": "ATT&CK",
+      "value": "Enterprise v20.1"
+    }
+  ]
+}

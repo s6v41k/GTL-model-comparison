@@ -1,0 +1,214 @@
+{
+  "name": "nemotron-3.5-lightning: risk",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Prioritisation index: how consistently reports name a technique x how weak the defense is believed to be.",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "showName": true,
+    "showID": true,
+    "showAggregateScores": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1566.001",
+      "score": 100,
+      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 2/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 100,
+      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 2/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(1.0) x (1 - d(0.5)); named in 2/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(1.0) x (1 - d(0.5)); named in 2/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1113",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.001",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.004",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 50,
+      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense inherited from the parent technique.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense strength from file.",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#00b894",
+      "#f2a600",
+      "#ec4647"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "low",
+      "color": "#00b894"
+    },
+    {
+      "label": "medium",
+      "color": "#f2a600"
+    },
+    {
+      "label": "high",
+      "color": "#ec4647"
+    }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false,
+  "metadata": [
+    {
+      "name": "layer",
+      "value": "risk = attack x (1 - defense)"
+    },
+    {
+      "name": "formula",
+      "value": "risk = round(100 * a * (1 - d)); a = reports naming t / N; d = defense strength / 4"
+    },
+    {
+      "name": "missing defense",
+      "value": "d = 0 for 20 of 24 techniques"
+    },
+    {
+      "name": "caveat",
+      "value": "prioritisation index, not a measured probability"
+    },
+    {
+      "name": "ATT&CK",
+      "value": "Enterprise v20.1"
+    }
+  ]
+}

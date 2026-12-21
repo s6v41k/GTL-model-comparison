@@ -1,0 +1,103 @@
+{
+  "name": "flint-v1.1: attack (GTL reports)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Techniques named by 1 GTL report(s). Score = number of reports naming the technique.",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "showName": true,
+    "showID": true,
+    "showAggregateScores": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1003.001",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685",
+      "score": 1,
+      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#cce3fd",
+      "#0e3d7e"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "named by few reports",
+      "color": "#cce3fd"
+    },
+    {
+      "label": "named by most reports",
+      "color": "#0e3d7e"
+    }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false,
+  "metadata": [
+    {
+      "name": "layer",
+      "value": "attack (from generated GTL reports)"
+    },
+    {
+      "name": "reports",
+      "value": "flint-v1.1/rep1"
+    },
+    {
+      "name": "score meaning",
+      "value": "number of reports (0..1) whose ATT&CK table names the technique"
+    },
+    {
+      "name": "ATT&CK",
+      "value": "Enterprise v20.1"
+    }
+  ]
+}
