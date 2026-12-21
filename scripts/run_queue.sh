@@ -6,13 +6,13 @@
 #
 #   nohup bash scripts/run_queue.sh > ~/queue.log 2>&1 &
 #
-# Edit MODELS / REPS here (keys from models.yaml; glm-5.3 is run by the team branch and by earlier main runs).
+# Edit MODELS (key:repetitions) / TEAM_REPS here (keys from models.yaml; glm-5.3 is run by the team branch and by earlier main runs).
 # Order = priority: flint-v1.1 is last because one report uses most of a day's 50 requests (about 1650 s, 770k tokens).
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 cd "$(dirname "$0")/.." && . .venv/bin/activate
-MODELS="${MODELS:-nemotron-3.5-lightning,gemma-4-31b,flint-v1.1}"
-REPS="${REPS:-3}"
+MODELS="${MODELS:-nemotron-3.5-lightning:3,gemma-4-31b:3,flint-v1.1:2}"   # key:repetitions
+TEAM_REPS="${TEAM_REPS:-2}"
 MAX_DAYS="${MAX_DAYS:-7}"
 TEAM_BOARD_REP1="${TEAM_BOARD_REP1:-}"   # slug of an interrupted board for team repetition 1, if any
 
@@ -25,8 +25,8 @@ print(len({r["rep"] for r in rows if r["model_key"] == k and r["phase"] in ("mai
 PY
 }
 all_done() {
-  for m in ${MODELS//,/ }; do [ "$(done_count "$m")" -ge "$REPS" ] || return 1; done
-  [ "$(done_count team-glm-5.3)" -ge "$REPS" ]
+  for mr in ${MODELS//,/ }; do [ "$(done_count "${mr%%:*}")" -ge "${mr##*:}" ] || return 1; done
+  [ "$(done_count team-glm-5.3)" -ge "$TEAM_REPS" ]
 }
 
 team_rep1_done() {
@@ -40,13 +40,13 @@ for pass in $(seq 1 "$MAX_DAYS"); do
     echo "--- resume team board $TEAM_BOARD_REP1"
     python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1"
   fi
-  for m in ${MODELS//,/ }; do
-    echo "--- single agent: $m"
-    python -u run_experiment.py --yes --models "$m" --reps "$REPS" --reasoning medium
+  for mr in ${MODELS//,/ }; do
+    echo "--- single agent: ${mr%%:*} (${mr##*:} repetitions)"
+    python -u run_experiment.py --yes --models "${mr%%:*}" --reps "${mr##*:}" --reasoning medium
   done
   if team_rep1_done; then
     echo "--- team"
-    python -u run_team.py run --yes --reps "$REPS"
+    python -u run_team.py run --yes --reps "$TEAM_REPS"
   fi
   if all_done; then echo "QUEUE DONE $(date '+%F %T')"; exit 0; fi
   now=$(date +%s); t=$(date -d "today 01:02" +%s); [ "$now" -ge "$t" ] && t=$(date -d "tomorrow 01:02" +%s)
