@@ -29,7 +29,7 @@ Examples:
   python run_experiment.py --dry-run                      # 1 cheap model, 1 repetition
   python run_experiment.py --dry-run --models glm-5.3     # dry run on a model that answers today
   python run_experiment.py --yes --reps 3                 # the real experiment
-  python run_experiment.py --yes --models nemotron-3-ultra,glm-5.3 --reps 1
+  python run_experiment.py --yes --models nemotron-3.5-lightning,glm-5.3 --reps 1
 """
 from __future__ import annotations
 

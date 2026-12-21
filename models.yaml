@@ -20,11 +20,11 @@ models:
     class: small open-weights (~31B dense)
     pricing: free
 
-  - key: nemotron-3-ultra
+  - key: nemotron-3.5-lightning
     provider: openrouter
-    model_id: nvidia/nemotron-3-ultra-550b-a55b:free
+    model_id: nvidia/nemotron-3.5-lightning:free
     vendor: NVIDIA
-    class: very large MoE (550B total / 55B active); documented in the Hermes docs
+    class: fast NVIDIA model, tool calling; replaced nemotron-3-ultra (see note below)
     pricing: free
 
   - key: glm-5.3
@@ -34,13 +34,19 @@ models:
     class: large frontier-class open-weights
     pricing: free
 
-  - key: intellect-4
+  - key: flint-v1.1
     provider: openrouter
-    model_id: prime-intellect/intellect-4:free
-    vendor: Prime Intellect
-    class: open-weights, different training lineage
+    model_id: recursive/flint-v1.1:free
+    vendor: Recursive
+    class: open model from a different lineage; replaced intellect-4 (see note below)
     pricing: free
 
 # Not used on purpose: "openrouter/free" and "~...-latest" aliases. They route to
 # whatever model is available at the moment, which would make the exact model ID
 # of a run unknowable and break reproducibility.
+
+# Swapped out on 2026-12-21 because the providers could not serve them (free tier, no retries help):
+#   nvidia/nemotron-3-ultra-550b-a55b:free  -> HTTP 400 "DEGRADED function cannot be invoked" (NVIDIA side)
+#   prime-intellect/intellect-4:free        -> HTTP 429 "Provider returned error" on every attempt (2026-12-20 and 2026-12-21)
+# google/gemma-4-31b-it:free also answered HTTP 429 "temporarily rate-limited upstream" on 2026-12-21; it stays in
+# the list and is retried at the end of every queue pass. If it never works it is reported as "no data".

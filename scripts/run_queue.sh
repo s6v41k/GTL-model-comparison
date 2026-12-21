@@ -6,12 +6,12 @@
 #
 #   nohup bash scripts/run_queue.sh > ~/queue.log 2>&1 &
 #
-# Edit MODELS / REPS here. nemotron-3-ultra is left out on purpose (provider answered HTTP 400 "degraded");
-# add it to MODELS when `hermes chat -q ...` works with it again.
+# Edit MODELS / REPS here (keys from models.yaml; glm-5.3 is run by the team branch and by earlier main runs).
+# gemma-4-31b is last because its upstream provider was rate-limiting on 2026-12-21.
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 cd "$(dirname "$0")/.." && . .venv/bin/activate
-MODELS="${MODELS:-gemma-4-31b,intellect-4}"
+MODELS="${MODELS:-nemotron-3.5-lightning,flint-v1.1,gemma-4-31b}"
 REPS="${REPS:-3}"
 MAX_DAYS="${MAX_DAYS:-7}"
 TEAM_BOARD_REP1="${TEAM_BOARD_REP1:-}"   # slug of an interrupted board for team repetition 1, if any
@@ -31,12 +31,12 @@ all_done() {
 
 for pass in $(seq 1 "$MAX_DAYS"); do
   echo "=== pass $pass  $(date '+%F %T')"
+  echo "--- single agents: $MODELS"
+  python -u run_experiment.py --yes --models "$MODELS" --reps "$REPS" --reasoning medium
   if [ -n "$TEAM_BOARD_REP1" ] && [ "$(python -c "import json;print(json.load(open('runs/team-glm-5.3/1/meta.json')).get('status'))" 2>/dev/null)" != "completed" ]; then
     echo "--- resume team board $TEAM_BOARD_REP1"
     python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1"
   fi
-  echo "--- single agents: $MODELS"
-  python -u run_experiment.py --yes --models "$MODELS" --reps "$REPS" --reasoning medium
   echo "--- team"
   python -u run_team.py run --yes --reps "$REPS"
   if all_done; then echo "QUEUE DONE $(date '+%F %T')"; exit 0; fi

@@ -68,7 +68,7 @@ def main() -> int:
 
         # 3. z mode + skip on rerun
         t = base / "b"; t.mkdir()
-        args = ["--mode", "z", "--yes", "--models", "glm-5.3,intellect-4", "--reps", "2"]
+        args = ["--mode", "z", "--yes", "--models", "glm-5.3,flint-v1.1", "--reps", "2"]
         r = run(t, *args)
         rs = rows(t)
         check("z mode: 4 runs completed", r.returncode == 0 and len(rs) == 4 and all(x["status"] == "completed" for x in rs))
@@ -79,7 +79,7 @@ def main() -> int:
 
         # 4. rate limit: two in a row -> stop, exit 4
         t = base / "c"; t.mkdir()
-        r = run(t, "--yes", "--models", "glm-5.3,intellect-4,gemma-4-31b", "--reps", "1",
+        r = run(t, "--yes", "--models", "glm-5.3,flint-v1.1,gemma-4-31b", "--reps", "1",
                 "--retry-rate-limited", "0", env={"FAKE_HERMES": "rate_limit"})
         rs = rows(t)
         check("rate limit: classified, stops after 2, exit 4",
@@ -87,7 +87,7 @@ def main() -> int:
 
         # 5. budget guard with limit 0 and a run that reports a cost
         t = base / "d"; t.mkdir()
-        r = run(t, "--mode", "z", "--yes", "--models", "glm-5.3,intellect-4", "--reps", "1",
+        r = run(t, "--mode", "z", "--yes", "--models", "glm-5.3,flint-v1.1", "--reps", "1",
                 env={"FAKE_HERMES": "cost"})
         check("budget 0: aborts after a non-zero cost, exit 3", r.returncode == 3 and len(rows(t)) == 1 and "BUDGET GUARD" in r.stdout)
 
