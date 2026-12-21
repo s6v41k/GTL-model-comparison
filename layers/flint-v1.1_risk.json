@@ -24,18 +24,6 @@
       "enabled": true
     },
     {
-      "techniqueID": "T1566",
-      "score": 100,
-      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 1/1; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
-      "techniqueID": "T1566.001",
-      "score": 100,
-      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 1/1; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
       "techniqueID": "T1685",
       "score": 100,
       "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 1/1; no defense data, assumed d=0.",
@@ -45,6 +33,18 @@
       "techniqueID": "T1003.001",
       "score": 75,
       "comment": "risk 75 = 100 x a(1.0) x (1 - d(0.25)); named in 1/1; defense inherited from the parent technique.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 75,
+      "comment": "risk 75 = 100 x a(1.0) x (1 - d(0.25)); named in 1/1; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 75,
+      "comment": "risk 75 = 100 x a(1.0) x (1 - d(0.25)); named in 1/1; defense strength from file.",
       "enabled": true
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "name": "missing defense",
-      "value": "d = 0 for 4 of 7 techniques"
+      "value": "d = 0 for 2 of 7 techniques"
     },
     {
       "name": "caveat",

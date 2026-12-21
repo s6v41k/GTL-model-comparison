@@ -19,14 +19,14 @@
   "techniques": [
     {
       "techniqueID": "T1566.001",
-      "score": 100,
-      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 2/2; no defense data, assumed d=0.",
+      "score": 75,
+      "comment": "risk 75 = 100 x a(1.0) x (1 - d(0.25)); named in 2/2; defense strength from file.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.002",
-      "score": 100,
-      "comment": "risk 100 = 100 x a(1.0) x (1 - d(0.0)); named in 2/2; no defense data, assumed d=0.",
+      "score": 75,
+      "comment": "risk 75 = 100 x a(1.0) x (1 - d(0.25)); named in 2/2; defense strength from file.",
       "enabled": true
     },
     {
@@ -39,12 +39,6 @@
       "techniqueID": "T1490",
       "score": 50,
       "comment": "risk 50 = 100 x a(1.0) x (1 - d(0.5)); named in 2/2; defense strength from file.",
-      "enabled": true
-    },
-    {
-      "techniqueID": "T1021",
-      "score": 50,
-      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
       "enabled": true
     },
     {
@@ -73,18 +67,6 @@
     },
     {
       "techniqueID": "T1071",
-      "score": 50,
-      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
-      "techniqueID": "T1078",
-      "score": 50,
-      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
-      "techniqueID": "T1078.002",
       "score": 50,
       "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
       "enabled": true
@@ -126,18 +108,6 @@
       "enabled": true
     },
     {
-      "techniqueID": "T1566",
-      "score": 50,
-      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
-      "techniqueID": "T1566.004",
-      "score": 50,
-      "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
-      "enabled": true
-    },
-    {
       "techniqueID": "T1567",
       "score": 50,
       "comment": "risk 50 = 100 x a(0.5) x (1 - d(0.0)); named in 1/2; no defense data, assumed d=0.",
@@ -156,9 +126,39 @@
       "enabled": true
     },
     {
+      "techniqueID": "T1021",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense inherited from the parent technique.",
+      "enabled": true
+    },
+    {
       "techniqueID": "T1190",
       "score": 38,
       "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense strength from file.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.004",
+      "score": 38,
+      "comment": "risk 38 = 100 x a(0.5) x (1 - d(0.25)); named in 1/2; defense inherited from the parent technique.",
       "enabled": true
     }
   ],
@@ -200,7 +200,7 @@
     },
     {
       "name": "missing defense",
-      "value": "d = 0 for 20 of 24 techniques"
+      "value": "d = 0 for 13 of 24 techniques"
     },
     {
       "name": "caveat",

@@ -24,6 +24,24 @@
       "enabled": true
     },
     {
+      "techniqueID": "T1021",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. UM said (2020) it will reconsider network segmentation; its V-LANs were 'relatively open to each other'. Intent only; current state unknown.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. Inherited reading of the T1021 statement (segmentation to be reconsidered, 2020); intent only.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. UM said (2020) it will improve control of administrator accounts (domain-admin misuse was a Fox-IT finding). Intent only.",
+      "enabled": true
+    },
+    {
       "techniqueID": "T1190",
       "score": 1,
       "comment": "Defense strength 1/4. Evidence: https://cms.law/en/gbr/legal-updates/lessons-learnt-from-the-maastricht-university-cyber-attack. Author judgement from a public statement. UM committed (2020) to more accurate software updates; UM says it receives ~100,000 updates/year. Current patch SLA unknown.",
@@ -39,6 +57,24 @@
       "techniqueID": "T1490",
       "score": 2,
       "comment": "Defense strength 2/4. Evidence: https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/. Author judgement from a public statement. Same statement as T1486 (offline backups); 2020-era, not verified.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. Same statement as T1566.002 (awareness training and phishing detection, 2020). Intent only.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. Same statement as T1566.002 (awareness training and phishing detection, 2020). Intent only.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 1,
+      "comment": "Defense strength 1/4. Evidence: https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/. Author judgement from a public statement. UM said (2020) it will improve security-awareness training and phishing detection tools. Intent only; current measures unknown.",
       "enabled": true
     }
   ],

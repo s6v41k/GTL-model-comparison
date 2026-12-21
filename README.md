@@ -218,6 +218,11 @@ says otherwise). It is a prioritisation index, not a probability: the full logic
 Open a layer in the [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) with *Open Existing Layer -> Upload from local*.
 The layer files follow the published layer format 4.5; opening them in the Navigator is a manual check I cannot run from here.
 
+### Static ATT&CK pictures and Kanban export (instead of manual screenshots)
+
+- `python attack_heatmap.py` draws `results/attack_matrix_<model|all>.png` (tactic columns, fill = risk, outline = defense evidence from `defense.csv`) and `results/techniques_per_tactic.png` from the files in `layers/`. This replaces a screenshot from the ATT&CK Navigator; the `layers/*.json` files can still be opened there.
+- `bash scripts/export_kanban.sh <board>` (inside the VM) saves a board's tasks, dependencies and every run with outcome and time as text, e.g. `notes/kanban-gtl-team-r1.md`. This replaces dashboard screenshots.
+
 ## Experiment 2: single agent vs a Kanban team (step 8)
 
 Same model, same frozen prompt, same reasoning level as experiment 1; only the architecture differs. Four Hermes profiles
