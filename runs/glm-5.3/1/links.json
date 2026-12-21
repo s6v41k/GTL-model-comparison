@@ -1,15 +1,15 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-20T21:19:48+00:00",
+ "checked_at_utc": "2026-12-21T02:22:33+00:00",
  "stats": {
   "unique_urls": 26,
-  "ok": 21,
+  "ok": 22,
   "dead": 0,
   "suspicious": 1,
-  "unknown": 2,
+  "unknown": 1,
   "skipped": 2,
-  "valid_ratio": 0.955,
-  "suspicious_ratio": 0.045,
+  "valid_ratio": 0.957,
+  "suspicious_ratio": 0.043,
   "urls_per_1000_words": 4.95,
   "distinct_domains": 20
  },
@@ -96,11 +96,11 @@
   },
   {
    "url": "https://enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
-   "cls": "unknown",
-   "reason": "HTTP 429 (blocked or temporary)",
-   "status": 429,
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
-   "title": "Sorry - 2440993"
+   "title": ""
   },
   {
    "url": "https://assets.sophos.com/X24WTUEQ/at/tq459xbt9qm8nm3t6q8px48/sophos-state-of-ransomware-education-2024-wp.pdf",

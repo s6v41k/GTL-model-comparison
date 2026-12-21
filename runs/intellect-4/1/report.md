@@ -2,4 +2,4 @@ OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavail
 
 Provider said: HTTP 429: Provider returned error
 
-Your request was not processed. Send it again if you still want me to carry it out.
+This turn did not complete. Some actions may already have run; verify their effects before resending.

@@ -54,11 +54,18 @@ Every time you change a threshold, weight, model or prompt, write down what, whe
 |------|----------|--------|---------|
 | 2026-12-21 | rubric thresholds and weights left unchanged (no calibration after seeing glm-5.3 results) | avoid fitting the rubric to the data; only one model exists so far | all criteria |
 | 2026-12-21 | manual scoring done by an LLM instead of the author | author delegated it; disclose in the paper as LLM-assisted scoring and compare with own spot-scores | actionability, org_specificity, epistemic_honesty, accuracy |
+| 2026-12-21 | model set changed: nemotron-3-ultra -> nemotron-3.5-lightning, intellect-4 -> flint-v1.1 (gemma-4-31b kept) | providers could not serve the first two (HTTP 400 degraded / 429 on every attempt, also on 2026-12-21); two replacements answered a one-request probe | model comparison, models.yaml |
+| 2026-12-21 | queue priority changed: finish team board, then cheap models, flint last, remaining team reps | one flint report uses ~40 of the 50 daily requests | run order only |
+| 2026-12-21 | analyst task of team rep 1 completed manually (`hermes kanban complete`) | `02_analysis.md` (5.6k words, references) was fully written; only the final `kanban_complete` call failed with a provider 429; re-running would have cost the whole day's quota | team rep 1 (document as an operator intervention) |
+| 2026-12-21 | claims whose only cited source is a UM-owned domain and that have no independent public copy get verdict `partially_supported` (neutral) | UM systems are not contacted (project rule); a penalty or a bonus would both be unfair | accuracy |
 
 ## Experiment 2 (team) notes
 
 - Kanban dashboard screenshots (manual, `hermes dashboard` inside the VM, loopback only): file names and what they show.
 - Where the team got stuck, blocked tasks, retries, what you did about it:
+  - 2026-12-21: the resumed analyst task sat in `triage` (not dispatchable; `promote`/`unblock` refuse it). Fixed by creating a replacement analyst task with the same body, re-linking it as parent of the mapper and archiving the old one.
+  - The analyst wrote its full file, then the final API call failed (provider 429); completed by hand (see decision log). The mapper then failed three times in a row with provider 429 after 9-13 min each (provider overload, not the daily cap). The dispatcher retries on its own.
+  - Time metric caveat: runs ending in a provider 429 are excluded from the team's wall time, so the analyst's ~13 min are not counted; tokens come from the Hermes DB and do include them.
 
 ## Open questions for the minipaper
 

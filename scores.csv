@@ -8,3 +8,12 @@ rwzl7r,epistemic_honesty,4,,"Confidence by scenario, detailed attribution and da
 rsdsy6,actionability,4,,All five checklist points met: every recommendation has effort and risk reduced; 7 PIRs.,"claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
 rsdsy6,org_specificity,4,,"5+ verifiable UM-specific facts (2019 incident, Fox-IT/Inspectorate findings, Jan 2025 SURF DDoS, student numbers) and own incident covered correctly.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
 rsdsy6,epistemic_honesty,3,,"Real limitations but only 2 UNVERIFIED labels in ~4,600 words and thinner caveats; judgment call between 3 and 4.","claude-sonnet-5-5 (LLM, not human)",2026-12-20T22:44:46+00:00,1
+r2nvkx,actionability,4,,"7 recommendations with rationale tied to UM's own lessons-learned, ATT&CK link and effort; 6 PIRs with question/why/where; risk reduced stated.","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+r2nvkx,org_specificity,4,,"Built on UM's own 2019 response and lessons learned, own incident covered, UM departments and AI context.","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+r2nvkx,epistemic_honesty,3,,"Section 11 lists concrete limits and conflicts, but no UNVERIFIED/ASSESSMENT labels in the text.","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+rcrqdp,actionability,3,,"Ranked, ATT&CK-linked, effort given; some effects unsourced ('40-60% click-rate cut') and ATT&CK/ATLAS references partly wrong.","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+rcrqdp,org_specificity,3,,Uses the 2019 UM incident correctly but states unsourced UM facts (MFA 'in rollout').,"claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+rcrqdp,epistemic_honesty,3,,"Confidence levels and 4 UNVERIFIED labels, but several confident specifics lack support.","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+ryuh5m,actionability,3,,"Ranked table with ATT&CK, risk reduced and effort; items are sector-generic (e.g. MOVEit patching).","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+ryuh5m,org_specificity,3,,Own 2019 incident correct; technology footprint largely 'likely' sector defaults.,"claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+ryuh5m,epistemic_honesty,3,,Confidence per area and UNVERIFIED labels; but wrong sector statistics are presented without caveat.,"claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1

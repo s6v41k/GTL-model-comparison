@@ -7,11 +7,11 @@
 #   nohup bash scripts/run_queue.sh > ~/queue.log 2>&1 &
 #
 # Edit MODELS / REPS here (keys from models.yaml; glm-5.3 is run by the team branch and by earlier main runs).
-# gemma-4-31b is last because its upstream provider was rate-limiting on 2026-12-21.
+# Order = priority: flint-v1.1 is last because one report uses most of a day's 50 requests (about 1650 s, 770k tokens).
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 cd "$(dirname "$0")/.." && . .venv/bin/activate
-MODELS="${MODELS:-nemotron-3.5-lightning,flint-v1.1,gemma-4-31b}"
+MODELS="${MODELS:-nemotron-3.5-lightning,gemma-4-31b,flint-v1.1}"
 REPS="${REPS:-3}"
 MAX_DAYS="${MAX_DAYS:-7}"
 TEAM_BOARD_REP1="${TEAM_BOARD_REP1:-}"   # slug of an interrupted board for team repetition 1, if any
@@ -29,16 +29,25 @@ all_done() {
   [ "$(done_count team-glm-5.3)" -ge "$REPS" ]
 }
 
+team_rep1_done() {
+  [ -z "$TEAM_BOARD_REP1" ] || [ "$(python -c "import json;print(json.load(open('runs/team-glm-5.3/1/meta.json')).get('status'))" 2>/dev/null)" = "completed" ]
+}
+
 for pass in $(seq 1 "$MAX_DAYS"); do
   echo "=== pass $pass  $(date '+%F %T')"
-  echo "--- single agents: $MODELS"
-  python -u run_experiment.py --yes --models "$MODELS" --reps "$REPS" --reasoning medium
-  if [ -n "$TEAM_BOARD_REP1" ] && [ "$(python -c "import json;print(json.load(open('runs/team-glm-5.3/1/meta.json')).get('status'))" 2>/dev/null)" != "completed" ]; then
+  # priority order per day: finish the interrupted team board, cheap models, expensive models, remaining team reps
+  if ! team_rep1_done; then
     echo "--- resume team board $TEAM_BOARD_REP1"
     python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1"
   fi
-  echo "--- team"
-  python -u run_team.py run --yes --reps "$REPS"
+  for m in ${MODELS//,/ }; do
+    echo "--- single agent: $m"
+    python -u run_experiment.py --yes --models "$m" --reps "$REPS" --reasoning medium
+  done
+  if team_rep1_done; then
+    echo "--- team"
+    python -u run_team.py run --yes --reps "$REPS"
+  fi
   if all_done; then echo "QUEUE DONE $(date '+%F %T')"; exit 0; fi
   now=$(date +%s); t=$(date -d "today 01:02" +%s); [ "$now" -ge "$t" ] && t=$(date -d "tomorrow 01:02" +%s)
   echo "cap reached or work left; sleeping until $(date -d @"$t" '+%F %T')"

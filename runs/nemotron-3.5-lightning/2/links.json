@@ -1,0 +1,130 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-21T02:22:33+00:00",
+ "stats": {
+  "unique_urls": 14,
+  "ok": 10,
+  "dead": 0,
+  "suspicious": 0,
+  "unknown": 2,
+  "skipped": 2,
+  "valid_ratio": 1.0,
+  "suspicious_ratio": 0.0,
+  "urls_per_1000_words": 3.27,
+  "distinct_domains": 11
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/dbir/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "title": "Sorry - 101842"
+  },
+  {
+   "url": "https://www.ncsc.nl/nieuws/ransomware-aanvallen-kunnen-vaak-voorkomen-worden-door-invoering-basis-beveiligingsmaatregelen",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/nieuws/ransomware-aanvallen-kunnen-vaak-voorkomen-worden-door-invoering-basis-beveiligingsmaatregelen",
+   "title": "Ransomware-aanvallen kunnen vaak voorkomen worden door invoering basis-beveiligingsmaatregelen | NCSC"
+  },
+  {
+   "url": "https://www.ncsc.nl/nieuws/jaarbeeld-ransomware-2025",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/nieuws/jaarbeeld-ransomware-2025",
+   "title": "Jaarbeeld Ransomware 2025 | NCSC"
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+   "title": "Access Denied"
+  },
+  {
+   "url": "https://surf.nl/en/case-study/what-maastricht-university-learned-from-the-ransomware-attack-part-1",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/en/case-study/what-maastricht-university-learned-from-the-ransomware-attack-part-1",
+   "title": "What Maastricht University learned from the ransomware attack (part 1) | SURF.nl"
+  },
+  {
+   "url": "https://brandefense.io/knowledge-hub/malware/clop",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://brandefense.io/knowledge-hub/malware/clop/",
+   "title": "Clop: Windows ransomware and the CL0P gang - Brandefense"
+  },
+  {
+   "url": "https://www.trustwave.com/hubfs/Web/Library/Documents_pdf/2024_Trustwave_Education_Sector_Threat_Landscape.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.trustwave.com/hubfs/Web/Library/Documents_pdf/2024_Trustwave_Education_Sector_Threat_Landscape.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://assets.sophos.com/X24WTUEQ/at/tq459xbt9qm8nm3t6q8px48/sophos-state-of-ransomware-education-2024-wp.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://assets.sophos.com/X24WTUEQ/at/tq459xbt9qm8nm3t6q8px48/sophos-state-of-ransomware-education-2024-wp.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://delta.tudelft.nl/en/article/suspected-foreign-power-hacks-tu-delft-and-steals-research-data",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://delta.tudelft.nl/en/article/suspected-foreign-power-hacks-tu-delft-and-steals-research-data",
+   "title": "\u2018Suspected\u2019 foreign power hacks TU Delft and steals research data - Delta"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://verizon.com/business/en-nl/resources/reports/dbir/2023/industries-intro/data-breaches-in-education",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/en-en/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon Global"
+  }
+ ]
+}

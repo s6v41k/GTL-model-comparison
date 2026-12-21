@@ -1,0 +1,258 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-21T02:22:33+00:00",
+ "stats": {
+  "unique_urls": 30,
+  "ok": 22,
+  "dead": 0,
+  "suspicious": 1,
+  "unknown": 6,
+  "skipped": 1,
+  "valid_ratio": 0.957,
+  "suspicious_ratio": 0.043,
+  "urls_per_1000_words": 6.41,
+  "distinct_domains": 15
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "title": ""
+  },
+  {
+   "url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "title": "Sorry - 101842"
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/dbir/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon"
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/dbir/2024/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon"
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0125/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0125/",
+   "title": "HAFNIUM, Operation Exchange Marauder, Silk Typhoon, Group G0125 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+   "title": "TA505 Hackers Behind Maastricht University Ransomware Attack"
+  },
+  {
+   "url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "title": "reuters.com"
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/dbir/2023/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon"
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/dbir/2022/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon"
+  },
+  {
+   "url": "https://verizon.com/business/en-gb/resources/reports/dbir/2020/data-breach-statistics-by-industry/educational-services-data-breaches",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/",
+   "title": "Business Technology Reports | Verizon"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/publications/ENISA%20Threat%20Landscape%202023.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/publications/ENISA%20Threat%20Landscape%202023.pdf",
+   "title": "Sorry - 263159"
+  },
+  {
+   "url": "https://surf.nl/en/news/cyber-threat-assessment-2026-familiar-threats-new-rules-of-the-game",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/en/news/cyber-threat-assessment-2026-familiar-threats-new-rules-of-the-game",
+   "title": "Cyber Threat Assessment 2026: familiar threats, new rules of the game | SURF.nl"
+  },
+  {
+   "url": "https://surf.nl/en/news/security-privacy-awareness-survey-2026-ai-use-turns-out-to-be-the-greatest-vulnerability",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/en/news/security-privacy-awareness-survey-2026-ai-use-turns-out-to-be-the-greatest-vulnerability",
+   "title": "Security &amp; Privacy Awareness Survey 2026: AI use turns out to be the greatest vulnerability | SURF.nl"
+  },
+  {
+   "url": "https://surf.nl/files/2026-09/bdo-surf-sectorrapport-awareness-2026.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2026-09/bdo-surf-sectorrapport-awareness-2026.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "cls": "suspicious",
+   "reason": "HTTP 404: domain alive, page missing",
+   "status": 404,
+   "final_url": "https://www.surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "title": "Page not found | SURF.nl"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://itechguides.com/attackers-capitalize-on-mistakes-to-target-schools-what-the-2025-verizon-data-shows",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.itechguides.com/attackers-capitalize-on-mistakes-to-target-schools-what-the-2025-verizon-data-shows/",
+   "title": "Why Schools Are Targeted: Phishing, Ransomware and Costly Mistakes"
+  },
+  {
+   "url": "https://www.escudodigital.com/ciberseguridad/crece-ciberdelincuencia-2023-principales-amenazas-sectores-mas-atacados.html",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.escudodigital.com/ciberseguridad/crece-ciberdelincuencia-2023-principales-amenazas-sectores-mas-atacados.html",
+   "title": "Crece la ciberdelincuencia en 2023: principales amenazas y sectores m\u00e1s atacados | EscudoDigital"
+  },
+  {
+   "url": "https://connect.geant.org/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/case-study-what-maastricht-university-um-learned-from-the-ransomware-attack-part-1",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "title": "ENISA Threat Landscape 2024 | ENISA"
+  },
+  {
+   "url": "https://verizon.com/business/resources/executivebriefs/dbir-2026-executive-summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/executivebriefs/dbir-2026-executive-summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://verizon.com/business/en-nl/resources/reports/dbir/2023/industries-intro/data-breaches-in-education",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/en-en/resources/reports/dbir/",
+   "title": "2026 Data Breach Investigations Report (DBIR) | Verizon Global"
+  },
+  {
+   "url": "https://verizon.com/business/en-gb/resources/reports/dbir/2022/data-breaches-in-education",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/",
+   "title": "Business Technology Reports | Verizon"
+  },
+  {
+   "url": "https://www.verizon.com/business/resources/articles/s/understanding-education-cyber-security-threats",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/articles/",
+   "title": "Business Technology News and Resources | Verizon"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.11.yaml",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.11.yaml",
+   "title": ""
+  },
+  {
+   "url": "https://cyberwatchai.com/blog/maastricht-university-ransomware",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cyberwatchai.com/blog/maastricht-university-ransomware",
+   "title": "Maastricht University Ransomware: The Full Timeline | CyberWatch AI Blog"
+  },
+  {
+   "url": "https://llmsecurityreview.com/guides/mitre-atlas",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://llmsecurityreview.com/guides/mitre-atlas",
+   "title": "MITRE ATLAS Explained: Tactics, Techniques and How to Use It \u00b7 LLM Security Review"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/2024%20Report%20on%20the%20State%20of%20Cybersecurity%20in%20the%20Union%20-%20Condensed%20version.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/2024%20Report%20on%20the%20State%20of%20Cybersecurity%20in%20the%20Union%20-%20Condensed%20version.pdf",
+   "title": "Sorry - 460205"
+  }
+ ]
+}

@@ -258,7 +258,7 @@ no messaging channel is configured and nothing listens on a non-loopback address
   (exit code 4, completed runs are skipped on rerun); `run_team.py` stops on the daily-cap message and `--resume` continues the same board.
   Adding 10 USD of credits would lift the cap to 1000/day, but the project budget is zero. Other free providers (Google Gemini free tier,
   NVIDIA Build) are Hermes providers too but need their own keys.
-- **Free providers are otherwise unreliable.** Earlier the same day `intellect-4` and `gemma-4-31b` answered HTTP 429 `Provider returned error`
+- **Free providers are otherwise unreliable.** On 2026-12-21 `models.yaml` was changed accordingly: `nemotron-3-ultra` and `intellect-4` were replaced by `nemotron-3.5-lightning` and `flint-v1.1` (see lab notebook). Earlier `intellect-4` and `gemma-4-31b` answered HTTP 429 `Provider returned error`
   (not the daily-cap text; the cause is unconfirmed and may have been the same cap) and `nemotron-3-ultra` answered HTTP 400 "DEGRADED function
   cannot be invoked" (provider side). Such attempts are logged in `runs/results.csv` with status `rate_limited`/`failed`; completion rate is
   itself a result.

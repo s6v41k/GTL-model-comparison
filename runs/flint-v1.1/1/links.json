@@ -1,0 +1,338 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-21T02:22:33+00:00",
+ "stats": {
+  "unique_urls": 40,
+  "ok": 31,
+  "dead": 0,
+  "suspicious": 0,
+  "unknown": 4,
+  "skipped": 5,
+  "valid_ratio": 1.0,
+  "suspicious_ratio": 0.0,
+  "urls_per_1000_words": 11.29,
+  "distinct_domains": 25
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/cyberaanval-een-overzicht",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/cyberaanval-een-overzicht",
+   "title": ""
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ransomware-hits-maastricht-university-all-systems-taken-down",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ransomware-hits-maastricht-university-all-systems-taken-down/",
+   "title": "Ransomware Hits Maastricht University, All Systems Taken Down"
+  },
+  {
+   "url": "https://www.reuters.com/article/technology/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2JR",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/article/technology/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2JR",
+   "title": "reuters.com"
+  },
+  {
+   "url": "https://www.fox-it.com/nl/research/ta505-a-brief-history-of-their-time/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.fox-it.com/nl/research/ta505-a-brief-history-of-their-time/",
+   "title": "TA505: A Brief History Of Their Time | Fox IT"
+  },
+  {
+   "url": "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Presentation-ransomware-attack-2019.pdf",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://centri.unibo.it/computational-social-science/en/our-work/our-students-papers/antonini-giulia-analysis-of-the-2019-ransomware.pdf/@@download/file/Antonini%20Giulia%20-%20ANALYSIS%20OF%20THE%202019%20RANSOMWARE.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://centri.unibo.it/computational-social-science/en/our-work/our-students-papers/antonini-giulia-analysis-of-the-2019-ransomware.pdf/@@download/file/Antonini%20Giulia%20-%20ANALYSIS%20OF%20THE%202019%20RANSOMWARE.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.ncsc.nl/ransomware/wat-is-ransomware",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/ransomware/wat-is-ransomware",
+   "title": "Wat is ransomware? | NCSC"
+  },
+  {
+   "url": "https://www.ncsc.nl/ransomware/wat-te-doen-bij-een-ransomware-aanval",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/ransomware/wat-te-doen-bij-een-ransomware-aanval",
+   "title": "Wat te doen bij een ransomware-aanval? | NCSC"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "title": "Sorry - 101842"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "title": "ENISA Threat Landscape 2024 | ENISA"
+  },
+  {
+   "url": "https://verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/2026-dbir-public-sector-snapshot.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/2026-dbir-public-sector-snapshot.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://aisecuritywatch.com/2026-verizon-dbir-report",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://aisecuritywatch.com/2026-verizon-dbir-report/",
+   "title": "2026 Verizon DBIR Report Summary: Key Macro Threat Trends"
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/2024-dbir-executive-summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/2024-dbir-executive-summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1566/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1566/",
+   "title": "Phishing, Technique T1566 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1486/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1486/",
+   "title": "Data Encrypted for Impact, Technique T1486 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1490",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1490/",
+   "title": "Inhibit System Recovery, Technique T1490 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1003/001",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1003/001/",
+   "title": "OS Credential Dumping: LSASS Memory, Sub-technique T1003.001 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1685",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1685/",
+   "title": "Disable or Modify Tools, Technique T1685 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/enterprise",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/enterprise/",
+   "title": "Techniques - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0051",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0051/",
+   "title": ""
+  },
+  {
+   "url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0052/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0052/",
+   "title": ""
+  },
+  {
+   "url": "https://gtkcyber.com/atlas/AML.T0043",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://gtkcyber.com/atlas/AML.T0043/",
+   "title": "Craft Adversarial Data (AML.T0043) - MITRE ATLAS | GTK Cyber"
+  },
+  {
+   "url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0031",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://d3fend.mitre.org/offensive-technique/attack/AML.T0031/",
+   "title": ""
+  },
+  {
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "title": "Access Denied"
+  },
+  {
+   "url": "https://nvd.nist.gov/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nvd.nist.gov/",
+   "title": "NVD - Home"
+  },
+  {
+   "url": "https://www.surf.nl/en",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/en",
+   "title": "SURF is the collaborative organisation for IT in Dutch education and research | SURF.nl"
+  },
+  {
+   "url": "https://surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://autoriteitpersoonsgegevens.nl/en/the-dpo-in-your-organisation",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://autoriteitpersoonsgegevens.nl/en/the-dpo-in-your-organisation",
+   "title": "The DPO in your organisation | Autoriteit Persoonsgegevens"
+  },
+  {
+   "url": "https://nisd2.eu/en/wiki/timelines-and-status/nis2-status-netherlands",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nisd2.eu/en/wiki/timelines-and-status/nis2-status-netherlands",
+   "title": "NIS 2 Status in the Netherlands"
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/about-um",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/about-um",
+   "title": ""
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/research/department-advanced-computing-sciences",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/research/department-advanced-computing-sciences",
+   "title": ""
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/research/institute-data-science",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/research/institute-data-science",
+   "title": ""
+  },
+  {
+   "url": "https://nmdoj.gov/wp-content/uploads/09.24.2026-AI-Breach-UNM.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nmdoj.gov/wp-content/uploads/09.24.2026-AI-Breach-UNM.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://cam-initiative.org/observatory/cases/VIGIL-INC-000161",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cam-initiative.org/observatory/cases/VIGIL-INC-000161/",
+   "title": "VIGIL-INC-000161: AI agents probed University of New Mexico Digital Library after photograph retrieval failed | VIGIL Observatory"
+  },
+  {
+   "url": "https://cybersecitalia.it/chatminerva-violazione-dei-dati-al-modello-ai-italiano-sviluppato-dalluniversita-la-sapienza-accesso-ai-database-degli-utenti-coinvolte-anche-le-conversazioni/69616",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.cybersecitalia.it/chatminerva-violazione-dei-dati-al-modello-ai-italiano-sviluppato-dalluniversita-la-sapienza-accesso-ai-database-degli-utenti-coinvolte-anche-le-conversazioni/69616/",
+   "title": "ChatMinerva, violazione dei dati al modello AI della Sapienza: accesso ai database degli utenti, coinvolte anche le conversazioni - CyberSecurity Italia"
+  },
+  {
+   "url": "https://www.zaobao.com.sg/en/news/singapore/james-cook-university-students-personal-data-may-have-been-exposed-ai-agent-suspected-database",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.zaobao.com.sg/en/news/singapore/james-cook-university-students-personal-data-may-have-been-exposed-ai-agent-suspected-database",
+   "title": "James Cook University students\u2019 personal data may have been exposed; AI agent suspected in database queries | Lianhe Zaobao"
+  },
+  {
+   "url": "https://surf.nl/files/2024-10/surf-cyberdreigingsbeeld-2014-2024-def.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2024-10/surf-cyberdreigingsbeeld-2014-2024-def.pdf",
+   "title": ""
+  }
+ ]
+}

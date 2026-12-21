@@ -1,12 +1,12 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-20T21:19:48+00:00",
+ "checked_at_utc": "2026-12-21T02:22:33+00:00",
  "stats": {
   "unique_urls": 24,
-  "ok": 19,
+  "ok": 18,
   "dead": 0,
   "suspicious": 0,
-  "unknown": 4,
+  "unknown": 5,
   "skipped": 1,
   "valid_ratio": 1.0,
   "suspicious_ratio": 0.0,
@@ -56,11 +56,11 @@
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
-   "cls": "ok",
-   "reason": "",
-   "status": 200,
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
-   "title": ""
+   "title": "Sorry - 101842"
   },
   {
    "url": "https://www.surf.nl/en/news/lessons-and-actions-after-ten-year-cyber-threats-in-education-and-research",
