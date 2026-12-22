@@ -55,8 +55,11 @@ with `git archive | wsl tar`; results are copied back the same way.
 | 5 | `check_links.py` + `tests/test_links.py` | done |
 | 6 | `score.py` + `report_parse.py` + `attack_data.py` + `charts.py` + `tests/test_score.py` | done |
 | 7 | `attack_layer.py` + `tests/test_attack_layer.py` | done |
-| 8 | Experiment 2 (Kanban team): `run_team.py`, `team/`, `tests/test_team.py` | built; dry run reached the analyst task and was stopped by the free-tier daily cap, resume pending |
-| 9 | `notes/lab-notebook.md` | done (template) |
+| 8 | Experiment 2 (Kanban team): `run_team.py`, `team/`, `tests/test_team.py` | done; team repetition 1 completed end to end (with 4 documented manual interventions), repetition 2 queued |
+| 9 | `notes/lab-notebook.md` | done, decisions and deviations logged |
+| 10 | `paper/minipaper-draft.md` | draft v1; items marked PENDING wait for team repetition 2 and the second scoring round |
+
+Current results: `results/summary.md` (tables), `results/*.png` (charts), `layers/` (ATT&CK Navigator layers). After new runs finish in the VM, `bash scripts/refresh_results.sh` pulls them and rebuilds the derived files; claim verdicts and manual scores are then added to `accuracy_claims.csv` and `scores.csv`, followed by `bash scripts/refresh_results.sh --layers-only`.
 
 ## What the Hermes docs say can and cannot be scripted
 
