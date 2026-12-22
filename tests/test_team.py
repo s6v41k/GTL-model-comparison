@@ -49,7 +49,7 @@ def main() -> int:
         con = sqlite3.connect(db_dir / "state.db")
         con.executescript("""
             CREATE TABLE sessions (id TEXT PRIMARY KEY);
-            CREATE TABLE messages (id INTEGER PRIMARY KEY, session_id TEXT, role TEXT, tool_name TEXT);
+            CREATE TABLE messages (id INTEGER PRIMARY KEY, session_id TEXT, role TEXT, tool_name TEXT, content TEXT);
             CREATE TABLE session_model_usage (session_id TEXT, model TEXT, task TEXT, api_call_count INT, input_tokens INT,
                 output_tokens INT, cache_read_tokens INT, cache_write_tokens INT, reasoning_tokens INT,
                 estimated_cost_usd REAL, actual_cost_usd REAL);
@@ -61,6 +61,8 @@ def main() -> int:
             INSERT INTO messages (session_id, role, tool_name) VALUES ('s1','tool','web_search'), ('s1','tool','web_extract'),
                 ('s1','tool','write_file'), ('s2','tool','web_search'), ('s2','tool','kanban_complete'), ('s2','assistant',NULL),
                 ('other','tool','web_search');
+            INSERT INTO messages (session_id, role, content) VALUES ('s1','user','# Kanban task t_aaa: Collect'),
+                ('s2','user','# Kanban task t_bbb: Analyse'), ('other','user','# Kanban task t_aaa2: x');
         """)
         con.commit(); con.close()
         rt.STATE_DIRS = home
@@ -71,6 +73,9 @@ def main() -> int:
         check("tool counts per name, only tool messages of these sessions",
               m["tools"] == {"web_search": 2, "web_extract": 1, "write_file": 1, "kanban_complete": 1}, str(m["tools"]))
         check("zero cost stays zero", m["cost"] == 0)
+        check("sessions are found by task id even without run metadata", rt.sessions_for_task("gtl-x", "t_aaa") == ["s1"],
+              str(rt.sessions_for_task("gtl-x", "t_aaa")))
+        check("task id must match exactly (t_aaa is not t_aaa2)", "other" not in rt.sessions_for_task("gtl-x", "t_aaa"))
         check("missing database gives zeros", rt.session_metrics("nope", ["s1"])["main_total"] == 0)
         check("no sessions gives zeros", rt.session_metrics("gtl-x", [])["all_total"] == 0)
     print(f"\n{PASS} passed, {FAIL} failed")

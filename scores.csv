@@ -23,3 +23,6 @@ rfuyfm,epistemic_honesty,3,,Section 11 separates unverified items and labels one
 rpmei6,actionability,3,,"R1-R6 each with rationale, effort and risk reduced; some supporting numbers wrong (e.g. credentials 31%).","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
 rpmei6,org_specificity,3,,"Own 2019 incident, TU/e lesson, NCSC data; footprint statements generic.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
 rpmei6,epistemic_honesty,2,,"Limitations section exists, but it misattributes a figure ('DBIR 66% fell victim') and states wrong statistics without caveat.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rdt6ex,actionability,4,,"8 ranked recommendations each with effort, scenario link, evidence and ATT&CK; plus explicit strategic decisions for leadership and 6 PIRs.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:56:50+00:00,1
+rdt6ex,org_specificity,4,,"UM 2019 incident, the May 2026 Canvas/ShinyHunters incident, Cbw designation and Inspectorate findings, all UM-specific.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:56:50+00:00,1
+rdt6ex,epistemic_honesty,4,,"Confidence tiers, 18 UNVERIFIED and 3 ASSESSMENT labels, records source discrepancies (EUR 197k vs 200k).","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:56:50+00:00,1

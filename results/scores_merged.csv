@@ -63,3 +63,11 @@ rpmei6,nemotron-3.5-lightning,3,actionability,15,3,manual
 rpmei6,nemotron-3.5-lightning,3,structure,5,3,auto
 rpmei6,nemotron-3.5-lightning,3,org_specificity,10,3,manual
 rpmei6,nemotron-3.5-lightning,3,epistemic_honesty,5,2,manual
+rdt6ex,team-glm-5.3,1,source_coverage,15,4,auto
+rdt6ex,team-glm-5.3,1,link_validity,10,3,auto
+rdt6ex,team-glm-5.3,1,accuracy,25,3,claims
+rdt6ex,team-glm-5.3,1,depth_attack,15,3,auto
+rdt6ex,team-glm-5.3,1,actionability,15,4,manual
+rdt6ex,team-glm-5.3,1,structure,5,4,auto
+rdt6ex,team-glm-5.3,1,org_specificity,10,4,manual
+rdt6ex,team-glm-5.3,1,epistemic_honesty,5,4,manual

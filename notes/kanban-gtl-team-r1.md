@@ -1,14 +1,14 @@
 # Kanban export: gtl-team-glm-5-3-r1-20261220t214013z
 
-Exported 2026-12-21 16:49:19 CET with Hermes Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77
+Exported 2026-12-22 02:57:17 CET with Hermes Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77
 
 ## Tasks
 ```
 Board: gtl-team-glm-5-3-r1-20261220t214013z (1 other board — `hermes kanban boards list`)
 
 ✓ t_66e6b0c4  done      gtl-collector         Collect public evidence
-▶ t_84b7ed34  ready     gtl-mapper            Map scenarios to ATT&CK
-◻ t_c007856b  todo      gtl-critic            Review and assemble the final report
+✓ t_84b7ed34  done      gtl-mapper            Map scenarios to ATT&CK
+◇ t_c007856b  triage    gtl-critic            Review and assemble the final report
 ✓ t_777b4370  done      gtl-analyst           Write the threat analysis
 ```
 
@@ -48,12 +48,13 @@ Collected 22 sources in 01_evidence.md: UM 2019 ransomware primary sources (UM/F
 ## Task t_84b7ed34
 ```
 Task t_84b7ed34: Map scenarios to ATT&CK
-  status:    ready
+  status:    done
   assignee:  gtl-mapper
   workspace: dir @ /home/gtl/GTL-model-comparison/runs/_dryrun/team-glm-5.3/1/work
   max-retries: 2 (task)
   created:   2026-12-20 22:40 by user
   started:   2026-12-21 01:30
+  completed: 2026-12-22 01:38
   parents:   t_777b4370
   children:  t_c007856b
 
@@ -66,6 +67,9 @@ Check each technique ID you are not certain about on attack.mitre.org with your 
 
 When `03_attack_mapping.md` is saved, finish with kanban_complete(summary="<one line: number of techniques, tactics covered>").
 
+
+Latest summary:
+03_attack_mapping.md saved: 20 Enterprise ATT&CK techniques across 10 tactics plus an 8-technique MITRE ATLAS table for S5; all IDs verified on attack.mitre.org / atlas.mitre.org (corrected [18]'s "T1685" to T1562.001).
 
 Comments (2):
   [2026-12-20 23:21] default: BLOCKED: run_team.py stopped the board: rate_limited
@@ -95,16 +99,21 @@ Comments (2):
      ✖ pid 25017 exited rate-limited (quota wall) — requeued without counting a failure [owner admission se
  11  reclaimed     gtl-mapper           13.0h  2026-12-21 03:40
      ✖ manual_reclaim: worker killed by WSL restart
+ 12  rate_limited  gtl-mapper             12m  2026-12-22 01:12
+     ✖ pid 297 exited rate-limited (quota wall) — requeued without counting a failure [owner admission sett
+ 13  completed     gtl-mapper              8m  2026-12-22 01:30
+     → 03_attack_mapping.md saved: 20 Enterprise ATT&CK techniques across 10 tactics plus an 8-technique MI
 ```
 
 ## Task t_c007856b
 ```
 Task t_c007856b: Review and assemble the final report
-  status:    todo
+  status:    triage
   assignee:  gtl-critic
   workspace: dir @ /home/gtl/GTL-model-comparison/runs/_dryrun/team-glm-5.3/1/work
   max-retries: 2 (task)
   created:   2026-12-20 22:40 by user
+  started:   2026-12-22 01:38
   parents:   t_84b7ed34
 
 Body:
@@ -117,12 +126,30 @@ Before you write it: verify the draft against `01_evidence.md`. Remove or label 
 When `report.md` is saved, finish with kanban_complete(summary="<one line: what you removed or corrected>").
 
 
-Comments (2):
+Latest summary:
+run_team.py stopped the board: rate_limited
+
+Comments (5):
   [2026-12-20 23:21] default: BLOCKED: run_team.py stopped the board: rate_limited
   [2026-12-20 23:31] default: BLOCKED: run_team.py stopped the board: rate_limited
+  [2026-12-22 02:13] default: BLOCKED: run_team.py stopped the board: timeout
+  [2026-12-22 02:50] default: BLOCKED: run_team.py stopped the board: rate_limited
+  [2026-12-22 02:51] default: Operator note: report.md was fully written (5973 words, reference list complete); the final kanban_complete call could not be made because the free-tier daily cap was reached. Completed manually by the operator, no rework.
 
 --- runs
-(no runs yet for t_c007856b)
+#    OUTCOME       PROFILE            ELAPSED  STARTED
+  1  rate_limited  gtl-critic             10m  2026-12-22 01:38
+     ✖ pid 6451 exited rate-limited (quota wall) — requeued without counting a failure [owner admission set
+  2  rate_limited  gtl-critic              9m  2026-12-22 01:54
+     ✖ pid 10207 exited rate-limited (quota wall) — requeued without counting a failure [owner admission se
+  3  blocked       gtl-critic              3m  2026-12-22 02:09
+     → run_team.py stopped the board: timeout
+  4  rate_limited  gtl-critic              9m  2026-12-22 02:16
+     ✖ pid 16073 exited rate-limited (quota wall) — requeued without counting a failure [owner admission se
+  5  rate_limited  gtl-critic             18m  2026-12-22 02:30
+     ✖ pid 20665 exited rate-limited (quota wall) — requeued without counting a failure [owner admission se
+  6  blocked       gtl-critic              0s  2026-12-22 02:50
+     → run_team.py stopped the board: rate_limited
 ```
 
 ## Task t_777b4370

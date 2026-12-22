@@ -1,0 +1,89 @@
+Session: local-d946fc5cfc11d71e98905c33aee7f85da642b9008cf0ce9b5ab483a31333514b
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-c863974c6002251f0ee7333bfb286adb1e85a2ccb4a811a307f34bb642f98841
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-2ea964a083de9e6823344b532be0a120ea99d80921e28c2232212472d9a58565
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-011b1f2f8f5a011e841aa5a1b946e4203f3e7c7a746cda20d1217c060f8a9e83
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-c06b1546e622288bf4d2421503a4354218478bb6f41124db6a46669da620f91d
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-66a269961af44aa4c3b55b7788bc2ab826942a91c9c82aa3b3ac271f32195c1a
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-4f908c343ff4380c068facc1fe59a44381d0c2da291b7de8bfa2cb34f3da7b2a
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 21h 44m).
+Session: local-948b273681738a3a5c686e78125ee8b73e3df9bd9770bdc5c58cc72a5ee59f2a
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 21h 38m).
+Session: local-fc11066313ee5dec169a0b5e98eb2bc5f8b0d1b6cafca838a70ba1efb6eb6545
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 21h 32m).
+Session: local-540b7fe69452e9438369d1ef30696856e3cbda629901453876cace837bf87dfb
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 21h 26m).
+Session: local-3e42bdebdf6dc96402a25cb4f4570f5ce443b6df2a4a6afc6891bf78420df643
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 21h 20m).
+Session: local-9b870baffb671e4df235c6a66d811eff5dd722bbfa81685b45da5773e95dcff0
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-95fa8377cf4a013e6cc929d947e7913a5843b3bc45e27e744d8b8643d6447121
+
+[kanban-worker-exit] rc=0
+ng/credential abuse), S4 (espionage → T1213).
+- **Second ATLAS table for S5:** 8 techniques (AML.T0010, AML.T0012, AML.T0051.001, AML.T0053, AML.T0082, AML.T0070, AML.T0077, AML.T0086), all names/IDs verified against atlas.mitre.org data releases.
+- **Correction flagged:** the collector's [18] excerpt listed "T1685 Disable or Modify Tools"; the verified correct ID is T1562.001, which the mapping uses.
+- S6 got no row (no evidenced technique — spec forbids padding), and this is stated explicitly.

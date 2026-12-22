@@ -100,6 +100,14 @@ def settings(cfg: dict) -> list[tuple[str, str]]:
             ("agent.disabled_toolsets", "[" + ", ".join(cfg["disabled_toolsets"]) + "]")]
 
 
+def _seconds(v) -> float:
+    """'45m' / '2h' / '90s' / 2700 -> seconds."""
+    m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*([smh]?)\s*", str(v))
+    if not m:
+        return 1e9
+    return float(m.group(1)) * {"": 1, "s": 1, "m": 60, "h": 3600}[m.group(2)]
+
+
 def cmd_setup(a, cfg) -> int:
     for role in cfg["roles"]:
         p = role["profile"]
@@ -143,6 +151,22 @@ def check_profiles(cfg: dict, quiet: bool = True) -> int:
 
 
 # ----------------------------------------------------------------------------- metrics from the Hermes databases
+def sessions_for_task(profile: str, task_id: str) -> list[str]:
+    """Sessions whose first prompt is this Kanban task. Runs that ended in a provider error carry no worker_session_id in
+    their metadata, but their sessions (and tokens) exist in the profile database."""
+    db = STATE_DIRS / "profiles" / profile / "state.db"
+    if not db.exists():
+        return []
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        return [r[0] for r in con.execute(
+            "SELECT DISTINCT session_id FROM messages WHERE role='user' AND content LIKE ?", (f"# Kanban task {task_id}:%",))]
+    except sqlite3.Error:
+        return []
+    finally:
+        con.close()
+
+
 def session_metrics(profile: str, session_ids: list[str]) -> dict:
     out = {"api_calls": 0, "input": 0, "output": 0, "reasoning": 0, "cache_read": 0, "cache_write": 0,
            "main_total": 0, "all_total": 0, "cost": 0.0, "tools": {}, "found": 0}
@@ -225,6 +249,7 @@ def run_one(a, cfg: dict, rep: int, attempt: int, phase: str, prompt: str, promp
     print(f"  board {board}: " + ", ".join(f"{k}={v}" for k, v in ids.items()), flush=True)
 
     status, error = "running", ""
+    accepted = False
     rate_limited_runs = 0
     deadline = t0 + a.timeout
     last_print = ""
@@ -246,6 +271,12 @@ def run_one(a, cfg: dict, rep: int, attempt: int, phase: str, prompt: str, promp
             last_print = line
         if tasks and all(by.get(i) == "done" for i in ids.values()):
             status = "done"
+            break
+        last_id = list(ids.values())[-1]
+        ff = work / cfg["final_file"]
+        if (getattr(a, "accept_report", False) and tasks and all(by.get(i) == "done" for i in list(ids.values())[:-1])
+                and by.get(last_id) != "done" and ff.exists() and ff.read_text(encoding="utf-8", errors="replace").strip()):
+            status, error, accepted = "done", f"operator accepted {cfg['final_file']}: the last worker could not close its task ({by.get(last_id)})", True
             break
         stuck = [k for k, i in ids.items() if by.get(i) in ("blocked", "archived")]
         if stuck:
@@ -290,6 +321,7 @@ def run_one(a, cfg: dict, rep: int, attempt: int, phase: str, prompt: str, promp
               "main_total": 0, "all_total": 0, "cost": 0.0}
     tools_all: dict[str, int] = {}
     active = 0.0
+    excluded_total = 0.0
     for role in cfg["roles"]:
         tid = ids[role["key"]]
         try:
@@ -299,16 +331,25 @@ def run_one(a, cfg: dict, rep: int, attempt: int, phase: str, prompt: str, promp
             runs, show = [], {}
         shows[role["key"]] = show
         sessions = [r["metadata"]["worker_session_id"] for r in runs if (r.get("metadata") or {}).get("worker_session_id")]
+        sessions = list(dict.fromkeys(sessions + sessions_for_task(role["profile"], tid)))
         m = session_metrics(role["profile"], sessions)
+        # runs that ended in a provider limit or were reclaimed (worker killed, e.g. by a WSL restart) are not active work
+        max_s = _seconds(cfg["task_max_runtime"])
         secs = sum((r["ended_at"] - r["started_at"]) for r in runs
-                   if r.get("ended_at") and r.get("started_at") and r.get("outcome") != "rate_limited")
+                   if r.get("ended_at") and r.get("started_at") and r.get("outcome") not in ("rate_limited", "reclaimed")
+                   and (r["ended_at"] - r["started_at"]) <= max_s)
         active += secs
+        # time of runs that ended in a provider 429 (they often did real work before the final call failed): reported separately
+        excl = sum((r["ended_at"] - r["started_at"]) for r in runs
+                   if r.get("ended_at") and r.get("started_at") and r.get("outcome") == "rate_limited"
+                   and 60 < (r["ended_at"] - r["started_at"]) <= max_s)
+        excluded_total += excl
         for k in totals:
             totals[k] += m[k]
         for k, v in m["tools"].items():
             tools_all[k] = tools_all.get(k, 0) + v
         per_role[role["key"]] = {"task_id": tid, "profile": role["profile"], "runs": len(runs),
-                                 "outcomes": [r.get("outcome") for r in runs], "active_s": round(secs, 1),
+                                 "outcomes": [r.get("outcome") for r in runs], "active_s": round(secs, 1), "provider_429_runs_s": round(excl, 1),
                                  "api_calls": m["api_calls"], "tokens_main": m["main_total"], "tokens_incl_aux": m["all_total"],
                                  "tool_calls": sum(m["tools"].values()), "tool_calls_web": sum(v for k, v in m["tools"].items() if k.startswith("web")),
                                  "sessions": sessions, "summary": rx.scrub(str(show.get("latest_summary") or ""))[:300]}
@@ -352,7 +393,7 @@ def run_one(a, cfg: dict, rep: int, attempt: int, phase: str, prompt: str, promp
         "report_words": len(report_text.split()), "report_path": report_path,
         "session_id": ";".join(sess_all.get("critic", [])), "error": error,
     }
-    meta = dict(row, board=board, elapsed_s_this_invocation=round(wall, 1), resumed=bool(resume_board), per_role=per_role,
+    meta = dict(row, operator_accepted_report=accepted, provider_429_runs_s=round(excluded_total, 1), board=board, elapsed_s_this_invocation=round(wall, 1), resumed=bool(resume_board), per_role=per_role,
                 tools_all=tools_all,
                 note="wall_time_s = sum of worker run durations excluding rate-limited runs (no dispatcher gaps, no waiting for the "
                      "free-tier quota to reset); elapsed_s_this_invocation is the real elapsed time of this invocation")
@@ -423,6 +464,9 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="one repetition into runs/_dryrun/")
     ap.add_argument("--timeout", type=int, default=7200, help="seconds per board (default 7200)")
     ap.add_argument("--poll", type=int, default=10, help="seconds between board polls")
+    ap.add_argument("--accept-report", action="store_true",
+                    help="with --resume: if every task but the last is done and the final file exists, accept the board even though the "
+                         "last worker could not close its task (recorded in the error column and in meta.json as an operator decision)")
     ap.add_argument("--max-rate-limited", type=int, default=6, help="rate-limited worker runs per board before giving up")
     ap.add_argument("--resume", metavar="BOARD", help="continue an interrupted board (e.g. after the free-tier daily cap reset)")
     ap.add_argument("--runs-dir", type=Path, default=ROOT / "runs")

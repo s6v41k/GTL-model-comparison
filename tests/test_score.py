@@ -41,7 +41,15 @@ def setup(tmp: Path) -> None:
     (tmp / "runs").mkdir()
     for name in ("glm-5.3",):
         shutil.copytree(ROOT / "runs" / name, tmp / "runs" / name)
-    shutil.copy(ROOT / "runs" / "results.csv", tmp / "runs" / "results.csv")
+    import csv
+    with open(ROOT / "runs" / "results.csv", encoding="utf-8", newline="") as f:
+        rd = csv.DictReader(f)
+        rows = [r for r in rd if r["model_key"] == "glm-5.3"]
+        fields = rd.fieldnames
+    with open(tmp / "runs" / "results.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
     shutil.copy(ROOT / "rubric.yaml", tmp / "rubric.yaml")
     shutil.copy(ROOT / "models.yaml", tmp / "models.yaml")
     score.ROOT = tmp

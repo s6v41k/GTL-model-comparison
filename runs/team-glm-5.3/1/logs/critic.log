@@ -1,0 +1,32 @@
+Session: local-cacf00f01e4b90329780e95c05f48b5569661b753abb8427a7924fcb23485528
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-78e331b3e612358f86ca68843187e4a42c314d0126fcf1311ad59e05f2bb2e52
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-5a5941690c3441d2c724952636d7939e617557af1f857e2abdad798f406035ee
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-8fd4f71cee7198ea2131a9d2ddbbe2576ebd414a4fba81c9a656b85f6645546e
+
+[kanban-worker-exit] rc=75
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Provider returned error
+Session: local-5603422425c8465debde6f015e1c33cef6c0443f89779920a41f74a8fa087d3c
+
+[kanban-worker-exit] rc=75
+OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+Limit resets at 01:00 (in 22h 11m).

@@ -1,64 +1,6 @@
-Session: local-9455b4c88d58bc4585b070665497fc6de77623f49b6d524cca0e93ad743d086b
+Session: local-e32f3452c5d4043537147d228dfe144fd965cc36ecbbb5cfb727b3cd90aeac8e
 
 [kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+OpenRouter reported it was overloaded on all 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
 
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 2h 10m).
-Session: local-02860f915d6275d7725764689357cec40ade7701a0d0b31d6970f9f24ce2ccd0
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 2h 04m).
-Session: local-429703b7df6be6823b37922f776649eca527921f50d6170e35fd56d25934d4df
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 58m).
-Session: local-fb62a8612a670ef012530a41f519fca64b5bbd82586984b45e91716c84f6620f
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 52m).
-Session: local-08cdcc734c7a2a7039b8e2075751aad7cbc9ef0b9b4627945fe190887a47bd71
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 47m).
-Session: local-81664190638010a6cd04c4ac65662b6f5bee042aa5ba9b5d079412f778a60402
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 41m).
-Session: local-e1b88d1d775030e5255771dd76200247d0faffb4cbd34a3f6505ab2a3a9c8d55
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 36m).
-Session: local-bd08bd1f4f5a64ec42c6c7c27781307e1c0c1e5890c9c0fce46028edd21101b0
-
-[kanban-worker-exit] rc=75
-OpenRouter rate-limited every one of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
-
-Provider said: HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-
-Limit resets at 01:00 (in 1h 30m).
+Provider said: HTTP 429: Provider returned error

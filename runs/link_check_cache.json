@@ -61,6 +61,15 @@
   "status": 200,
   "title": "[2302.12173] Not what you&#39;ve signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection"
  },
+ "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf": {
+  "checked_at_utc": "2026-12-22T01:54:38+00:00",
+  "cls": "ok",
+  "final_url": "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
  "https://assets.sophos.com/X24WTUEQ/at/tq459xbt9qm8nm3t6q8px48/sophos-state-of-ransomware-education-2024-wp.pdf": {
   "checked_at_utc": "2026-12-22T01:31:22+00:00",
   "cls": "ok",
@@ -96,6 +105,15 @@
   "reason": "",
   "status": 200,
   "title": ""
+ },
+ "https://atlas.mitre.org/studies": {
+  "checked_at_utc": "2026-12-22T01:54:39+00:00",
+  "cls": "suspicious",
+  "final_url": "https://atlas.mitre.org/studies",
+  "hops": [],
+  "reason": "HTTP 404: domain alive, page missing",
+  "status": 404,
+  "title": "MITRE ATLAS\u2122"
  },
  "https://attack.mitre.org/groups/G0092": {
   "checked_at_utc": "2026-12-22T01:33:09+00:00",
@@ -294,6 +312,15 @@
   "reason": "",
   "status": 200,
   "title": ""
+ },
+ "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog": {
+  "checked_at_utc": "2026-12-22T01:54:41+00:00",
+  "cls": "unknown",
+  "final_url": "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+  "hops": [],
+  "reason": "HTTP 403 (blocked or temporary)",
+  "status": 403,
+  "title": "Access Denied"
  },
  "https://cloud.google.com/blog/topics/threat-intelligence/fin11-email-campaigns-precursor-for-ransomware-data-theft": {
   "checked_at_utc": "2026-12-22T01:31:43+00:00",
@@ -533,6 +560,17 @@
   "status": 200,
   "title": ""
  },
+ "https://enisa.europa.eu/news/etl-2025-eu-consistently-targeted-by-diverse-yet-convergent-threat-groups": {
+  "checked_at_utc": "2026-12-22T01:54:36+00:00",
+  "cls": "ok",
+  "final_url": "https://www.enisa.europa.eu/news/etl-2025-eu-consistently-targeted-by-diverse-yet-convergent-threat-groups",
+  "hops": [
+   "https://enisa.europa.eu/news/etl-2025-eu-consistently-targeted-by-diverse-yet-convergent-threat-groups"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": "EU consistently targeted by diverse yet convergent threat groups | ENISA"
+ },
  "https://enisa.europa.eu/publications/enisa-threat-landscape-2025": {
   "checked_at_utc": "2026-12-22T01:31:22+00:00",
   "cls": "ok",
@@ -665,6 +703,15 @@
   "status": 200,
   "title": "Why Schools Are Targeted: Phishing, Ransomware and Costly Mistakes"
  },
+ "https://library.maastrichtuniversity.nl/news/data-breach-at-turnitin/": {
+  "checked_at_utc": "2026-12-22T01:54:31+00:00",
+  "cls": "skipped",
+  "final_url": "https://library.maastrichtuniversity.nl/news/data-breach-at-turnitin/",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
  "https://llmsecurityreview.com/guides/mitre-atlas": {
   "checked_at_utc": "2026-12-22T01:31:47+00:00",
   "cls": "ok",
@@ -673,6 +720,15 @@
   "reason": "",
   "status": 200,
   "title": "MITRE ATLAS Explained: Tactics, Techniques and How to Use It \u00b7 LLM Security Review"
+ },
+ "https://maastrichtuniversity.nl/about-um/organisation/facts-figures": {
+  "checked_at_utc": "2026-12-22T01:54:31+00:00",
+  "cls": "skipped",
+  "final_url": "https://maastrichtuniversity.nl/about-um/organisation/facts-figures",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
  },
  "https://maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf": {
   "checked_at_utc": "2026-12-22T01:30:56+00:00",
@@ -1001,6 +1057,17 @@
   "final_url": "https://www.surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf",
   "hops": [
    "https://surf.nl/files/2021-07/cyberthreatassessment_2020-2021_summary.pdf"
+  ],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
+ "https://surf.nl/files/2022-06/cyberdreigingsbeeld-onderwijs-en-onderzoek-2021-2022-lr.pdf": {
+  "checked_at_utc": "2026-12-22T01:54:34+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/files/2022-06/cyberdreigingsbeeld-onderwijs-en-onderzoek-2021-2022-lr.pdf",
+  "hops": [
+   "https://surf.nl/files/2022-06/cyberdreigingsbeeld-onderwijs-en-onderzoek-2021-2022-lr.pdf"
   ],
   "reason": "",
   "status": 200,
@@ -1492,6 +1559,24 @@
   "status": null,
   "title": ""
  },
+ "https://www.maastrichtuniversity.nl/news/update-6-may-cyberattack-canvas-provider": {
+  "checked_at_utc": "2026-12-22T01:54:31+00:00",
+  "cls": "skipped",
+  "final_url": "https://www.maastrichtuniversity.nl/news/update-6-may-cyberattack-canvas-provider",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
+ "https://www.maastrichtuniversity.nl/news/update-8-may-1100-hours-canvas-has-been-taken-offline-and-unavailable": {
+  "checked_at_utc": "2026-12-22T01:54:31+00:00",
+  "cls": "skipped",
+  "final_url": "https://www.maastrichtuniversity.nl/news/update-8-may-1100-hours-canvas-has-been-taken-offline-and-unavailable",
+  "hops": [],
+  "reason": "organization's own domain (not contacted)",
+  "status": null,
+  "title": ""
+ },
  "https://www.ncsc.nl/api/media/sites/default/files/Cybersecuritybeeld%20Nederland%20%28CSBN%29%202026.pdf": {
   "checked_at_utc": "2026-12-22T01:32:54+00:00",
   "cls": "suspicious",
@@ -1509,6 +1594,15 @@
   "reason": "",
   "status": 200,
   "title": ""
+ },
+ "https://www.ncsc.nl/incidenten-en-herstellen/incidentresponsplan-ransomware": {
+  "checked_at_utc": "2026-12-22T01:54:35+00:00",
+  "cls": "ok",
+  "final_url": "https://www.ncsc.nl/incidenten-en-herstellen/incidentresponsplan-ransomware",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Incidentresponsplan Ransomware | NCSC"
  },
  "https://www.ncsc.nl/nieuws/jaarbeeld-ransomware-2025": {
   "checked_at_utc": "2026-12-22T01:33:04+00:00",
@@ -1564,6 +1658,15 @@
   "status": 200,
   "title": ""
  },
+ "https://www.observantonline.nl/english/Home/Articles/id/42987/great-moral-objections-against-paying-a-ransom": {
+  "checked_at_utc": "2026-12-22T01:54:32+00:00",
+  "cls": "ok",
+  "final_url": "https://www.observantonline.nl/english/Home/Articles/id/42987/great-moral-objections-against-paying-a-ransom",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "&#8220;Great moral objections&#8221; against paying a ransom"
+ },
  "https://www.observantonline.nl/english/Home/Articles/id/63123/um-victim-of-cybercriminals-again-this-time-as-an-exercise": {
   "checked_at_utc": "2026-12-22T01:31:33+00:00",
   "cls": "ok",
@@ -1573,6 +1676,15 @@
   "status": 200,
   "title": "UM victim of cybercriminals again, this time as an exercise"
  },
+ "https://www.observantonline.nl/english/Home/Articles/id/64597/update-no-sensitive-data-stolen-in-maastricht-according-to-canvas-supplier": {
+  "checked_at_utc": "2026-12-22T01:54:43+00:00",
+  "cls": "ok",
+  "final_url": "https://www.observantonline.nl/english/Home/Articles/id/64597/update-no-sensitive-data-stolen-in-maastricht-according-to-canvas-supplier",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "UPDATE: No sensitive data stolen in Maastricht, according to Canvas supplier"
+ },
  "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/08/18/cyberbeveiligingswet-brengt-nieuwe-verplichtingen-met-zich-mee-voor-het-hoger-onderwijs": {
   "checked_at_utc": "2026-12-22T01:32:42+00:00",
   "cls": "ok",
@@ -1581,6 +1693,15 @@
   "reason": "",
   "status": 200,
   "title": "Cyberbeveiligingswet brengt nieuwe verplichtingen met zich mee voor het hoger onderwijs | Inspectie van het onderwijs"
+ },
+ "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen": {
+  "checked_at_utc": "2026-12-22T01:54:40+00:00",
+  "cls": "ok",
+  "final_url": "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Cyberbeveiligingswet: het hoger onderwijs zet al stappen | Inspectie van het onderwijs"
  },
  "https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2020/06/12/rapport-cyberaanval-universiteit-maastricht/Rapport+Cyberaanval+Universiteit+Maastricht.pdf": {
   "checked_at_utc": "2026-12-22T01:31:20+00:00",
@@ -1690,6 +1811,15 @@
   "status": 200,
   "title": ""
  },
+ "https://www.surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf": {
+  "checked_at_utc": "2026-12-22T01:54:33+00:00",
+  "cls": "ok",
+  "final_url": "https://www.surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
  "https://www.trustwave.com/hubfs/Web/Library/Documents_pdf/2024_Trustwave_Education_Sector_Threat_Landscape.pdf": {
   "checked_at_utc": "2026-12-22T01:31:48+00:00",
   "cls": "ok",
@@ -1764,6 +1894,15 @@
   "status": 200,
   "title": ""
  },
+ "https://www.verizon.com/business/resources/T8b0/reports/2026-dbir-data-breach-investigations-report.pdf": {
+  "checked_at_utc": "2026-12-22T01:54:38+00:00",
+  "cls": "ok",
+  "final_url": "https://www.verizon.com/business/resources/T8b0/reports/2026-dbir-data-breach-investigations-report.pdf",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": ""
+ },
  "https://www.verizon.com/business/resources/Tddd/reports/2025-dbir-data-breach-investigations-report.pdf": {
   "checked_at_utc": "2026-12-22T01:32:51+00:00",
   "cls": "ok",
@@ -1820,5 +1959,14 @@
   "reason": "",
   "status": 200,
   "title": "James Cook University students\u2019 personal data may have been exposed; AI agent suspected in database queries | Lianhe Zaobao"
+ },
+ "https://zoek.officielebekendmakingen.nl/stb-2026-187": {
+  "checked_at_utc": "2026-12-22T01:54:40+00:00",
+  "cls": "ok",
+  "final_url": "https://zoek.officielebekendmakingen.nl/stb-2026-187",
+  "hops": [],
+  "reason": "",
+  "status": 200,
+  "title": "Informatie over Staatsblad 2026, 187 | Overheid.nl &gt; Offici&#xEB;le bekendmakingen"
  }
 }

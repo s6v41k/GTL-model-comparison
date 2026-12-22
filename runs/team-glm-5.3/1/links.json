@@ -1,0 +1,194 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-22T01:54:43+00:00",
+ "stats": {
+  "unique_urls": 22,
+  "ok": 13,
+  "dead": 0,
+  "suspicious": 1,
+  "unknown": 3,
+  "skipped": 5,
+  "valid_ratio": 0.929,
+  "suspicious_ratio": 0.071,
+  "urls_per_1000_words": 3.68,
+  "distinct_domains": 18
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.observantonline.nl/english/Home/Articles/id/42987/great-moral-objections-against-paying-a-ransom",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.observantonline.nl/english/Home/Articles/id/42987/great-moral-objections-against-paying-a-ransom",
+   "title": "&#8220;Great moral objections&#8221; against paying a ransom"
+  },
+  {
+   "url": "https://www.reuters.com/article/technology/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2JR",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/article/technology/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2JR",
+   "title": "reuters.com"
+  },
+  {
+   "url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/news/update-6-may-cyberattack-canvas-provider",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/news/update-6-may-cyberattack-canvas-provider",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/news/update-8-may-1100-hours-canvas-has-been-taken-offline-and-unavailable",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/news/update-8-may-1100-hours-canvas-has-been-taken-offline-and-unavailable",
+   "title": ""
+  },
+  {
+   "url": "https://www.observantonline.nl/english/Home/Articles/id/64597/update-no-sensitive-data-stolen-in-maastricht-according-to-canvas-supplier",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.observantonline.nl/english/Home/Articles/id/64597/update-no-sensitive-data-stolen-in-maastricht-according-to-canvas-supplier",
+   "title": "UPDATE: No sensitive data stolen in Maastricht, according to Canvas supplier"
+  },
+  {
+   "url": "https://library.maastrichtuniversity.nl/news/data-breach-at-turnitin/",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://library.maastrichtuniversity.nl/news/data-breach-at-turnitin/",
+   "title": ""
+  },
+  {
+   "url": "https://www.surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2026-10/cyberdreigingsbeeld2026.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://surf.nl/files/2022-06/cyberdreigingsbeeld-onderwijs-en-onderzoek-2021-2022-lr.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2022-06/cyberdreigingsbeeld-onderwijs-en-onderzoek-2021-2022-lr.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.ncsc.nl/incidenten-en-herstellen/incidentresponsplan-ransomware",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/incidenten-en-herstellen/incidentresponsplan-ransomware",
+   "title": "Incidentresponsplan Ransomware | NCSC"
+  },
+  {
+   "url": "https://www.ncsc.nl/ransomware/wat-te-doen-bij-een-ransomware-aanval",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/ransomware/wat-te-doen-bij-een-ransomware-aanval",
+   "title": "Wat te doen bij een ransomware-aanval? | NCSC"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
+   "title": "Sorry - 1157574"
+  },
+  {
+   "url": "https://enisa.europa.eu/news/etl-2025-eu-consistently-targeted-by-diverse-yet-convergent-threat-groups",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/news/etl-2025-eu-consistently-targeted-by-diverse-yet-convergent-threat-groups",
+   "title": "EU consistently targeted by diverse yet convergent threat groups | ENISA"
+  },
+  {
+   "url": "https://www.verizon.com/business/resources/T8b0/reports/2026-dbir-data-breach-investigations-report.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/T8b0/reports/2026-dbir-data-breach-investigations-report.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://atlas.mitre.org/studies",
+   "cls": "suspicious",
+   "reason": "HTTP 404: domain alive, page missing",
+   "status": 404,
+   "final_url": "https://atlas.mitre.org/studies",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://zoek.officielebekendmakingen.nl/stb-2026-187",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://zoek.officielebekendmakingen.nl/stb-2026-187",
+   "title": "Informatie over Staatsblad 2026, 187 | Overheid.nl &gt; Offici&#xEB;le bekendmakingen"
+  },
+  {
+   "url": "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen",
+   "title": "Cyberbeveiligingswet: het hoger onderwijs zet al stappen | Inspectie van het onderwijs"
+  },
+  {
+   "url": "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "title": "Access Denied"
+  }
+ ]
+}

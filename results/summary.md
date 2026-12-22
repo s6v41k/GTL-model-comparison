@@ -7,6 +7,7 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 
 | model | runs | quality mean | min | max | equal-weights mean | criteria scored |
 |---|---|---|---|---|---|---|
+| team-glm-5.3 | 1 | 0.88 | 0.88 | 0.88 | 0.91 | 1/1 |
 | glm-5.3 | 3 | 0.86 | 0.82 | 0.89 | 0.90 | 3/3 |
 | flint-v1.1 | 2 | 0.74 | 0.61 | 0.86 | 0.75 | 2/2 |
 | nemotron-3.5-lightning | 3 | 0.69 | 0.68 | 0.71 | 0.71 | 3/3 |
@@ -18,6 +19,7 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 | flint-v1.1 | 3.50 [3-4] | 3.50 [3-4] | 3.00 [2-4] | 1.00 [1-1] | 3.50 [3-4] | 3.00 [3-3] | 3.50 [3-4] | 3.00 [3-3] |
 | glm-5.3 | 3.67 [3-4] | 4.00 [4-4] | 3.00 [3-3] | 2.67 [2-3] | 3.67 [3-4] | 4.00 [4-4] | 4.00 [4-4] | 3.67 [3-4] |
 | nemotron-3.5-lightning | 3.67 [3-4] | 3.33 [2-4] | 2.33 [2-3] | 1.67 [1-2] | 3.00 [3-3] | 3.00 [3-3] | 3.00 [3-3] | 2.67 [2-3] |
+| team-glm-5.3 | 4.00 [4-4] | 3.00 [3-3] | 3.00 [3-3] | 3.00 [3-3] | 4.00 [4-4] | 4.00 [4-4] | 4.00 [4-4] | 4.00 [4-4] |
 
 ## Speed, tokens, reliability
 
@@ -26,14 +28,15 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 | flint-v1.1 | 4 | 2 | 2 | 0 | 1160 [666-1654] | 508724 | 26.5 | 3196 | 0 |
 | glm-5.3 | 3 | 3 | 0 | 0 | 214 [203-230] | 172372 | 13.3 | 5210 | 0 |
 | nemotron-3.5-lightning | 3 | 3 | 0 | 0 | 203 [153-244] | 144375 | 7.3 | 4566 | 0 |
+| team-glm-5.3 | 3 | 1 | 1 | 1 | 1337 [1337-1337] | 599515 | 32.0 | 5973 | 4 |
 
 ## Where each score came from
 
-- accuracy: claims x8
-- actionability: manual x8
-- depth_attack: auto x8
-- epistemic_honesty: manual x8
-- link_validity: auto x8
-- org_specificity: manual x8
-- source_coverage: auto x8
-- structure: auto x8
+- accuracy: claims x9
+- actionability: manual x9
+- depth_attack: auto x9
+- epistemic_honesty: manual x9
+- link_validity: auto x9
+- org_specificity: manual x9
+- source_coverage: auto x9
+- structure: auto x9

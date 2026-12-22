@@ -75,8 +75,9 @@ def fnum(x, default=None):
 
 
 # ----------------------------------------------------------------------------- runs
-def completed_runs(runs_dir: Path = RUNS) -> list[dict]:
+def completed_runs(runs_dir: Path | None = None) -> list[dict]:
     """Latest completed attempt per (model_key, rep) of phase 'main', with the report text attached."""
+    runs_dir = runs_dir or RUNS  # looked up at call time so tests can point RUNS elsewhere
     best: dict[tuple, dict] = {}
     for r in read_csv(runs_dir / "results.csv"):
         if r["phase"] not in SCORED_PHASES or r["status"] != "completed":
