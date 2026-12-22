@@ -17,3 +17,9 @@ rcrqdp,epistemic_honesty,3,,"Confidence levels and 4 UNVERIFIED labels, but seve
 ryuh5m,actionability,3,,"Ranked table with ATT&CK, risk reduced and effort; items are sector-generic (e.g. MOVEit patching).","claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
 ryuh5m,org_specificity,3,,Own 2019 incident correct; technology footprint largely 'likely' sector defaults.,"claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
 ryuh5m,epistemic_honesty,3,,Confidence per area and UNVERIFIED labels; but wrong sector statistics are presented without caveat.,"claude-sonnet-5-5 (LLM, not human)",2026-12-21T02:35:39+00:00,1
+rfuyfm,actionability,3,,"7 ranked recommendations with effort, ATT&CK and sources; short, some ATT&CK pairings are loose (patching listed under T1486).","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rfuyfm,org_specificity,3,,UM 2019 incident and a sector peer (TU/e) used correctly; UM-specific detail thinner than the longer reports.,"claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rfuyfm,epistemic_honesty,3,,Section 11 separates unverified items and labels one UNVERIFIED and one ASSESSMENT.,"claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rpmei6,actionability,3,,"R1-R6 each with rationale, effort and risk reduced; some supporting numbers wrong (e.g. credentials 31%).","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rpmei6,org_specificity,3,,"Own 2019 incident, TU/e lesson, NCSC data; footprint statements generic.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1
+rpmei6,epistemic_honesty,2,,"Limitations section exists, but it misattributes a figure ('DBIR 66% fell victim') and states wrong statistics without caveat.","claude-sonnet-5-5 (LLM, not human)",2026-12-22T01:35:00+00:00,1

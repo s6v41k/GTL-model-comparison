@@ -6,7 +6,7 @@
     "layer": "4.5"
   },
   "domain": "enterprise-attack",
-  "description": "Techniques named by 2 GTL report(s). Score = number of reports naming the technique.",
+  "description": "Techniques named by 3 GTL report(s). Score = number of reports naming the technique.",
   "sorting": 3,
   "layout": {
     "layout": "side",
@@ -20,145 +20,211 @@
     {
       "techniqueID": "T1003.001",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1021",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1041",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1053.005",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1068",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1070.004",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1071",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1078",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1078.002",
-      "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "score": 2,
+      "comment": "Named in 2 of 3 report(s): nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1083",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1087",
+      "score": 2,
+      "comment": "Named in 2 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1112",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1113",
-      "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1190",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1204.002",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1210",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1212",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1486",
-      "score": 2,
-      "comment": "Named in 2 of 2 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2.",
+      "score": 3,
+      "comment": "Named in 3 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1490",
       "score": 2,
-      "comment": "Named in 2 of 2 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 2 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1555.001",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1566",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.001",
-      "score": 2,
-      "comment": "Named in 2 of 2 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2.",
+      "score": 3,
+      "comment": "Named in 3 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.002",
-      "score": 2,
-      "comment": "Named in 2 of 2 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2.",
+      "score": 3,
+      "comment": "Named in 3 of 3 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.004",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1567",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1570",
       "score": 1,
-      "comment": "Named in 1 of 2 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.001",
+      "score": 1,
+      "comment": "Named in 1 of 3 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     }
   ],
@@ -168,7 +234,7 @@
       "#0e3d7e"
     ],
     "minValue": 0,
-    "maxValue": 2
+    "maxValue": 3
   },
   "legendItems": [
     {
@@ -191,11 +257,11 @@
     },
     {
       "name": "reports",
-      "value": "nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2"
+      "value": "nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3"
     },
     {
       "name": "score meaning",
-      "value": "number of reports (0..2) whose ATT&CK table names the technique"
+      "value": "number of reports (0..3) whose ATT&CK table names the technique"
     },
     {
       "name": "ATT&CK",

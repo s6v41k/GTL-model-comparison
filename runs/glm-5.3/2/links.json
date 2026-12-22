@@ -1,6 +1,6 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-21T02:22:33+00:00",
+ "checked_at_utc": "2026-12-22T01:33:30+00:00",
  "stats": {
   "unique_urls": 24,
   "ok": 18,
@@ -60,7 +60,7 @@
    "reason": "HTTP 429 (blocked or temporary)",
    "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
-   "title": "Sorry - 101842"
+   "title": "Sorry - 143458"
   },
   {
    "url": "https://www.surf.nl/en/news/lessons-and-actions-after-ten-year-cyber-threats-in-education-and-research",

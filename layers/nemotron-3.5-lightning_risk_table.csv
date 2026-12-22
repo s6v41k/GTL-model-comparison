@@ -1,25 +1,36 @@
 technique_id,technique_name,named_in_reports,n_reports,attack_a,defense_strength,defense_source,defense_d,risk
-T1566.001,Spearphishing Attachment,2,2,1.0,1,direct,0.25,75
-T1566.002,Spearphishing Link,2,2,1.0,1,direct,0.25,75
-T1486,Data Encrypted for Impact,2,2,1.0,2,direct,0.5,50
-T1490,Inhibit System Recovery,2,2,1.0,2,direct,0.5,50
-T1041,Exfiltration Over C2 Channel,1,2,0.5,,none,0.0,50
-T1053.005,Scheduled Task,1,2,0.5,,none,0.0,50
-T1068,Exploitation for Privilege Escalation,1,2,0.5,,none,0.0,50
-T1070.004,File Deletion,1,2,0.5,,none,0.0,50
-T1071,Application Layer Protocol,1,2,0.5,,none,0.0,50
-T1083,File and Directory Discovery,1,2,0.5,,none,0.0,50
-T1087,Account Discovery,1,2,0.5,,none,0.0,50
-T1113,Screen Capture,1,2,0.5,,none,0.0,50
-T1204.002,Malicious File,1,2,0.5,,none,0.0,50
-T1210,Exploitation of Remote Services,1,2,0.5,,none,0.0,50
-T1555.001,Keychain,1,2,0.5,,none,0.0,50
-T1567,Exfiltration Over Web Service,1,2,0.5,,none,0.0,50
-T1570,Lateral Tool Transfer,1,2,0.5,,none,0.0,50
-T1003.001,LSASS Memory,1,2,0.5,1,inherited,0.25,38
-T1021,Remote Services,1,2,0.5,1,direct,0.25,38
-T1078,Valid Accounts,1,2,0.5,1,direct,0.25,38
-T1078.002,Domain Accounts,1,2,0.5,1,inherited,0.25,38
-T1190,Exploit Public-Facing Application,1,2,0.5,1,direct,0.25,38
-T1566,Phishing,1,2,0.5,1,direct,0.25,38
-T1566.004,Spearphishing Voice,1,2,0.5,1,inherited,0.25,38
+T1566.001,Spearphishing Attachment,3,3,1.0,1,direct,0.25,75
+T1566.002,Spearphishing Link,3,3,1.0,1,direct,0.25,75
+T1087,Account Discovery,2,3,0.667,,none,0.0,67
+T1113,Screen Capture,2,3,0.667,,none,0.0,67
+T1486,Data Encrypted for Impact,3,3,1.0,2,direct,0.5,50
+T1078.002,Domain Accounts,2,3,0.667,1,inherited,0.25,50
+T1490,Inhibit System Recovery,2,3,0.667,2,direct,0.5,33
+T1041,Exfiltration Over C2 Channel,1,3,0.333,,none,0.0,33
+T1053.005,Scheduled Task,1,3,0.333,,none,0.0,33
+T1059.001,PowerShell,1,3,0.333,,none,0.0,33
+T1068,Exploitation for Privilege Escalation,1,3,0.333,,none,0.0,33
+T1069,Permission Groups Discovery,1,3,0.333,,none,0.0,33
+T1070.004,File Deletion,1,3,0.333,,none,0.0,33
+T1071,Application Layer Protocol,1,3,0.333,,none,0.0,33
+T1083,File and Directory Discovery,1,3,0.333,,none,0.0,33
+T1112,Modify Registry,1,3,0.333,,none,0.0,33
+T1204.001,Malicious Link,1,3,0.333,,none,0.0,33
+T1204.002,Malicious File,1,3,0.333,,none,0.0,33
+T1210,Exploitation of Remote Services,1,3,0.333,,none,0.0,33
+T1212,Exploitation for Credential Access,1,3,0.333,,none,0.0,33
+T1552.001,Credentials In Files,1,3,0.333,,none,0.0,33
+T1555.001,Keychain,1,3,0.333,,none,0.0,33
+T1555.003,Credentials from Web Browsers,1,3,0.333,,none,0.0,33
+T1567,Exfiltration Over Web Service,1,3,0.333,,none,0.0,33
+T1570,Lateral Tool Transfer,1,3,0.333,,none,0.0,33
+T1583.001,Domains,1,3,0.333,,none,0.0,33
+T1003.001,LSASS Memory,1,3,0.333,1,inherited,0.25,25
+T1021,Remote Services,1,3,0.333,1,direct,0.25,25
+T1021.001,Remote Desktop Protocol,1,3,0.333,1,inherited,0.25,25
+T1021.002,SMB/Windows Admin Shares,1,3,0.333,1,direct,0.25,25
+T1078,Valid Accounts,1,3,0.333,1,direct,0.25,25
+T1078.001,Default Accounts,1,3,0.333,1,inherited,0.25,25
+T1190,Exploit Public-Facing Application,1,3,0.333,1,direct,0.25,25
+T1566,Phishing,1,3,0.333,1,direct,0.25,25
+T1566.004,Spearphishing Voice,1,3,0.333,1,inherited,0.25,25

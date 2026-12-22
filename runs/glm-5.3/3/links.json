@@ -1,12 +1,12 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-21T02:22:33+00:00",
+ "checked_at_utc": "2026-12-22T01:33:30+00:00",
  "stats": {
   "unique_urls": 31,
-  "ok": 26,
+  "ok": 25,
   "dead": 0,
   "suspicious": 0,
-  "unknown": 3,
+  "unknown": 4,
   "skipped": 2,
   "valid_ratio": 1.0,
   "suspicious_ratio": 0.0,
@@ -72,11 +72,11 @@
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
-   "cls": "ok",
-   "reason": "",
-   "status": 200,
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
-   "title": ""
+   "title": "Sorry - 1157574"
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202025_v1.3_September2026_0.pdf",

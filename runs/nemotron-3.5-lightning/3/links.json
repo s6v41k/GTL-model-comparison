@@ -1,0 +1,154 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-22T01:33:30+00:00",
+ "stats": {
+  "unique_urls": 17,
+  "ok": 9,
+  "dead": 0,
+  "suspicious": 2,
+  "unknown": 4,
+  "skipped": 2,
+  "valid_ratio": 0.818,
+  "suspicious_ratio": 0.182,
+  "urls_per_1000_words": 3.59,
+  "distinct_domains": 14
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/foxitrapportreactieuniversiteitmaastricht2pdf",
+   "title": ""
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "title": "reuters.com"
+  },
+  {
+   "url": "https://www.verizon.com/business/resources/T47d/reports/2024-dbir-data-breach-investigations-report.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/T47d/reports/2024-dbir-data-breach-investigations-report.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "title": "ENISA Threat Landscape 2024 | ENISA"
+  },
+  {
+   "url": "https://ncsc.nl/api/media/sites/default/files/2025-11/Ransomware_jaarbeeld_2024.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/api/media/sites/default/files/2025-11/Ransomware_jaarbeeld_2024.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://english.ncsc.nl/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/en",
+   "title": "Home (EN) | NCSC-NL"
+  },
+  {
+   "url": "https://ncsc.nl/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/",
+   "title": "Home | NCSC"
+  },
+  {
+   "url": "https://www.sophos.com/en-us/resources/research-the-state-of-ransomware-in-education-2024",
+   "cls": "unknown",
+   "reason": "timeout",
+   "status": null,
+   "final_url": "https://www.sophos.com/en-us/resources/research-the-state-of-ransomware-in-education-2024",
+   "title": ""
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://computerweekly.com/feature/Dutch-universitys-rapid-response-saved-it-from-ransomware-devastation",
+   "cls": "unknown",
+   "reason": "HTTP 500 (blocked or temporary)",
+   "status": 500,
+   "final_url": "https://www.computerweekly.com/feature/Dutch-universitys-rapid-response-saved-it-from-ransomware-devastation",
+   "title": "500.html"
+  },
+  {
+   "url": "https://surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "cls": "suspicious",
+   "reason": "HTTP 404: domain alive, page missing",
+   "status": 404,
+   "final_url": "https://www.surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "title": "Page not found | SURF.nl"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2023.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2023.pdf",
+   "title": "Sorry - 177875"
+  },
+  {
+   "url": "https://ncsc.nl/api/media/sites/default/files/2025-11/Cybersecuritybeeld%2B2024_turbulente%2Btijden%2C%2Bonvoorziene%2Beffecten.pdf",
+   "cls": "suspicious",
+   "reason": "HTTP 404: domain alive, page missing",
+   "status": 404,
+   "final_url": "https://www.ncsc.nl/api/media/sites/default/files/2025-11/Cybersecuritybeeld%2B2024_turbulente%2Btijden%2C%2Bonvoorziene%2Beffecten.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://guardey.com/cyber-attacks-netherlands",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.guardey.com/cyber-attacks-netherlands/",
+   "title": "The 17 biggest cyber attacks in the Netherlands (2019-2026)"
+  },
+  {
+   "url": "https://nos.nl/artikel/2490181-knvb-betaalt-losgeld-aan-hackers-om-vertrouwelijke-gegevens-te-beschreven",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nos.nl/artikel/2490181-knvb-betaalt-losgeld-aan-hackers-om-vertrouwelijke-gegevens-te-beschermen",
+   "title": "KNVB betaalt losgeld aan hackers om vertrouwelijke gegevens te beschermen"
+  }
+ ]
+}

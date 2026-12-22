@@ -1,8 +1,11 @@
 technique_id,technique_name,named_in_reports,n_reports,attack_a,defense_strength,defense_source,defense_d,risk
-T1059.001,PowerShell,1,1,1.0,,none,0.0,100
-T1685,Disable or Modify Tools,1,1,1.0,,none,0.0,100
-T1003.001,LSASS Memory,1,1,1.0,1,inherited,0.25,75
-T1566,Phishing,1,1,1.0,1,direct,0.25,75
-T1566.001,Spearphishing Attachment,1,1,1.0,1,direct,0.25,75
-T1486,Data Encrypted for Impact,1,1,1.0,2,direct,0.5,50
-T1490,Inhibit System Recovery,1,1,1.0,2,direct,0.5,50
+T1566.001,Spearphishing Attachment,2,2,1.0,1,direct,0.25,75
+T1486,Data Encrypted for Impact,2,2,1.0,2,direct,0.5,50
+T1490,Inhibit System Recovery,2,2,1.0,2,direct,0.5,50
+T1027.002,Software Packing,1,2,0.5,,none,0.0,50
+T1059,Command and Scripting Interpreter,1,2,0.5,,none,0.0,50
+T1059.001,PowerShell,1,2,0.5,,none,0.0,50
+T1685,Disable or Modify Tools,1,2,0.5,,none,0.0,50
+T1003.001,LSASS Memory,1,2,0.5,1,inherited,0.25,38
+T1190,Exploit Public-Facing Application,1,2,0.5,1,direct,0.25,38
+T1566,Phishing,1,2,0.5,1,direct,0.25,38

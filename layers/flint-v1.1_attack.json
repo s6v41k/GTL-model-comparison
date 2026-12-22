@@ -6,7 +6,7 @@
     "layer": "4.5"
   },
   "domain": "enterprise-attack",
-  "description": "Techniques named by 1 GTL report(s). Score = number of reports naming the technique.",
+  "description": "Techniques named by 2 GTL report(s). Score = number of reports naming the technique.",
   "sorting": 3,
   "layout": {
     "layout": "side",
@@ -20,43 +20,61 @@
     {
       "techniqueID": "T1003.001",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1059.001",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1486",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): flint-v1.1/rep1, flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1490",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): flint-v1.1/rep1, flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1566",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.001",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): flint-v1.1/rep1, flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1685",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): flint-v1.1/rep1.",
+      "comment": "Named in 1 of 2 report(s): flint-v1.1/rep1.",
       "enabled": true
     }
   ],
@@ -66,7 +84,7 @@
       "#0e3d7e"
     ],
     "minValue": 0,
-    "maxValue": 1
+    "maxValue": 2
   },
   "legendItems": [
     {
@@ -89,11 +107,11 @@
     },
     {
       "name": "reports",
-      "value": "flint-v1.1/rep1"
+      "value": "flint-v1.1/rep1, flint-v1.1/rep2"
     },
     {
       "name": "score meaning",
-      "value": "number of reports (0..1) whose ATT&CK table names the technique"
+      "value": "number of reports (0..2) whose ATT&CK table names the technique"
     },
     {
       "name": "ATT&CK",

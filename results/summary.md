@@ -7,33 +7,33 @@ With N=3 per model treat differences smaller than the min-max range as noise.
 
 | model | runs | quality mean | min | max | equal-weights mean | criteria scored |
 |---|---|---|---|---|---|---|
-| flint-v1.1 | 1 | 0.86 | 0.86 | 0.86 | 0.84 | 1/1 |
 | glm-5.3 | 3 | 0.86 | 0.82 | 0.89 | 0.90 | 3/3 |
-| nemotron-3.5-lightning | 2 | 0.64 | 0.61 | 0.68 | 0.70 | 2/2 |
+| flint-v1.1 | 2 | 0.74 | 0.61 | 0.86 | 0.75 | 2/2 |
+| nemotron-3.5-lightning | 3 | 0.69 | 0.68 | 0.71 | 0.71 | 3/3 |
 
 ## Criteria (mean score 0-4, [min-max])
 
 | model | source_coverage | link_validity | accuracy | depth_attack | actionability | structure | org_specificity | epistemic_honesty |
 |---|---|---|---|---|---|---|---|---|
-| flint-v1.1 | 4.00 [4-4] | 4.00 [4-4] | 4.00 [4-4] | 1.00 [1-1] | 4.00 [4-4] | 3.00 [3-3] | 4.00 [4-4] | 3.00 [3-3] |
+| flint-v1.1 | 3.50 [3-4] | 3.50 [3-4] | 3.00 [2-4] | 1.00 [1-1] | 3.50 [3-4] | 3.00 [3-3] | 3.50 [3-4] | 3.00 [3-3] |
 | glm-5.3 | 3.67 [3-4] | 4.00 [4-4] | 3.00 [3-3] | 2.67 [2-3] | 3.67 [3-4] | 4.00 [4-4] | 4.00 [4-4] | 3.67 [3-4] |
-| nemotron-3.5-lightning | 3.50 [3-4] | 4.00 [4-4] | 1.50 [1-2] | 1.50 [1-2] | 3.00 [3-3] | 3.00 [3-3] | 3.00 [3-3] | 3.00 [3-3] |
+| nemotron-3.5-lightning | 3.67 [3-4] | 3.33 [2-4] | 2.33 [2-3] | 1.67 [1-2] | 3.00 [3-3] | 3.00 [3-3] | 3.00 [3-3] | 2.67 [2-3] |
 
 ## Speed, tokens, reliability
 
 | model | attempts | completed | rate_limited | failed | time mean s [min-max] | tokens mean | web calls mean | words mean | interventions |
 |---|---|---|---|---|---|---|---|---|---|
-| flint-v1.1 | 1 | 1 | 0 | 0 | 1654 [1654-1654] | 769330 | 33.0 | 3542 | 0 |
+| flint-v1.1 | 4 | 2 | 2 | 0 | 1160 [666-1654] | 508724 | 26.5 | 3196 | 0 |
 | glm-5.3 | 3 | 3 | 0 | 0 | 214 [203-230] | 172372 | 13.3 | 5210 | 0 |
-| nemotron-3.5-lightning | 2 | 2 | 0 | 0 | 183 [153-212] | 130279 | 6.0 | 4479 | 0 |
+| nemotron-3.5-lightning | 3 | 3 | 0 | 0 | 203 [153-244] | 144375 | 7.3 | 4566 | 0 |
 
 ## Where each score came from
 
-- accuracy: claims x6
-- actionability: manual x6
-- depth_attack: auto x6
-- epistemic_honesty: manual x6
-- link_validity: auto x6
-- org_specificity: manual x6
-- source_coverage: auto x6
-- structure: auto x6
+- accuracy: claims x8
+- actionability: manual x8
+- depth_attack: auto x8
+- epistemic_honesty: manual x8
+- link_validity: auto x8
+- org_specificity: manual x8
+- source_coverage: auto x8
+- structure: auto x8

@@ -1,0 +1,202 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-22T01:33:30+00:00",
+ "stats": {
+  "unique_urls": 23,
+  "ok": 15,
+  "dead": 0,
+  "suspicious": 1,
+  "unknown": 5,
+  "skipped": 2,
+  "valid_ratio": 0.938,
+  "suspicious_ratio": 0.062,
+  "urls_per_1000_words": 8.07,
+  "distinct_domains": 18
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://connect.geant.org/wp-content/uploads/2020/10/Management-summary-of-the-Fox-IT-report-and-UMs-response-to-the-report.pdf",
+   "title": "Just a moment..."
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+   "title": "TA505 Hackers Behind Maastricht University Ransomware Attack"
+  },
+  {
+   "url": "https://securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/",
+   "title": "Netherlands University Pays $240,000 After Targeted Ransomware Attack - SecurityWeek"
+  },
+  {
+   "url": "https://wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.wsj.com/articles/common-it-problems-hampered-dutch-universitys-response-to-hackers-11581676203",
+   "title": "wsj.com"
+  },
+  {
+   "url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "cls": "unknown",
+   "reason": "HTTP 401 (blocked or temporary)",
+   "status": 401,
+   "final_url": "https://www.reuters.com/article/us-cybercrime-netherlands-university/university-of-maastricht-says-it-paid-hackers-200000-euro-ransom-idUSKBN1ZZ2HH",
+   "title": "reuters.com"
+  },
+  {
+   "url": "http://maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "http://maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "title": ""
+  },
+  {
+   "url": "https://www.verizon.com/business/en-en/resources/reports/2025-dbir-data-breach-investigations-report.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/en-en/resources/reports/2025-dbir-data-breach-investigations-report.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://verizon.com/about/news/2025-data-breach-investigations-report-emea",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/about/news/2025-data-breach-investigations-report-emea",
+   "title": "Verizon\u00e2\u0080\u0099s 2025 Data Breach Investigations Report: System intrusion breaches double in EMEA | About Verizon"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024",
+   "title": "ENISA Threat Landscape 2024 | ENISA"
+  },
+  {
+   "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+   "title": "Sorry - 143458"
+  },
+  {
+   "url": "https://ncsc.nl/jaarbeeld-ransomware-2024",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/ransomware/jaarbeeld-ransomware-2024",
+   "title": "Jaarbeeld Ransomware 2024 | NCSC"
+  },
+  {
+   "url": "https://ncsc.nl/nieuws/cybersecuritymonitor-2025-minder-cyberaanvallen-weerbaarheidskloof-blijft",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.ncsc.nl/nieuws/cybersecuritymonitor-2025-minder-cyberaanvallen-weerbaarheidskloof-blijft",
+   "title": "Cybersecuritymonitor 2025: minder cyberaanvallen, weerbaarheidskloof blijft | NCSC"
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/software/S0611",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/software/S0611/",
+   "title": "Clop, Software S0611 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+   "title": "Access Denied"
+  },
+  {
+   "url": "https://attack.mitre.org/software/S1199",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/software/S1199/",
+   "title": "LockBit 2.0, Software S1199 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://atlas.mitre.org/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://atlas.mitre.org/",
+   "title": "MITRE ATLAS\u2122"
+  },
+  {
+   "url": "https://www.surf.nl/files/2025-10/cyberdreigingsbeeld-onderwijs-en-onderzoek-2025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2025-10/cyberdreigingsbeeld-onderwijs-en-onderzoek-2025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://assets.w3.tue.nl/w/fileadmin/content/pers/2025/05%20Mei/REP_Armstrong_221856_ManagementReport_v1.0_FINAL-1.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://assets.w3.tue.nl/w/fileadmin/content/pers/2025/05%20Mei/REP_Armstrong_221856_ManagementReport_v1.0_FINAL-1.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "cls": "suspicious",
+   "reason": "HTTP 404: domain alive, page missing",
+   "status": 404,
+   "final_url": "https://www.surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
+   "title": "Page not found | SURF.nl"
+  },
+  {
+   "url": "https://nisd2.eu/en/wiki/timelines-and-status/nis2-status-netherlands",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://nisd2.eu/en/wiki/timelines-and-status/nis2-status-netherlands",
+   "title": "NIS 2 Status in the Netherlands"
+  },
+  {
+   "url": "https://pec.surf.nl/wp-content/uploads/SURF-Guidance-Personal-Data-in-Research.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://pec.surf.nl/wp-content/uploads/SURF-Guidance-Personal-Data-in-Research.pdf",
+   "title": ""
+  }
+ ]
+}

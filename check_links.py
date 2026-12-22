@@ -151,7 +151,10 @@ def fetch(session: requests.Session, url: str, timeout: int, allow_private: bool
                     break
         finally:
             r.close()
-        text = body.decode(r.encoding or "utf-8", errors="replace")
+        try:
+            text = body.decode(r.encoding or "utf-8", errors="replace")
+        except LookupError:  # e.g. "Content-Type: ...; charset=binary"
+            text = body.decode("utf-8", errors="replace")
         m = TITLE_RE.search(text)
         title = re.sub(r"\s+", " ", m.group(1)).strip()[:200] if m else ""
         path = urlsplit(cur).path.strip("/")

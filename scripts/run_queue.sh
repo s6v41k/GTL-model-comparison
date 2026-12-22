@@ -11,7 +11,7 @@
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 cd "$(dirname "$0")/.." && . .venv/bin/activate
-MODELS="${MODELS:-nemotron-3.5-lightning:3,gemma-4-31b:3,flint-v1.1:2}"   # key:repetitions
+MODELS="${MODELS:-nemotron-3.5-lightning:3,gemma-4-31b:3,TEAM,flint-v1.1:2}"   # key:repetitions
 TEAM_REPS="${TEAM_REPS:-2}"
 MAX_DAYS="${MAX_DAYS:-7}"
 TEAM_BOARD_REP1="${TEAM_BOARD_REP1:-}"   # slug of an interrupted board for team repetition 1, if any
@@ -25,7 +25,7 @@ print(len({r["rep"] for r in rows if r["model_key"] == k and r["phase"] in ("mai
 PY
 }
 all_done() {
-  for mr in ${MODELS//,/ }; do [ "$(done_count "${mr%%:*}")" -ge "${mr##*:}" ] || return 1; done
+  for mr in ${MODELS//,/ }; do [ "$mr" = "TEAM" ] || [ "$(done_count "${mr%%:*}")" -ge "${mr##*:}" ] || return 1; done
   [ "$(done_count team-glm-5.3)" -ge "$TEAM_REPS" ]
 }
 
@@ -35,12 +35,15 @@ team_rep1_done() {
 
 for pass in $(seq 1 "$MAX_DAYS"); do
   echo "=== pass $pass  $(date '+%F %T')"
-  # priority order per day: finish the interrupted team board, cheap models, expensive models, remaining team reps
-  if ! team_rep1_done; then
-    echo "--- resume team board $TEAM_BOARD_REP1"
-    python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1"
-  fi
+  # priority order per day: cheap models, finish the interrupted team board (30 min at most), expensive models, remaining team reps
   for mr in ${MODELS//,/ }; do
+    if [ "$mr" = "TEAM" ]; then
+      if ! team_rep1_done; then
+        echo "--- resume team board $TEAM_BOARD_REP1"
+        python -u run_team.py run --yes --resume "$TEAM_BOARD_REP1" --timeout 1800
+      fi
+      continue
+    fi
     echo "--- single agent: ${mr%%:*} (${mr##*:} repetitions)"
     python -u run_experiment.py --yes --models "${mr%%:*}" --reps "${mr##*:}" --reasoning medium
   done
