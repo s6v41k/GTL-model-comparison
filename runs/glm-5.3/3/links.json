@@ -1,6 +1,6 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-22T01:54:43+00:00",
+ "checked_at_utc": "2026-12-23T00:40:15+00:00",
  "stats": {
   "unique_urls": 31,
   "ok": 25,
@@ -76,7 +76,7 @@
    "reason": "HTTP 429 (blocked or temporary)",
    "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025%20Booklet.pdf",
-   "title": "Sorry - 1157574"
+   "title": "Sorry - 2635259"
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202025_v1.3_September2026_0.pdf",

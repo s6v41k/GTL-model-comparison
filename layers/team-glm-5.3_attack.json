@@ -6,7 +6,7 @@
     "layer": "4.5"
   },
   "domain": "enterprise-attack",
-  "description": "Techniques named by 1 GTL report(s). Score = number of reports naming the technique.",
+  "description": "Techniques named by 2 GTL report(s). Score = number of reports naming the technique.",
   "sorting": 3,
   "layout": {
     "layout": "side",
@@ -18,123 +18,159 @@
   "hideDisabled": false,
   "techniques": [
     {
-      "techniqueID": "T1016",
+      "techniqueID": "T1005",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1059.001",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1068",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1069",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1078.002",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1087",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1105",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1133",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1199",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1204.002",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1213",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1486",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1489",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1490",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1498",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1518.001",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1555.003",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1562.001",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1. [ATT&CK status: revoked]",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1. [ATT&CK status: revoked]",
       "enabled": true
     },
     {
       "techniqueID": "T1566.001",
-      "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 2 report(s): team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.002",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1588.002",
       "score": 1,
-      "comment": "Named in 1 of 1 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 2 report(s): team-glm-5.3/rep1.",
       "enabled": true
     }
   ],
@@ -144,7 +180,7 @@
       "#0e3d7e"
     ],
     "minValue": 0,
-    "maxValue": 1
+    "maxValue": 2
   },
   "legendItems": [
     {
@@ -167,11 +203,11 @@
     },
     {
       "name": "reports",
-      "value": "team-glm-5.3/rep1"
+      "value": "team-glm-5.3/rep1, team-glm-5.3/rep2"
     },
     {
       "name": "score meaning",
-      "value": "number of reports (0..1) whose ATT&CK table names the technique"
+      "value": "number of reports (0..2) whose ATT&CK table names the technique"
     },
     {
       "name": "ATT&CK",

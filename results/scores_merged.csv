@@ -71,3 +71,11 @@ rdt6ex,team-glm-5.3,1,actionability,15,4,manual
 rdt6ex,team-glm-5.3,1,structure,5,4,auto
 rdt6ex,team-glm-5.3,1,org_specificity,10,4,manual
 rdt6ex,team-glm-5.3,1,epistemic_honesty,5,4,manual
+rmvrqj,team-glm-5.3,2,source_coverage,15,4,auto
+rmvrqj,team-glm-5.3,2,link_validity,10,3,auto
+rmvrqj,team-glm-5.3,2,accuracy,25,3,claims
+rmvrqj,team-glm-5.3,2,depth_attack,15,2,auto
+rmvrqj,team-glm-5.3,2,actionability,15,4,manual
+rmvrqj,team-glm-5.3,2,structure,5,4,auto
+rmvrqj,team-glm-5.3,2,org_specificity,10,4,manual
+rmvrqj,team-glm-5.3,2,epistemic_honesty,5,4,manual

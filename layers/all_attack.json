@@ -6,7 +6,7 @@
     "layer": "4.5"
   },
   "domain": "enterprise-attack",
-  "description": "Techniques named by 9 GTL report(s). Score = number of reports naming the technique.",
+  "description": "Techniques named by 10 GTL report(s). Score = number of reports naming the technique.",
   "sorting": 3,
   "layout": {
     "layout": "side",
@@ -20,391 +20,397 @@
     {
       "techniqueID": "T1003",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1003.001",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): flint-v1.1/rep1, glm-5.3/rep3, nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 3 of 10 report(s): flint-v1.1/rep1, glm-5.3/rep3, nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1003.004",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep3.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1005",
-      "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "score": 2,
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1016",
-      "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep2, team-glm-5.3/rep1.",
+      "score": 3,
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep2, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1021",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1021.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1021.002",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1027.002",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): flint-v1.1/rep2.",
+      "comment": "Named in 1 of 10 report(s): flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1041",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep2, nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep2, nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1046",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1053.005",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1059",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): flint-v1.1/rep2.",
+      "comment": "Named in 1 of 10 report(s): flint-v1.1/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1059.001",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): flint-v1.1/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 3 of 10 report(s): flint-v1.1/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1059.003",
-      "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep1, glm-5.3/rep2.",
+      "score": 3,
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep1, glm-5.3/rep2, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1068",
-      "score": 5,
-      "comment": "Named in 5 of 9 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, team-glm-5.3/rep1.",
+      "score": 6,
+      "comment": "Named in 6 of 10 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1069",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 2 of 10 report(s): nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1070.004",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep2, nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep2, nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1071",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1071.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1078",
-      "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep2.",
+      "score": 3,
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep2, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1078.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1078.002",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 3 of 10 report(s): nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1083",
       "score": 4,
-      "comment": "Named in 4 of 9 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 4 of 10 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1087",
-      "score": 3,
-      "comment": "Named in 3 of 9 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "score": 4,
+      "comment": "Named in 4 of 10 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1087.002",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep3.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1098",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1105",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1110",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep2.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1112",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1113",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 2 of 10 report(s): nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1114",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep3.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1133",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1135",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1136",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep2.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1190",
-      "score": 5,
-      "comment": "Named in 5 of 9 report(s): flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep2.",
+      "score": 6,
+      "comment": "Named in 6 of 10 report(s): flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep2, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1195",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep3.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1199",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1204.001",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1204.002",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep2, team-glm-5.3/rep1.",
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep2, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1210",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep3, nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1212",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1213",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep2, team-glm-5.3/rep1.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep2, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1486",
-      "score": 9,
-      "comment": "Named in 9 of 9 report(s): flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "score": 10,
+      "comment": "Named in 10 of 10 report(s): flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1489",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): glm-5.3/rep1, glm-5.3/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep1, glm-5.3/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1490",
-      "score": 8,
-      "comment": "Named in 8 of 9 report(s): flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, team-glm-5.3/rep1.",
+      "score": 9,
+      "comment": "Named in 9 of 10 report(s): flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1498",
-      "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep2, glm-5.3/rep3.",
+      "score": 3,
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep2, glm-5.3/rep3, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1505.003",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep2.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1518.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1543.003",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep3.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1552.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "Named in 1 of 10 report(s): team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1555.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1555.003",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1562.001",
       "score": 3,
-      "comment": "Named in 3 of 9 report(s): glm-5.3/rep1, glm-5.3/rep3, team-glm-5.3/rep1. [ATT&CK status: revoked]",
+      "comment": "Named in 3 of 10 report(s): glm-5.3/rep1, glm-5.3/rep3, team-glm-5.3/rep1. [ATT&CK status: revoked]",
       "enabled": true
     },
     {
       "techniqueID": "T1566",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): flint-v1.1/rep1, nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 2 of 10 report(s): flint-v1.1/rep1, nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.001",
-      "score": 6,
-      "comment": "Named in 6 of 9 report(s): flint-v1.1/rep1, flint-v1.1/rep2, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "score": 7,
+      "comment": "Named in 7 of 10 report(s): flint-v1.1/rep1, flint-v1.1/rep2, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1, team-glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.002",
       "score": 7,
-      "comment": "Named in 7 of 9 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
+      "comment": "Named in 7 of 10 report(s): glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1566.004",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1567",
       "score": 2,
-      "comment": "Named in 2 of 9 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep2.",
+      "comment": "Named in 2 of 10 report(s): glm-5.3/rep1, nemotron-3.5-lightning/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1570",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep1.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1583.001",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): nemotron-3.5-lightning/rep3.",
+      "comment": "Named in 1 of 10 report(s): nemotron-3.5-lightning/rep3.",
       "enabled": true
     },
     {
       "techniqueID": "T1586.002",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep2.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep2.",
       "enabled": true
     },
     {
       "techniqueID": "T1588.002",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): team-glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): team-glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1595",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): glm-5.3/rep1.",
+      "comment": "Named in 1 of 10 report(s): glm-5.3/rep1.",
       "enabled": true
     },
     {
       "techniqueID": "T1685",
       "score": 1,
-      "comment": "Named in 1 of 9 report(s): flint-v1.1/rep1.",
+      "comment": "Named in 1 of 10 report(s): flint-v1.1/rep1.",
       "enabled": true
     }
   ],
@@ -414,7 +420,7 @@
       "#0e3d7e"
     ],
     "minValue": 0,
-    "maxValue": 9
+    "maxValue": 10
   },
   "legendItems": [
     {
@@ -437,11 +443,11 @@
     },
     {
       "name": "reports",
-      "value": "flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1"
+      "value": "flint-v1.1/rep1, flint-v1.1/rep2, glm-5.3/rep1, glm-5.3/rep2, glm-5.3/rep3, nemotron-3.5-lightning/rep1, nemotron-3.5-lightning/rep2, nemotron-3.5-lightning/rep3, team-glm-5.3/rep1, team-glm-5.3/rep2"
     },
     {
       "name": "score meaning",
-      "value": "number of reports (0..9) whose ATT&CK table names the technique"
+      "value": "number of reports (0..10) whose ATT&CK table names the technique"
     },
     {
       "name": "ATT&CK",

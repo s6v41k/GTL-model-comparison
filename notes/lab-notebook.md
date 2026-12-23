@@ -65,6 +65,9 @@ Every time you change a threshold, weight, model or prompt, write down what, whe
 
 ## Experiment 2 (team) notes
 
+- 2026-12-23: repetition 2 ran without any problem (1,024 s, 29 API calls, 379,227 tokens, every worker run completed, 0 interventions). Repetition 1 needed 4 interventions. Team mean quality 0.86 equals single-agent glm-5.3 (0.86).
+- Scoring round 2 (2026-12-23, 4 reports drawn with seed 20261223): exact agreement 75%, mean absolute difference 0.25 on actionability, org_specificity and epistemic_honesty. Finding: in round 1 factual errors in a rationale had lowered the actionability score of one report; the criterion is structural. Round 1 stays the official score.
+
 - Kanban dashboard screenshots (manual, `hermes dashboard` inside the VM, loopback only): file names and what they show.
 - Where the team got stuck, blocked tasks, retries, what you did about it:
   - 2026-12-21: the resumed analyst task sat in `triage` (not dispatchable; `promote`/`unblock` refuse it). Fixed by creating a replacement analyst task with the same body, re-linking it as parent of the mapper and archiving the old one.

@@ -1,0 +1,226 @@
+{
+ "report": "report.md",
+ "checked_at_utc": "2026-12-23T00:40:15+00:00",
+ "stats": {
+  "unique_urls": 26,
+  "ok": 17,
+  "dead": 0,
+  "suspicious": 1,
+  "unknown": 3,
+  "skipped": 5,
+  "valid_ratio": 0.944,
+  "suspicious_ratio": 0.056,
+  "urls_per_1000_words": 4.43,
+  "distinct_domains": 20
+ },
+ "urls": [
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/reponseofmaastrichtuniversitytofox-itreportpdf",
+   "title": ""
+  },
+  {
+   "url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://securitydelta.nl/media/com_hsd/report/550/document/report-cyberattack-maastricht-university-complete.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2020/06/12/rapport-cyberaanval-universiteit-maastricht/Rapport+Cyberaanval+Universiteit+Maastricht.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2020/06/12/rapport-cyberaanval-universiteit-maastricht/Rapport+Cyberaanval+Universiteit+Maastricht.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://www.tweedekamer.nl/downloads/document?id=2020D06397",
+   "cls": "unknown",
+   "reason": "HTTP 503 (blocked or temporary)",
+   "status": 503,
+   "final_url": "https://www.tweedekamer.nl/downloads/document?id=2020D06397",
+   "title": "503 Backend fetch failed"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+   "title": "TA505 Hackers Behind Maastricht University Ransomware Attack"
+  },
+  {
+   "url": "https://www.computerweekly.com/news/252477997/Maastricht-University-pays-200000-to-Russian-hackers",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.computerweekly.com/news/252477997/Maastricht-University-pays-200000-to-Russian-hackers",
+   "title": "Maastricht University pays &euro;200,000 to Russian hackers | Computer Weekly"
+  },
+  {
+   "url": "https://portswigger.net/daily-swig/ransomware-attack-maastricht-university-pays-out-220-000-to-cybercrooks",
+   "cls": "suspicious",
+   "reason": "deep URL redirects to the site's home page",
+   "status": 200,
+   "final_url": "https://portswigger.net/",
+   "title": "PortSwigger \u00e2\u0080\u0094 Web security tools, training and research"
+  },
+  {
+   "url": "https://www.surf.nl/en/case-study/maastricht-university-ransomware-behind-the-scenes",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/en/case-study/maastricht-university-ransomware-behind-the-scenes",
+   "title": "Maastricht University ransomware: behind the scenes | SURF.nl"
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/about-um/organisation/facts-figures",
+   "title": ""
+  },
+  {
+   "url": "https://www.maastrichtuniversity.nl/file/250626-jaarverslag-2024-definitief-publicatiepdf",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://www.maastrichtuniversity.nl/file/250626-jaarverslag-2024-definitief-publicatiepdf",
+   "title": ""
+  },
+  {
+   "url": "https://verizon.com/business/resources/reports/2025-dbir-executive-summary.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.verizon.com/business/resources/reports/2025-dbir-executive-summary.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://assets.sophos.com/X24WTUEQ/at/5s8hqqszx4kckr3m5rhjp54/sophos-state-of-ransomware-in-education-2025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://surf.nl/files/2025-10/cyberdreigingsbeeld-onderwijs-en-onderzoek-2025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.surf.nl/files/2025-10/cyberdreigingsbeeld-onderwijs-en-onderzoek-2025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://sec.surf.nl/cyberbeveiligingswet-stand-van-zaken",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://sec.surf.nl/cyberbeveiligingswet-stand-van-zaken/",
+   "title": "Cyberbeveiligingswet: stand van zaken, planning en gevolgen voor hoger onderwijs - Security Expertise Centrum - by SURF"
+  },
+  {
+   "url": "https://onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://www.onderwijsinspectie.nl/actueel/nieuws/2026/11/05/cyberbeveiligingswet-het-hoger-onderwijs-zet-al-stappen",
+   "title": "Cyberbeveiligingswet: het hoger onderwijs zet al stappen | Inspectie van het onderwijs"
+  },
+  {
+   "url": "https://english.loketkennisveiligheid.nl/latest/news/2023/01/17/dbsa-2-published",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.loketkennisveiligheid.nl/latest/news/2023/01/17/dbsa-2-published",
+   "title": "DBSA 2 published | National Contact Point for Knowledge Security"
+  },
+  {
+   "url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/12/02/cybersecurity-assessment-netherlands-2025/Cybersecurity%2BAssessment%2BNetherlands%2B2025.pdf",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://english.nctv.nl/site/binaries/site-content/collections/documents/2025/12/02/cybersecurity-assessment-netherlands-2025/Cybersecurity%2BAssessment%2BNetherlands%2B2025.pdf",
+   "title": ""
+  },
+  {
+   "url": "https://attack.mitre.org/groups/G0092",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/groups/G0092/",
+   "title": "TA505, Hive0065, Spandex Tempest, CHIMBORAZO, Group G0092 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/software/S0611/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/software/S0611/",
+   "title": "Clop, Software S0611 | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1566/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://attack.mitre.org/techniques/T1566/",
+   "title": "Phishing, Technique T1566 - Enterprise | MITRE ATT&CK&reg;"
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2025/01/08/cisa-adds-one-vulnerability-kev-catalog",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.cisa.gov/news-events/alerts/2025/01/08/cisa-adds-one-vulnerability-kev-catalog",
+   "title": "Access Denied"
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2025/04/04/cisa-adds-one-vulnerability-kev-catalog",
+   "cls": "unknown",
+   "reason": "HTTP 403 (blocked or temporary)",
+   "status": 403,
+   "final_url": "https://www.cisa.gov/news-events/alerts/2025/04/04/cisa-adds-one-vulnerability-kev-catalog",
+   "title": "Access Denied"
+  },
+  {
+   "url": "https://cyberscoop.com/ivanti-exploited-vulnerabilities-network-edge-devices-kev-list/",
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
+   "final_url": "https://cyberscoop.com/ivanti-exploited-vulnerabilities-network-edge-devices-kev-list/",
+   "title": "Is Ivanti the problem or a symptom of a systemic issue with network devices? | CyberScoop"
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/it-support",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/it-support",
+   "title": ""
+  },
+  {
+   "url": "https://maastrichtuniversity.nl/support/ict-facilities",
+   "cls": "skipped",
+   "reason": "organization's own domain (not contacted)",
+   "status": null,
+   "final_url": "https://maastrichtuniversity.nl/support/ict-facilities",
+   "title": ""
+  }
+ ]
+}

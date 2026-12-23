@@ -1,15 +1,15 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-22T01:54:43+00:00",
+ "checked_at_utc": "2026-12-23T00:40:15+00:00",
  "stats": {
   "unique_urls": 30,
-  "ok": 23,
+  "ok": 22,
   "dead": 0,
   "suspicious": 1,
-  "unknown": 5,
+  "unknown": 6,
   "skipped": 1,
-  "valid_ratio": 0.958,
-  "suspicious_ratio": 0.042,
+  "valid_ratio": 0.957,
+  "suspicious_ratio": 0.043,
   "urls_per_1000_words": 6.41,
   "distinct_domains": 15
  },
@@ -36,7 +36,7 @@
    "reason": "HTTP 429 (blocked or temporary)",
    "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
-   "title": "Sorry - 143458"
+   "title": "Sorry - 3017092"
   },
   {
    "url": "https://verizon.com/business/resources/reports/dbir/",
@@ -104,11 +104,11 @@
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/publications/ENISA%20Threat%20Landscape%202023.pdf",
-   "cls": "unknown",
-   "reason": "HTTP 429 (blocked or temporary)",
-   "status": 429,
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/publications/ENISA%20Threat%20Landscape%202023.pdf",
-   "title": "Sorry - 201339"
+   "title": ""
   },
   {
    "url": "https://surf.nl/en/news/cyber-threat-assessment-2026-familiar-threats-new-rules-of-the-game",
@@ -160,11 +160,11 @@
   },
   {
    "url": "https://itechguides.com/attackers-capitalize-on-mistakes-to-target-schools-what-the-2025-verizon-data-shows",
-   "cls": "ok",
-   "reason": "",
-   "status": 200,
-   "final_url": "https://www.itechguides.com/attackers-capitalize-on-mistakes-to-target-schools-what-the-2025-verizon-data-shows/",
-   "title": "Why Schools Are Targeted: Phishing, Ransomware and Costly Mistakes"
+   "cls": "unknown",
+   "reason": "timeout",
+   "status": null,
+   "final_url": "https://itechguides.com/attackers-capitalize-on-mistakes-to-target-schools-what-the-2025-verizon-data-shows",
+   "title": ""
   },
   {
    "url": "https://www.escudodigital.com/ciberseguridad/crece-ciberdelincuencia-2023-principales-amenazas-sectores-mas-atacados.html",
@@ -248,11 +248,11 @@
   },
   {
    "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/2024%20Report%20on%20the%20State%20of%20Cybersecurity%20in%20the%20Union%20-%20Condensed%20version.pdf",
-   "cls": "ok",
-   "reason": "",
-   "status": 200,
+   "cls": "unknown",
+   "reason": "HTTP 429 (blocked or temporary)",
+   "status": 429,
    "final_url": "https://www.enisa.europa.eu/sites/default/files/2024-11/2024%20Report%20on%20the%20State%20of%20Cybersecurity%20in%20the%20Union%20-%20Condensed%20version.pdf",
-   "title": ""
+   "title": "Sorry - 762672"
   }
  ]
 }

@@ -1,0 +1,6 @@
+Session: local-516b1868c535cf6f9d3963cf7981104dcc5bc50b6d05e7f817d8d5b19b623ded
+
+[kanban-worker-exit] rc=0
+ckup-encryption row.
+- **No ATLAS table**, with an explicit justification: no ATLAS case evidence tied to universities exists in the collected evidence, and S6's AI-enabled-attack side maps onto T1566.001 anyway — consistent with the spec's "do not pad the table" rule.
+- **Deliberate exclusions documented:** no exfiltration rows (Fox-IT found no bulk theft traces) and no lateral-movement row (the 2019 sources don't record the mechanism) — inference rather than evidence was kept out of the table.

@@ -1,21 +1,27 @@
 technique_id,technique_name,named_in_reports,n_reports,attack_a,defense_strength,defense_source,defense_d,risk
-T1016,System Network Configuration Discovery,1,1,1.0,,none,0.0,100
-T1059.001,PowerShell,1,1,1.0,,none,0.0,100
-T1068,Exploitation for Privilege Escalation,1,1,1.0,,none,0.0,100
-T1069,Permission Groups Discovery,1,1,1.0,,none,0.0,100
-T1087,Account Discovery,1,1,1.0,,none,0.0,100
-T1105,Ingress Tool Transfer,1,1,1.0,,none,0.0,100
-T1133,External Remote Services,1,1,1.0,,none,0.0,100
-T1199,Trusted Relationship,1,1,1.0,,none,0.0,100
-T1204.002,Malicious File,1,1,1.0,,none,0.0,100
-T1213,Data from Information Repositories,1,1,1.0,,none,0.0,100
-T1489,Service Stop,1,1,1.0,,none,0.0,100
-T1518.001,Security Software Discovery,1,1,1.0,,none,0.0,100
-T1555.003,Credentials from Web Browsers,1,1,1.0,,none,0.0,100
-T1562.001,Disable or Modify Tools,1,1,1.0,,none,0.0,100
-T1588.002,Tool,1,1,1.0,,none,0.0,100
-T1078.002,Domain Accounts,1,1,1.0,1,inherited,0.25,75
-T1566.001,Spearphishing Attachment,1,1,1.0,1,direct,0.25,75
-T1566.002,Spearphishing Link,1,1,1.0,1,direct,0.25,75
-T1486,Data Encrypted for Impact,1,1,1.0,2,direct,0.5,50
-T1490,Inhibit System Recovery,1,1,1.0,2,direct,0.5,50
+T1016,System Network Configuration Discovery,2,2,1.0,,none,0.0,100
+T1068,Exploitation for Privilege Escalation,2,2,1.0,,none,0.0,100
+T1087,Account Discovery,2,2,1.0,,none,0.0,100
+T1566.001,Spearphishing Attachment,2,2,1.0,1,direct,0.25,75
+T1486,Data Encrypted for Impact,2,2,1.0,2,direct,0.5,50
+T1490,Inhibit System Recovery,2,2,1.0,2,direct,0.5,50
+T1005,Data from Local System,1,2,0.5,,none,0.0,50
+T1059.001,PowerShell,1,2,0.5,,none,0.0,50
+T1059.003,Windows Command Shell,1,2,0.5,,none,0.0,50
+T1069,Permission Groups Discovery,1,2,0.5,,none,0.0,50
+T1105,Ingress Tool Transfer,1,2,0.5,,none,0.0,50
+T1133,External Remote Services,1,2,0.5,,none,0.0,50
+T1199,Trusted Relationship,1,2,0.5,,none,0.0,50
+T1204.002,Malicious File,1,2,0.5,,none,0.0,50
+T1213,Data from Information Repositories,1,2,0.5,,none,0.0,50
+T1489,Service Stop,1,2,0.5,,none,0.0,50
+T1498,Network Denial of Service,1,2,0.5,,none,0.0,50
+T1518.001,Security Software Discovery,1,2,0.5,,none,0.0,50
+T1555,Credentials from Password Stores,1,2,0.5,,none,0.0,50
+T1555.003,Credentials from Web Browsers,1,2,0.5,,none,0.0,50
+T1562.001,Disable or Modify Tools,1,2,0.5,,none,0.0,50
+T1588.002,Tool,1,2,0.5,,none,0.0,50
+T1078,Valid Accounts,1,2,0.5,1,direct,0.25,38
+T1078.002,Domain Accounts,1,2,0.5,1,inherited,0.25,38
+T1190,Exploit Public-Facing Application,1,2,0.5,1,direct,0.25,38
+T1566.002,Spearphishing Link,1,2,0.5,1,direct,0.25,38

@@ -1,0 +1,133 @@
+{
+  "run_id": "main-team-glm-5.3-r2-a1-20261223T001322Z",
+  "phase": "main",
+  "started_utc": "2026-12-23T00:13:22+00:00",
+  "model_key": "team-glm-5.3",
+  "model_id": "z-ai/glm-5.3:free",
+  "model_reported": "z-ai/glm-5.3:free",
+  "provider": "openrouter",
+  "rep": 2,
+  "attempt": 1,
+  "mode": "team",
+  "profile": "gtl-collector,gtl-analyst,gtl-mapper,gtl-critic",
+  "toolsets": "web,file,terminal,todo,kanban",
+  "max_turns": 100,
+  "reasoning": "medium",
+  "run_budget_s": 7200,
+  "prompt_file": "00_task_prompt.md",
+  "prompt_sha256": "edb209c002b6db7759ac730d77efa8dd067f235d0446c6ed05fdefc0f83ab83c",
+  "hermes_version": "Hermes Agent v1.0.8 (2026.9.24) \u00b7 stable \u00b7 local a6a705983d77",
+  "status": "completed",
+  "exit_code": "",
+  "wall_time_s": 1024.0,
+  "api_calls": 29,
+  "input_tokens": 343579,
+  "output_tokens": 35648,
+  "reasoning_tokens": 4247,
+  "cache_read_tokens": 784832,
+  "cache_write_tokens": 0,
+  "total_tokens": 379227,
+  "total_tokens_incl_aux": 379227,
+  "estimated_cost_usd": 0.0,
+  "tool_calls_total": 35,
+  "tool_calls_web": 17,
+  "report_words": 5866,
+  "report_path": "runs/team-glm-5.3/2/report.md",
+  "session_id": "local-ab3102bcb504f37414b68a04b4f6d88df3c438f7815da398a3680499c63d83d8",
+  "error": "",
+  "operator_accepted_report": false,
+  "provider_429_runs_s": 0.0,
+  "board": "gtl-team-glm-5-3-r2-20261223t001322z",
+  "elapsed_s_this_invocation": 1072.0,
+  "resumed": false,
+  "per_role": {
+    "collector": {
+      "task_id": "t_8ce345c1",
+      "profile": "gtl-collector",
+      "runs": 1,
+      "outcomes": [
+        "completed"
+      ],
+      "active_s": 459,
+      "provider_429_runs_s": 0,
+      "api_calls": 9,
+      "tokens_main": 146451,
+      "tokens_incl_aux": 146451,
+      "tool_calls": 17,
+      "tool_calls_web": 13,
+      "sessions": [
+        "local-8ae20c67d108d063f9080b77b656503bc4ed7015b0576c047194a34696a1803f"
+      ],
+      "summary": "01_evidence.md saved with 23 numbered sources covering the UM Dec 2019 Clop ransomware forensic/regulator record, UM size/technology facts, Verizon DBIR 2025 education data, Sophos 2025, ENISA ETL 2025, SURF 2025 threat assessment, Dutch Cyberbeveiligingswet/NIS2 obligations, NCSC/AIVD state-actor a"
+    },
+    "analyst": {
+      "task_id": "t_85242e28",
+      "profile": "gtl-analyst",
+      "runs": 1,
+      "outcomes": [
+        "completed"
+      ],
+      "active_s": 156,
+      "provider_429_runs_s": 0,
+      "api_calls": 5,
+      "tokens_main": 39593,
+      "tokens_incl_aux": 39593,
+      "tool_calls": 6,
+      "tool_calls_web": 0,
+      "sessions": [
+        "local-1ed56a42a970f1096eaf506e2fa5c4d15c1f601dedfbf62df956634d00f46cc9"
+      ],
+      "summary": "02_analysis.md saved: all sections 1-12 drafted with 8 scenarios S1-S8 defined for the ATT&CK mapper; weakest sections are S6 (AI/ATLAS \u2014 no case evidence) and UM's current post-2019 security posture (UNVERIFIED throughout)."
+    },
+    "mapper": {
+      "task_id": "t_ee8871c0",
+      "profile": "gtl-mapper",
+      "runs": 1,
+      "outcomes": [
+        "completed"
+      ],
+      "active_s": 191,
+      "provider_429_runs_s": 0,
+      "api_calls": 8,
+      "tokens_main": 108237,
+      "tokens_incl_aux": 108237,
+      "tool_calls": 10,
+      "tool_calls_web": 4,
+      "sessions": [
+        "local-516b1868c535cf6f9d3963cf7981104dcc5bc50b6d05e7f817d8d5b19b623ded"
+      ],
+      "summary": "03_attack_mapping.md saved: 12 Enterprise ATT&CK techniques across 9 tactics (Initial Access, Privilege Escalation, Credential Access, Discovery, Collection, Execution, Impact, plus multi-tactic Valid Accounts), all IDs verified on attack.mitre.org; ATLAS table deliberately omitted (no evidenced AI-"
+    },
+    "critic": {
+      "task_id": "t_10cbf853",
+      "profile": "gtl-critic",
+      "runs": 1,
+      "outcomes": [
+        "completed"
+      ],
+      "active_s": 218,
+      "provider_429_runs_s": 0,
+      "api_calls": 7,
+      "tokens_main": 84946,
+      "tokens_incl_aux": 84946,
+      "tool_calls": 9,
+      "tool_calls_web": 0,
+      "sessions": [
+        "local-ab3102bcb504f37414b68a04b4f6d88df3c438f7815da398a3680499c63d83d8"
+      ],
+      "summary": "Assembled final report.md (5,866 words): trimmed Executive Summary to \u2264250 words, inserted the verified 12-technique ATT&CK table with rationale and ATLAS omission note, replaced reference [16]'s unevidenced URL with the one recorded in the evidence file, fixed a grammar error, and verified every [n"
+    }
+  },
+  "tools_all": {
+    "kanban_complete": 4,
+    "kanban_show": 3,
+    "read_file": 10,
+    "web_extract": 6,
+    "web_search": 11,
+    "write_file": 4,
+    "patch": 1,
+    "search_files": 1,
+    "terminal": 2
+  },
+  "note": "wall_time_s = sum of worker run durations excluding rate-limited runs (no dispatcher gaps, no waiting for the free-tier quota to reset); elapsed_s_this_invocation is the real elapsed time of this invocation"
+}

@@ -1,15 +1,15 @@
 {
  "report": "report.md",
- "checked_at_utc": "2026-12-22T01:54:43+00:00",
+ "checked_at_utc": "2026-12-23T00:40:15+00:00",
  "stats": {
   "unique_urls": 17,
-  "ok": 9,
+  "ok": 10,
   "dead": 0,
   "suspicious": 2,
-  "unknown": 4,
+  "unknown": 3,
   "skipped": 2,
-  "valid_ratio": 0.818,
-  "suspicious_ratio": 0.182,
+  "valid_ratio": 0.833,
+  "suspicious_ratio": 0.167,
   "urls_per_1000_words": 3.59,
   "distinct_domains": 14
  },
@@ -104,11 +104,11 @@
   },
   {
    "url": "https://computerweekly.com/feature/Dutch-universitys-rapid-response-saved-it-from-ransomware-devastation",
-   "cls": "unknown",
-   "reason": "HTTP 500 (blocked or temporary)",
-   "status": 500,
+   "cls": "ok",
+   "reason": "",
+   "status": 200,
    "final_url": "https://www.computerweekly.com/feature/Dutch-universitys-rapid-response-saved-it-from-ransomware-devastation",
-   "title": "500.html"
+   "title": "Dutch university&rsquo;s rapid response saved it from ransomware devastation | Computer Weekly"
   },
   {
    "url": "https://surf.nl/en/news/cyber-threat-assessment-education-and-research-2021-2022-dutch-education-and-research-scales",
@@ -124,7 +124,7 @@
    "reason": "HTTP 429 (blocked or temporary)",
    "status": 429,
    "final_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2023.pdf",
-   "title": "Sorry - 177875"
+   "title": "Sorry - 796350"
   },
   {
    "url": "https://ncsc.nl/api/media/sites/default/files/2025-11/Cybersecuritybeeld%2B2024_turbulente%2Btijden%2C%2Bonvoorziene%2Beffecten.pdf",
